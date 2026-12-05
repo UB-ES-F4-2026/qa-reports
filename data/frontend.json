@@ -55,7 +55,8 @@
           }
         }
       },
-      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/47557175449"
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/47557175449",
+      "workflow": "ci"
     },
     {
       "attempt": 1,
@@ -111,7 +112,8 @@
           }
         }
       },
-      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/47557173442"
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/47557173442",
+      "workflow": "ci"
     },
     {
       "attempt": 1,
@@ -150,7 +152,8 @@
           }
         }
       },
-      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/47556102070"
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/47556102070",
+      "workflow": "ci"
     },
     {
       "attempt": 1,
@@ -189,9 +192,10 @@
           }
         }
       },
-      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/47556097250"
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/47556097250",
+      "workflow": "ci"
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-05T19:37:44Z"
+  "updated_at": "2026-12-05T20:14:33Z"
 }

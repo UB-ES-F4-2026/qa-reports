@@ -7,7 +7,7 @@
       "head_ref": "task/149-kpi-tests",
       "number": 154,
       "title": "CI: mostra els resultats i la cobertura de les proves del backend",
-      "updated_at": "2026-12-05T18:54:09Z",
+      "updated_at": "2026-12-05T20:13:53Z",
       "url": "https://github.com/UB-ES-F4-2026/backend/pull/154"
     },
     {
@@ -29,7 +29,7 @@
       "head_ref": "task/129-kpi-tests",
       "number": 135,
       "title": "CI: mostra els resultats i la cobertura de les proves del frontend",
-      "updated_at": "2026-12-05T19:06:00Z",
+      "updated_at": "2026-12-05T20:13:55Z",
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/135"
     },
     {
@@ -43,5 +43,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/134"
     }
   ],
-  "updated_at": "2026-12-05T19:37:44Z"
+  "updated_at": "2026-12-05T20:14:33Z"
 }

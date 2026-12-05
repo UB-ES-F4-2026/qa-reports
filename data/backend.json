@@ -60,7 +60,8 @@
           }
         }
       },
-      "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/47556098684"
+      "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/47556098684",
+      "workflow": "ci"
     },
     {
       "attempt": 1,
@@ -121,9 +122,10 @@
           }
         }
       },
-      "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/47556094613"
+      "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/47556094613",
+      "workflow": "ci"
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-05T19:37:13Z"
+  "updated_at": "2026-12-05T20:14:16Z"
 }
