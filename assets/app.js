@@ -300,6 +300,8 @@
     u.className = 'updated';
     // checked_at (status.json) és l'última recollida completa; updated_at només canvia
     // quan canvia el contingut, així que no serveix per detectar una recollida aturada.
+    // El batec només es renova cada hora: si les dades han canviat després, la recollida és més recent.
+    if (checked && stamps.length && time(stamps[0]) > time(checked)) checked = stamps[0];
     if (checked) {
       var stale = Date.now() - time(checked) > 3 * 3600 * 1000;
       u.classList.add(stale ? 'stale' : 'fresh');
