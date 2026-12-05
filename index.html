@@ -4,54 +4,102 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>Qualitat de les proves · Fintech</title>
-  <meta name="description" content="Estat de les proves automàtiques del backend i el frontend.">
+  <title>Panell de proves · Fintech</title>
+  <meta name="description" content="Estat de les proves automàtiques del backend i el frontend: unitàries, integració, producció i E2E.">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-  <a class="skip" href="#estat">Salta al contingut</a>
+  <a class="skip" href="#resum">Salta al contingut</a>
 
-  <header class="masthead">
-    <div class="wrap">
-      <p class="kicker">Fintech · Qualitat de les proves</p>
-      <h1 id="headline" class="headline" aria-live="polite">Carregant les dades…</h1>
-      <p id="updated" class="updated"></p>
-      <div class="controls">
-        <label for="branch" class="control-label">Branca de referència</label>
-        <select id="branch" class="select" disabled></select>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <div class="brand-text">
+          <h1 class="brand-title">Panell de proves</h1>
+          <p class="brand-sub">Fintech · backend i frontend</p>
+        </div>
       </div>
-      <div id="alerts" class="alerts" role="status"></div>
+      <div class="topbar-side">
+        <p id="updated" class="updated" aria-live="polite"><span class="dot" aria-hidden="true"></span><span class="updated-text">Carregant…</span></p>
+        <a class="gh" href="https://github.com/UB-ES-F4-2026" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </div>
     </div>
   </header>
 
   <main class="wrap">
-    <section id="estat" class="block" aria-labelledby="h-estat">
-      <h2 id="h-estat" class="block-title"><span class="num">01</span> Estat actual</h2>
-      <div id="cards" class="cards"></div>
+    <div id="alerts" class="alerts" role="status"></div>
+
+    <section id="resum" class="summary card" aria-labelledby="headline">
+      <div class="summary-head">
+        <span id="headline-icon" class="hero-icon none" aria-hidden="true"></span>
+        <div>
+          <h2 id="headline" class="headline" aria-live="polite">Carregant les dades…</h2>
+          <p id="headline-sub" class="headline-sub"></p>
+        </div>
+      </div>
+      <div id="kpis" class="kpis"></div>
     </section>
 
-    <section id="tendencia" class="block" aria-labelledby="h-tend">
-      <h2 id="h-tend" class="block-title"><span class="num">02</span> Tendència</h2>
-      <p class="block-lead">Les últimes execucions de la branca triada, de la més antiga a la més recent.</p>
-      <div id="trends" class="trends"></div>
+    <section id="suite" class="section" aria-labelledby="h-suite">
+      <div class="section-head">
+        <h2 id="h-suite" class="section-title">Suite de proves</h2>
+        <p class="section-lead">Cada component es mira a la seva branca de referència. Canvia-la amb el selector de cada columna.</p>
+      </div>
+      <div id="columns" class="columns"></div>
     </section>
 
-    <section id="prs" class="block" aria-labelledby="h-prs">
-      <h2 id="h-prs" class="block-title"><span class="num">03</span> Pull requests obertes</h2>
-      <div id="prs-body"></div>
+    <section id="fluxos" class="section" aria-labelledby="h-flows">
+      <div class="section-head section-head-row">
+        <div>
+          <h2 id="h-flows" class="section-title">Fluxos d'usuari (E2E)</h2>
+          <p class="section-lead">Cada flux recorre l'aplicació com un usuari real. Obre'n un per veure'n els passos, que corresponen als criteris d'acceptació.</p>
+        </div>
+        <label class="switch">
+          <input id="only-failing" type="checkbox">
+          <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+          <span>Només els que fallen</span>
+        </label>
+      </div>
+      <div id="flows" class="columns"></div>
+    </section>
+
+    <section id="tendencia" class="section" aria-labelledby="h-trend">
+      <div class="section-head section-head-row">
+        <div>
+          <h2 id="h-trend" class="section-title">Tendència</h2>
+          <p class="section-lead">Últimes execucions de proves (unitàries i integració) de la branca de referència de cada component, de la més antiga a la més recent.</p>
+        </div>
+        <div id="metric" class="segmented" role="radiogroup" aria-label="Mètrica de la tendència"></div>
+      </div>
+      <div id="trends" class="columns"></div>
+    </section>
+
+    <section id="prs" class="section" aria-labelledby="h-prs">
+      <div class="section-head">
+        <h2 id="h-prs" class="section-title">Pull requests obertes</h2>
+        <p class="section-lead">Resultat de cada tipus de prova a l'última execució de cada pull request.</p>
+      </div>
+      <div id="prs-body" class="card pr-card"></div>
     </section>
   </main>
 
   <footer class="foot">
     <div class="wrap">
-      <h2 class="foot-title">Com es llegeix això</h2>
+      <h2 class="foot-title">Com es llegeix aquest panell</h2>
       <dl class="glossary">
         <div><dt>Unitàries</dt><dd>Comproven peces de codi petites i aïllades, sense dependències externes.</dd></div>
-        <div><dt>Integració</dt><dd>Comproven que les peces funcionen juntes (per exemple, amb la base de dades).</dd></div>
-        <div><dt>Producció</dt><dd>Repeteix totes les proves sobre la imatge de producció del backend; per això no se suma a les altres.</dd></div>
+        <div><dt>Integració</dt><dd>Comproven que les peces funcionen juntes, per exemple amb la base de dades.</dd></div>
+        <div><dt>Producció</dt><dd>Només al backend: repeteix totes les proves sobre la imatge de producció. Per això no se suma als totals.</dd></div>
+        <div><dt>E2E (funcionals)</dt><dd>Fan servir l'aplicació sencera des del navegador, com un usuari. Una prova <em>inestable</em> ha fallat però ha passat en tornar-la a provar.</dd></div>
         <div><dt>Cobertura</dt><dd>Percentatge de codi que executen les proves unitàries. Al backend només es mesura <code>app.core</code>, <code>app.schemas</code> i <code>app.model_registry</code>, així que no representa tot el codi.</dd></div>
       </dl>
-      <p class="foot-note">Les dades es recullen automàticament cada ~15 minuts des de GitHub Actions. Una mateixa versió pot tenir dues execucions (una per «push» i una per «pull request»).</p>
+      <p class="foot-note">Les dades es recullen automàticament cada ~15 minuts des de GitHub Actions. Un mateix commit pot tenir diverses execucions (per «push», per «pull request» i la dels E2E); el panell les uneix.</p>
     </div>
   </footer>
 

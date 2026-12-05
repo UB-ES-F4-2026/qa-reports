@@ -2,8 +2,8 @@
 """Recol·lector de mètriques de proves.
 
 Llegeix de l'API REST de GitHub els artefactes "test-metrics-*" que pugen les
-execucions de CI del backend i del frontend, els valida i els fusiona a
-data/<component>.json. També desa les PR obertes a data/prs.json.
+execucions de CI (ci.yml) i de E2E (e2e-playwright.yml) del backend i del
+frontend, els valida i els fusiona a data/<component>.json. També desa les PR obertes a data/prs.json.
 
 Només utilitza la llibreria estàndard de Python 3. Necessita GH_TOKEN a l'entorn.
 """
@@ -22,26 +22,38 @@ from pathlib import Path
 
 ORG = "UB-ES-F4-2026"
 COMPONENTS = ("backend", "frontend")
-WORKFLOW = "ci.yml"
+# Workflows que es recullen: nom curt (camp "workflow" del registre) -> fitxer, i les
+# suites que pot pujar cadascun.
+WORKFLOWS = {"ci": "ci.yml", "e2e": "e2e-playwright.yml"}
+WORKFLOW_SUITES = {"ci": ("unit", "integration", "production"), "e2e": ("e2e",)}
 API = "https://api.github.com"
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
-RUNS_TO_EXAMINE = 100        # execucions noves a revisar per component i recollida
+RUNS_TO_EXAMINE = 100        # execucions noves a revisar per component, workflow i recollida
 MAX_PAGES = 5                # pàgines de 100 execucions com a màxim
-MAX_RUNS_STORED = 400
-MAX_CHECKED_STORED = 500
+MAX_RUNS_STORED = 400        # per component i workflow: les E2E no expulsen les de CI ni al revés
+MAX_RUNS_WITH_CASES = 30     # execucions E2E per fitxer que conserven el detall de casos
+MAX_CHECKED_STORED = 1000
 GRACE_PERIOD = timedelta(hours=2)
 MAX_ZIP_BYTES = 5 * 1024 * 1024
 MAX_JSON_BYTES = 1024 * 1024
 HTTP_TIMEOUT = 60
 
-SUITES = ("unit", "integration", "production")
+SUITES = tuple(s for suites in WORKFLOW_SUITES.values() for s in suites)
 OUTCOMES = ("success", "failure", "skipped", "cancelled", "unknown")
 TEST_KEYS = ("total", "passed", "failed", "errors", "skipped", "todo")
 COVERAGE_REQUIRED = ("lines", "branches")
 COVERAGE_OPTIONAL = ("functions", "statements")
 HEARTBEAT_INTERVAL = timedelta(hours=1)  # cada quant es renova data/status.json
+
+# Ampliació E2E
+CASE_STATUSES = ("passed", "failed", "flaky", "skipped")
+STEP_STATUSES = ("passed", "failed")
+MAX_CASES = 300
+MAX_STEPS = 40
+MAX_TITLE = 200
+MAX_REF = 200
 
 
 class RateLimited(Exception):
@@ -153,6 +165,81 @@ def _valid_ratio(value):
             and 0 <= value["covered"] <= value["total"])
 
 
+def _truncate(value, limit=MAX_TITLE):
+    return value[:limit]
+
+
+def _valid_duration(value):
+    return (isinstance(value, (int, float)) and not isinstance(value, bool)
+            and math.isfinite(value) and value >= 0)
+
+
+def normalize_step(step):
+    """Retorna el pas normalitzat o None si no és vàlid (es descarta)."""
+    if not isinstance(step, dict):
+        return None
+    title, status = step.get("title"), step.get("status")
+    if not isinstance(title, str) or not title or status not in STEP_STATUSES:
+        return None
+    if not _valid_duration(step.get("duration_seconds")):
+        return None
+    return {"title": _truncate(title), "status": status,
+            "duration_seconds": step["duration_seconds"]}
+
+
+def normalize_case(case):
+    """Retorna el cas normalitzat o None si no és vàlid (es descarta)."""
+    if not isinstance(case, dict):
+        return None
+    title, status = case.get("title"), case.get("status")
+    if not isinstance(title, str) or not title or status not in CASE_STATUSES:
+        return None
+    if not _valid_duration(case.get("duration_seconds")):
+        return None
+    file = case.get("file")
+    raw_steps = case.get("steps")
+    steps = []
+    if isinstance(raw_steps, list):
+        for step in raw_steps[:MAX_STEPS]:
+            norm = normalize_step(step)
+            if norm is not None:
+                steps.append(norm)
+    return {"title": _truncate(title),
+            "file": _truncate(file) if isinstance(file, str) else "",
+            "status": status,
+            "duration_seconds": case["duration_seconds"],
+            "steps": steps}
+
+
+def normalize_cases(raw):
+    if not isinstance(raw, list):
+        return []
+    out = []
+    for case in raw[:MAX_CASES]:
+        norm = normalize_case(case)
+        if norm is not None:
+            out.append(norm)
+    return out
+
+
+def valid_report_url(value):
+    if not isinstance(value, str) or not value.startswith("https://"):
+        return None
+    parsed = urllib.parse.urlparse(value)
+    host = parsed.hostname or ""
+    if parsed.scheme != "https" or parsed.username or parsed.password:
+        return None
+    if not host.endswith(".surge.sh") or len(host) <= len(".surge.sh") or len(value) > 500:
+        return None
+    return value
+
+
+def valid_paired_ref(value):
+    if isinstance(value, str) and 0 < len(value) <= MAX_REF:
+        return value
+    return None
+
+
 def _reject_constant(name):
     raise ValueError(f"constant no vàlida a JSON: {name}")
 
@@ -177,6 +264,8 @@ def validate_metrics(doc, component, suite, run_id):
     tests = doc.get("tests")
     if not isinstance(tests, dict) or not all(_count_or_none(tests.get(k)) for k in TEST_KEYS):
         raise ValueError("tests no vàlid")
+    if suite == "e2e" and not _count_or_none(tests.get("flaky")):
+        raise ValueError("tests.flaky no vàlid")
     if not _duration_or_none(doc.get("duration_seconds")):
         raise ValueError("duration_seconds no vàlid")
     coverage = doc.get("coverage")
@@ -203,12 +292,18 @@ def validate_metrics(doc, component, suite, run_id):
             if key in coverage:
                 normalized_cov[key] = {"covered": coverage[key]["covered"],
                                        "total": coverage[key]["total"]}
-    return {
+    result = {
         "outcome": doc["outcome"],
         "tests": {k: tests.get(k) for k in TEST_KEYS},
         "duration_seconds": doc.get("duration_seconds"),
         "coverage": normalized_cov,
-    }, pr
+    }
+    if suite == "e2e":
+        result["tests"]["flaky"] = tests.get("flaky")
+        result["cases"] = normalize_cases(doc.get("cases"))
+        result["report_url"] = valid_report_url(doc.get("report_url"))
+        result["paired_ref"] = valid_paired_ref(doc.get("paired_ref"))
+    return result, pr
 
 
 def read_metrics_from_zip(data, suite):
@@ -282,11 +377,11 @@ def _is_same_repo(run, repo):
     return isinstance(name, str) and name.lower() == repo.lower()
 
 
-def list_candidate_runs(repo, known, checked, token):
-    """Execucions completades recents que encara no s'han processat."""
+def list_candidate_runs(repo, workflow_file, known, checked, token):
+    """Execucions completades recents d'un workflow que encara no s'han processat."""
     candidates = []
     for page in range(1, MAX_PAGES + 1):
-        data = api_json(f"/repos/{repo}/actions/workflows/{WORKFLOW}/runs"
+        data = api_json(f"/repos/{repo}/actions/workflows/{workflow_file}/runs"
                         f"?status=completed&per_page=100&page={page}", token)
         runs = data.get("workflow_runs", [])
         for run in runs:
@@ -303,7 +398,7 @@ def list_candidate_runs(repo, known, checked, token):
     return candidates[:RUNS_TO_EXAMINE]
 
 
-def collect_run(repo, component, run, token):
+def collect_run(repo, component, workflow, run, token):
     """Retorna l'entrada de run, o None si no té mètriques vàlides."""
     run_id = str(run["id"])
     arts = api_json(f"/repos/{repo}/actions/runs/{run_id}/artifacts?per_page=100", token)
@@ -314,7 +409,7 @@ def collect_run(repo, component, run, token):
         if not name.startswith("test-metrics-") or art.get("expired"):
             continue
         suite = name[len("test-metrics-"):]
-        if suite not in SUITES:
+        if suite not in WORKFLOW_SUITES[workflow]:
             warn(f"{repo} #{run_id}: suite desconeguda '{suite}'")
             continue
         try:
@@ -356,8 +451,40 @@ def collect_run(repo, component, run, token):
         "pr": pr_number,
         "created_at": run.get("created_at"),
         "conclusion": run.get("conclusion"),
+        "workflow": workflow,
         "suites": suites,
     }
+
+
+def _branch(run):
+    ref = run.get("ref")
+    return ref[len("refs/heads/"):] if isinstance(ref, str) and ref.startswith("refs/heads/") else ref
+
+
+def prune_cases(runs):
+    """Treu el detall de "cases" de les execucions E2E que la pàgina no llegeix.
+
+    La pàgina només mostra els casos de l'última execució E2E de cada branca (o d'una
+    execució d'un altre esdeveniment del mateix commit), així que només es conserven
+    aquests, amb un màxim de MAX_RUNS_WITH_CASES execucions per fitxer. De les altres
+    es mantenen els recomptes, el resultat, la durada, report_url i paired_ref, que
+    són els que fan servir les tendències. `runs` ha d'anar de més nova a més antiga."""
+    newest_sha = {}
+    keep = set()
+    for run in runs:
+        if run.get("workflow") != "e2e":
+            continue
+        branch = _branch(run)
+        if branch not in newest_sha:
+            newest_sha[branch] = run.get("sha")
+        if run.get("sha") == newest_sha[branch] and len(keep) < MAX_RUNS_WITH_CASES:
+            keep.add(run["id"])
+    for run in runs:
+        if run.get("workflow") != "e2e" or run["id"] in keep:
+            continue
+        for suite in (run.get("suites") or {}).values():
+            if isinstance(suite, dict):
+                suite.pop("cases", None)
 
 
 def process_component(component, token):
@@ -369,35 +496,66 @@ def process_component(component, token):
     checked = list(state_all.get(component, {}).get("checked", []))
     checked_set = set(checked)
 
-    runs_by_id = {r["id"]: r for r in existing}
+    runs_by_id = {}
+    for r in existing:
+        if isinstance(r, dict) and "id" in r:
+            # els registres antics no tenen "workflow": equivalen a "ci"
+            r = dict(r)
+            r["workflow"] = r.get("workflow") if r.get("workflow") in WORKFLOWS else "ci"
+            runs_by_id[r["id"]] = r
     known = {rid: r.get("attempt", 1) for rid, r in runs_by_id.items()}
     rate_limited = False
     transient = 0
     try:
-        for run in list_candidate_runs(repo, known, checked_set, token):
+        for workflow, workflow_file in WORKFLOWS.items():
             try:
-                entry = collect_run(repo, component, run, token)
-            except TransientError as err:
-                # no es desa ni es marca com a revisada: es reintentarà a la propera recollida
-                warn(f"{repo} #{run['id']}: error temporal, es reintentarà ({err})")
+                candidates = list_candidate_runs(repo, workflow_file, known, checked_set, token)
+            except RateLimited:
+                raise
+            except urllib.error.HTTPError as err:
+                if err.code == 404:
+                    # el workflow encara no existeix al repositori: no hi ha res a recollir
+                    warn(f"{repo}: no hi ha el workflow {workflow_file}")
+                    continue
+                if err.code >= 500 or err.code == 408:
+                    warn(f"{repo} {workflow_file}: error temporal, es reintentarà (HTTP {err.code})")
+                    transient += 1
+                    continue
+                raise
+            except (urllib.error.URLError, OSError) as err:
+                warn(f"{repo} {workflow_file}: error temporal, es reintentarà ({err})")
                 transient += 1
                 continue
-            if entry is not None:
-                runs_by_id[entry["id"]] = entry
-                continue
-            created = run.get("created_at")
-            try:
-                old_enough = datetime.now(timezone.utc) - parse_ts(created) > GRACE_PERIOD
-            except (TypeError, ValueError):
-                old_enough = False
-            if old_enough:
-                checked.append(str(run["id"]))
+            for run in candidates:
+                try:
+                    entry = collect_run(repo, component, workflow, run, token)
+                except TransientError as err:
+                    # no es desa ni es marca com a revisada: es reintentarà a la propera recollida
+                    warn(f"{repo} #{run['id']}: error temporal, es reintentarà ({err})")
+                    transient += 1
+                    continue
+                if entry is not None:
+                    runs_by_id[entry["id"]] = entry
+                    continue
+                created = run.get("created_at")
+                try:
+                    old_enough = datetime.now(timezone.utc) - parse_ts(created) > GRACE_PERIOD
+                except (TypeError, ValueError):
+                    old_enough = False
+                if old_enough:
+                    checked.append(str(run["id"]))
     except RateLimited as err:
         warn(f"{component}: límit de taxa ({err}); es desa el que s'ha recollit")
         rate_limited = True
 
-    runs = sorted(runs_by_id.values(), key=lambda r: (r["created_at"], int(r["id"])), reverse=True)
-    runs = runs[:MAX_RUNS_STORED]
+    # el límit s'aplica per workflow perquè les E2E no expulsin les de CI ni al revés
+    runs = []
+    for workflow in WORKFLOWS:
+        group = sorted((r for r in runs_by_id.values() if r["workflow"] == workflow),
+                       key=lambda r: (r["created_at"], int(r["id"])), reverse=True)
+        runs.extend(group[:MAX_RUNS_STORED])
+    runs.sort(key=lambda r: (r["created_at"], int(r["id"])), reverse=True)
+    prune_cases(runs)
     kept = {r["id"] for r in runs}
     checked = [rid for rid in dict.fromkeys(checked) if rid not in kept][-MAX_CHECKED_STORED:]
     return {"component": component, "runs": runs, "checked": checked,
