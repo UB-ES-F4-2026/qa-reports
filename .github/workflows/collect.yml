@@ -1,0 +1,47 @@
+name: Recollida de mètriques
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/collect.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: recollida-metriques
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    name: Recull les mètriques
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+
+      - name: Executa el recol·lector
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/collect.py
+
+      - name: Desa els canvis a data/
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Sense canvis."
+            exit 0
+          fi
+          git commit -m "data: actualitza les mètriques"
+          if ! (git pull --rebase && git push); then
+            echo "Reintentant el push..."
+            git pull --rebase
+            git push
+          fi

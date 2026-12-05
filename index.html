@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Qualitat de les proves · Fintech</title>
+  <meta name="description" content="Estat de les proves automàtiques del backend i el frontend.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#estat">Salta al contingut</a>
+
+  <header class="masthead">
+    <div class="wrap">
+      <p class="kicker">Fintech · Qualitat de les proves</p>
+      <h1 id="headline" class="headline" aria-live="polite">Carregant les dades…</h1>
+      <p id="updated" class="updated"></p>
+      <div class="controls">
+        <label for="branch" class="control-label">Branca de referència</label>
+        <select id="branch" class="select" disabled></select>
+      </div>
+      <div id="alerts" class="alerts" role="status"></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="estat" class="block" aria-labelledby="h-estat">
+      <h2 id="h-estat" class="block-title"><span class="num">01</span> Estat actual</h2>
+      <div id="cards" class="cards"></div>
+    </section>
+
+    <section id="tendencia" class="block" aria-labelledby="h-tend">
+      <h2 id="h-tend" class="block-title"><span class="num">02</span> Tendència</h2>
+      <p class="block-lead">Les últimes execucions de la branca triada, de la més antiga a la més recent.</p>
+      <div id="trends" class="trends"></div>
+    </section>
+
+    <section id="prs" class="block" aria-labelledby="h-prs">
+      <h2 id="h-prs" class="block-title"><span class="num">03</span> Pull requests obertes</h2>
+      <div id="prs-body"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <h2 class="foot-title">Com es llegeix això</h2>
+      <dl class="glossary">
+        <div><dt>Unitàries</dt><dd>Comproven peces de codi petites i aïllades, sense dependències externes.</dd></div>
+        <div><dt>Integració</dt><dd>Comproven que les peces funcionen juntes (per exemple, amb la base de dades).</dd></div>
+        <div><dt>Producció</dt><dd>Repeteix totes les proves sobre la imatge de producció del backend; per això no se suma a les altres.</dd></div>
+        <div><dt>Cobertura</dt><dd>Percentatge de codi que executen les proves unitàries. Al backend només es mesura <code>app.core</code>, <code>app.schemas</code> i <code>app.model_registry</code>, així que no representa tot el codi.</dd></div>
+      </dl>
+      <p class="foot-note">Les dades es recullen automàticament cada ~15 minuts des de GitHub Actions. Una mateixa versió pot tenir dues execucions (una per «push» i una per «pull request»).</p>
+    </div>
+  </footer>
+
+  <noscript><p class="wrap noscript">Aquesta pàgina necessita JavaScript per mostrar els resultats.</p></noscript>
+  <script src="assets/app.js"></script>
+</body>
+</html>
