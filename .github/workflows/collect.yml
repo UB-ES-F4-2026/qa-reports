@@ -4,7 +4,18 @@ on:
   schedule:
     # Minuts desplaçats de les hores punta (:00, :15, :30, :45), en què GitHub endarrereix o descarta execucions.
     - cron: "7,22,37,52 * * * *"
+  # La CI i els E2E de backend i frontend el llancen en acabar (amb el secret QA_REPORTS_TOKEN)
+  # i indiquen quina execució cal esperar. Sense entrades, es pot llançar a mà.
   workflow_dispatch:
+    inputs:
+      repo:
+        description: "Repositori que avisa (backend o frontend)"
+        required: false
+        default: ""
+      run_id:
+        description: "Execució que cal esperar abans de recollir"
+        required: false
+        default: ""
   push:
     branches: [main]
     paths:
@@ -14,15 +25,46 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: recollida-metriques
-  cancel-in-progress: false
-
 jobs:
+  # El recol·lector només llegeix execucions acabades, i l'avís arriba des de dins de l'execució:
+  # s'espera que acabi. Aquest job no té concurrència perquè diverses esperes no es cancel·lin entre elles.
+  wait:
+    name: Espera l'execució que avisa
+    if: github.event_name == 'workflow_dispatch' && inputs.run_id != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions: {}
+    steps:
+      - name: Espera que acabi
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_REPO: ${{ inputs.repo }}
+          SOURCE_RUN_ID: ${{ inputs.run_id }}
+        run: |
+          if [[ ! "$SOURCE_REPO" =~ ^(backend|frontend)$ || ! "$SOURCE_RUN_ID" =~ ^[0-9]+$ ]]; then
+            echo "::warning::Entrades no vàlides; es recull sense esperar."
+            exit 0
+          fi
+          for _ in $(seq 1 60); do
+            status="$(gh api "repos/UB-ES-F4-2026/$SOURCE_REPO/actions/runs/$SOURCE_RUN_ID" --jq .status || echo desconegut)"
+            if [[ "$status" == completed ]]; then
+              echo "L'execució $SOURCE_RUN_ID de $SOURCE_REPO ha acabat."
+              exit 0
+            fi
+            sleep 20
+          done
+          echo "::warning::L'execució $SOURCE_RUN_ID de $SOURCE_REPO no ha acabat en 20 minuts; es recull igualment."
+
   collect:
     name: Recull les mètriques
+    needs: wait
+    # També quan l'espera s'ha omès (cron, push, llançament manual) o ha fallat.
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    concurrency:
+      group: recollida-metriques
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
