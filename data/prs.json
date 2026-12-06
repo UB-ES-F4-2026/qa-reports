@@ -7,7 +7,7 @@
       "head_ref": "task/144-editar-oportunitat",
       "number": 158,
       "title": "feat(opportunity): Permetre editar oportunitats abans de rebre fons",
-      "updated_at": "2026-12-06T15:52:02Z",
+      "updated_at": "2026-12-06T18:34:42Z",
       "url": "https://github.com/UB-ES-F4-2026/backend/pull/158"
     }
   ],
@@ -23,5 +23,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/134"
     }
   ],
-  "updated_at": "2026-12-06T16:55:13Z"
+  "updated_at": "2026-12-06T18:47:20Z"
 }
