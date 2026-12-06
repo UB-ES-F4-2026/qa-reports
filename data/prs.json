@@ -1,37 +1,17 @@
 {
   "backend": [
     {
-      "author": "AlexCervantesCabos",
-      "base_ref": "dev",
-      "draft": false,
-      "head_ref": "task/149-kpi-tests",
-      "number": 154,
-      "title": "CI: mostra els resultats i la cobertura de les proves del backend",
-      "updated_at": "2026-12-05T20:17:50Z",
-      "url": "https://github.com/UB-ES-F4-2026/backend/pull/154"
-    },
-    {
       "author": "SergioEspa",
-      "base_ref": "feat/US03-2",
+      "base_ref": "feat/US06-2",
       "draft": false,
-      "head_ref": "task/140-retirar-compromis",
-      "number": 153,
-      "title": "feat(retirement): Possibilitat de retirar un compromís si encara és possible",
-      "updated_at": "2026-12-04T13:39:29Z",
-      "url": "https://github.com/UB-ES-F4-2026/backend/pull/153"
+      "head_ref": "task/144-editar-oportunitat",
+      "number": 158,
+      "title": "feat(opportunity): Permetre editar oportunitats abans de rebre fons",
+      "updated_at": "2026-12-06T15:52:02Z",
+      "url": "https://github.com/UB-ES-F4-2026/backend/pull/158"
     }
   ],
   "frontend": [
-    {
-      "author": "AlexCervantesCabos",
-      "base_ref": "dev",
-      "draft": false,
-      "head_ref": "task/129-kpi-tests",
-      "number": 135,
-      "title": "CI: mostra els resultats i la cobertura de les proves del frontend",
-      "updated_at": "2026-12-05T20:17:23Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/135"
-    },
     {
       "author": "Punii12",
       "base_ref": "feat/US01-10",
@@ -39,9 +19,9 @@
       "head_ref": "task/117-mi-espacio",
       "number": 134,
       "title": "Feature: Agrupar seccions en <<Mi espacio>>",
-      "updated_at": "2026-12-02T23:44:07Z",
+      "updated_at": "2026-12-06T12:33:59Z",
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/134"
     }
   ],
-  "updated_at": "2026-12-05T20:19:09Z"
+  "updated_at": "2026-12-06T16:55:13Z"
 }
