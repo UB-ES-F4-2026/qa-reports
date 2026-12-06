@@ -2,7 +2,8 @@ name: Recollida de mètriques
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    # Minuts desplaçats de les hores punta (:00, :15, :30, :45), en què GitHub endarrereix o descarta execucions.
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
