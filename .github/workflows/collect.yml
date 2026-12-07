@@ -24,6 +24,7 @@ on:
 
 permissions:
   contents: write
+  pages: write # per tornar a demanar el desplegament de Pages si l'últim ha fallat
 
 jobs:
   # El recol·lector només llegeix execucions acabades, i l'avís arriba des de dins de l'execució:
@@ -71,6 +72,20 @@ jobs:
           # Una execució que ha esperat torn parteix de l'últim main, no del commit que la va disparar:
           # així no desa dades calculades sobre un data/ antic.
           ref: main
+
+      # GitHub Pages publica cada commit de main; si aquell desplegament falla (per exemple, per un
+      # timeout de GitHub), la pàgina es queda amb dades antigues. Aquí es detecta i es torna a demanar.
+      - name: Repara el desplegament de Pages si ha fallat
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          status="$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq .status)"
+          echo "Últim desplegament de Pages: $status"
+          if [[ "$status" == errored ]]; then
+            echo "::warning::L'últim desplegament de Pages va fallar; se'n demana un de nou."
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
+          fi
 
       - name: Executa el recol·lector
         env:
