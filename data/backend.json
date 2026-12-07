@@ -4,6 +4,68 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-06T19:30:16Z",
+      "event": "push",
+      "id": "47691834981",
+      "pr": 158,
+      "ref": "task/144-editar-oportunitat",
+      "sha": "74cde3857083273de0a9b302eb5771195f9e64db",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 112.327,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 324,
+            "skipped": 0,
+            "todo": null,
+            "total": 324
+          }
+        },
+        "production": {
+          "coverage": null,
+          "duration_seconds": 128.262,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 400,
+            "skipped": 0,
+            "todo": null,
+            "total": 400
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 129,
+              "total": 260
+            },
+            "lines": {
+              "covered": 1340,
+              "total": 1636
+            }
+          },
+          "duration_seconds": 0.827,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 76,
+            "skipped": 0,
+            "todo": null,
+            "total": 76
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/47691834981",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-06T18:34:43Z",
       "event": "push",
       "id": "47686126484",
@@ -5110,5 +5172,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-06T18:47:12Z"
+  "updated_at": "2026-12-07T00:43:54Z"
 }
