@@ -16,6 +16,11 @@ on:
         description: "Execució que cal esperar abans de recollir"
         required: false
         default: ""
+      republish:
+        description: "Torna a publicar la pàgina encara que l'últim desplegament no hagi fallat"
+        type: boolean
+        required: false
+        default: false
   push:
     branches: [main]
     paths:
@@ -79,11 +84,12 @@ jobs:
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
+          REPUBLISH: ${{ inputs.republish }}
         run: |
           status="$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq .status)"
           echo "Últim desplegament de Pages: $status"
-          if [[ "$status" == errored ]]; then
-            echo "::warning::L'últim desplegament de Pages va fallar; se'n demana un de nou."
+          if [[ "$status" == errored || "$REPUBLISH" == true ]]; then
+            echo "::warning::Es demana un desplegament nou de Pages (últim estat: $status)."
             gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
           fi
 
