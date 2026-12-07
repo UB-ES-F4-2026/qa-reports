@@ -1,16 +1,6 @@
 {
   "backend": [
     {
-      "author": "xaviiser",
-      "base_ref": "dev",
-      "draft": false,
-      "head_ref": "task/149-kpi-tests",
-      "number": 162,
-      "title": "CI: avisa el panell de proves quan acaben les proves",
-      "updated_at": "2026-12-07T18:38:19Z",
-      "url": "https://github.com/UB-ES-F4-2026/backend/pull/162"
-    },
-    {
       "author": "SergioEspa",
       "base_ref": "feat/US06-2",
       "draft": false,
@@ -53,5 +43,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/134"
     }
   ],
-  "updated_at": "2026-12-07T18:38:51Z"
+  "updated_at": "2026-12-07T18:57:06Z"
 }
