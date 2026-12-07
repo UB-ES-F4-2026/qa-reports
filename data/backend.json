@@ -4,6 +4,192 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-07T18:24:16Z",
+      "event": "push",
+      "id": "47890203066",
+      "pr": null,
+      "ref": "feat/US07-0",
+      "sha": "19714f431b69e56dde7f0efe2a599ba955825bc8",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 92.46,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 300,
+            "skipped": 0,
+            "todo": null,
+            "total": 300
+          }
+        },
+        "production": {
+          "coverage": null,
+          "duration_seconds": 99.426,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 349,
+            "skipped": 0,
+            "todo": null,
+            "total": 349
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 92,
+              "total": 190
+            },
+            "lines": {
+              "covered": 1022,
+              "total": 1244
+            }
+          },
+          "duration_seconds": 0.853,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 49,
+            "skipped": 0,
+            "todo": null,
+            "total": 49
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/47890203066",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "created_at": "2026-12-07T18:24:15Z",
+      "event": "push",
+      "id": "47890198619",
+      "pr": null,
+      "ref": "feat/US06-3",
+      "sha": "19714f431b69e56dde7f0efe2a599ba955825bc8",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 69.149,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 300,
+            "skipped": 0,
+            "todo": null,
+            "total": 300
+          }
+        },
+        "production": {
+          "coverage": null,
+          "duration_seconds": 99.34,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 349,
+            "skipped": 0,
+            "todo": null,
+            "total": 349
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 92,
+              "total": 190
+            },
+            "lines": {
+              "covered": 1022,
+              "total": 1244
+            }
+          },
+          "duration_seconds": 0.704,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 49,
+            "skipped": 0,
+            "todo": null,
+            "total": 49
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/47890198619",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "created_at": "2026-12-07T18:24:14Z",
+      "event": "push",
+      "id": "47890194656",
+      "pr": null,
+      "ref": "feat/US05-3",
+      "sha": "19714f431b69e56dde7f0efe2a599ba955825bc8",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 89.94,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 300,
+            "skipped": 0,
+            "todo": null,
+            "total": 300
+          }
+        },
+        "production": {
+          "coverage": null,
+          "duration_seconds": 79.386,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 349,
+            "skipped": 0,
+            "todo": null,
+            "total": 349
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 92,
+              "total": 190
+            },
+            "lines": {
+              "covered": 1022,
+              "total": 1244
+            }
+          },
+          "duration_seconds": 1.025,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 49,
+            "skipped": 0,
+            "todo": null,
+            "total": 49
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/47890194656",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-07T16:15:07Z",
       "event": "push",
       "id": "47864087800",
@@ -6505,5 +6691,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-07T17:01:39Z"
+  "updated_at": "2026-12-07T18:27:56Z"
 }
