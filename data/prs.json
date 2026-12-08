@@ -1,16 +1,5 @@
 {
-  "backend": [
-    {
-      "author": "xgerardlopez",
-      "base_ref": "dev",
-      "draft": false,
-      "head_ref": "feat/US02-4",
-      "number": 171,
-      "title": "US02.4 Completada (Backend)",
-      "updated_at": "2026-12-08T18:02:03Z",
-      "url": "https://github.com/UB-ES-F4-2026/backend/pull/171"
-    }
-  ],
+  "backend": [],
   "frontend": [
     {
       "author": "Punii12",
@@ -23,5 +12,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/134"
     }
   ],
-  "updated_at": "2026-12-08T18:03:19Z"
+  "updated_at": "2026-12-08T18:14:44Z"
 }
