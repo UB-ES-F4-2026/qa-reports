@@ -2,16 +2,26 @@
   "backend": [
     {
       "author": "xgerardlopez",
-      "base_ref": "feat/US07-2",
+      "base_ref": "dev",
       "draft": false,
-      "head_ref": "task/148-completar-adquisicio",
-      "number": 172,
-      "title": "Tasca: Completar una adquisició finançada (US 07.2)",
-      "updated_at": "2026-12-08T19:35:23Z",
-      "url": "https://github.com/UB-ES-F4-2026/backend/pull/172"
+      "head_ref": "feat/US07-2",
+      "number": 173,
+      "title": "US07.2 Completada (Backend)",
+      "updated_at": "2026-12-08T23:29:06Z",
+      "url": "https://github.com/UB-ES-F4-2026/backend/pull/173"
     }
   ],
   "frontend": [
+    {
+      "author": "AlexCervantesCabos",
+      "base_ref": "feat/US03-2",
+      "draft": false,
+      "head_ref": "bug/resum-inversions-completades",
+      "number": 140,
+      "title": "Excloure les inversions completades del saldo reservat",
+      "updated_at": "2026-12-08T22:10:33Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/140"
+    },
     {
       "author": "Punii12",
       "base_ref": "feat/US01-10",
@@ -23,5 +33,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/134"
     }
   ],
-  "updated_at": "2026-12-08T20:18:04Z"
+  "updated_at": "2026-12-08T23:33:17Z"
 }

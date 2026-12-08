@@ -4,6 +4,120 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-08T22:10:22Z",
+      "event": "push",
+      "id": "48173422506",
+      "pr": 140,
+      "ref": "bug/resum-inversions-completades",
+      "sha": "16229a70e0ba002c2991116674773695798b87a9",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 22.66,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 126,
+            "skipped": 0,
+            "todo": 0,
+            "total": 126
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 1387,
+              "total": 1506
+            },
+            "functions": {
+              "covered": 542,
+              "total": 555
+            },
+            "lines": {
+              "covered": 1807,
+              "total": 1843
+            },
+            "statements": {
+              "covered": 2118,
+              "total": 2186
+            }
+          },
+          "duration_seconds": 160.19,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 885,
+            "skipped": 0,
+            "todo": 0,
+            "total": 885
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/48173422506",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "created_at": "2026-12-08T22:02:53Z",
+      "event": "push",
+      "id": "48171995110",
+      "pr": null,
+      "ref": "codex/148-resum-inversions-completades",
+      "sha": "16229a70e0ba002c2991116674773695798b87a9",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 28.12,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 126,
+            "skipped": 0,
+            "todo": 0,
+            "total": 126
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 1387,
+              "total": 1506
+            },
+            "functions": {
+              "covered": 542,
+              "total": 555
+            },
+            "lines": {
+              "covered": 1807,
+              "total": 1843
+            },
+            "statements": {
+              "covered": 2118,
+              "total": 2186
+            }
+          },
+          "duration_seconds": 122.25,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 885,
+            "skipped": 0,
+            "todo": 0,
+            "total": 885
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/48171995110",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-08T17:37:28Z",
       "event": "push",
       "id": "48120513535",
@@ -3396,5 +3510,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-08T17:46:22Z"
+  "updated_at": "2026-12-08T23:33:17Z"
 }
