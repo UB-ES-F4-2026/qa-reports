@@ -3,6 +3,103 @@
   "runs": [
     {
       "attempt": 1,
+      "conclusion": "cancelled",
+      "created_at": "2026-12-08T15:08:58Z",
+      "event": "push",
+      "id": "48089959568",
+      "pr": null,
+      "ref": "task/119-marcador-guardar",
+      "sha": "c75e6da82c31ef027eaa1853eefbd3cd5c038503",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 37.6,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 121,
+            "skipped": 0,
+            "todo": 0,
+            "total": 121
+          }
+        },
+        "unit": {
+          "coverage": null,
+          "duration_seconds": null,
+          "outcome": "cancelled",
+          "tests": {
+            "errors": null,
+            "failed": null,
+            "passed": null,
+            "skipped": null,
+            "todo": null,
+            "total": null
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/48089959568",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "created_at": "2026-12-08T10:13:27Z",
+      "event": "push",
+      "id": "48037459469",
+      "pr": 136,
+      "ref": "task/121-retirar-compromis",
+      "sha": "da282d3e0988f3726c0c0b71873be9f75c8a937e",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 37.36,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 124,
+            "skipped": 0,
+            "todo": 0,
+            "total": 124
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 1383,
+              "total": 1502
+            },
+            "functions": {
+              "covered": 540,
+              "total": 553
+            },
+            "lines": {
+              "covered": 1803,
+              "total": 1839
+            },
+            "statements": {
+              "covered": 2113,
+              "total": 2181
+            }
+          },
+          "duration_seconds": 107.91,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 883,
+            "skipped": 0,
+            "todo": 0,
+            "total": 883
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/48037459469",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
       "conclusion": "success",
       "created_at": "2026-12-07T19:02:55Z",
       "event": "push",
@@ -3071,5 +3168,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-07T19:06:52Z"
+  "updated_at": "2026-12-08T15:12:20Z"
 }
