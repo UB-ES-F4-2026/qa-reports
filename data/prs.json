@@ -1,16 +1,5 @@
 {
-  "backend": [
-    {
-      "author": "xgerardlopez",
-      "base_ref": "dev",
-      "draft": false,
-      "head_ref": "feat/US07-2",
-      "number": 173,
-      "title": "US07.2 Completada (Backend)",
-      "updated_at": "2026-12-08T23:33:46Z",
-      "url": "https://github.com/UB-ES-F4-2026/backend/pull/173"
-    }
-  ],
+  "backend": [],
   "frontend": [
     {
       "author": "AlexCervantesCabos",
@@ -33,5 +22,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/134"
     }
   ],
-  "updated_at": "2026-12-08T23:34:33Z"
+  "updated_at": "2026-12-08T23:47:31Z"
 }
