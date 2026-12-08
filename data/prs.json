@@ -1,16 +1,5 @@
 {
-  "backend": [
-    {
-      "author": "SergioEspa",
-      "base_ref": "feat/US06-2",
-      "draft": false,
-      "head_ref": "task/144-editar-oportunitat",
-      "number": 158,
-      "title": "feat(opportunity): Permetre editar oportunitats abans de rebre fons",
-      "updated_at": "2026-12-07T21:01:39Z",
-      "url": "https://github.com/UB-ES-F4-2026/backend/pull/158"
-    }
-  ],
+  "backend": [],
   "frontend": [
     {
       "author": "Lordeblader",
@@ -19,7 +8,7 @@
       "head_ref": "task/121-retirar-compromis",
       "number": 136,
       "title": "feat(investments): botó i flux «Retirar compromiso» a Mis inversiones (US03.2)",
-      "updated_at": "2026-12-07T15:04:12Z",
+      "updated_at": "2026-12-08T00:23:15Z",
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/136"
     },
     {
@@ -33,5 +22,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/134"
     }
   ],
-  "updated_at": "2026-12-07T21:04:18Z"
+  "updated_at": "2026-12-08T07:56:00Z"
 }
