@@ -4,6 +4,68 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-08T19:30:15Z",
+      "event": "push",
+      "id": "48142793948",
+      "pr": 172,
+      "ref": "task/148-completar-adquisicio",
+      "sha": "4a095a692117b2b363f3ca3c92cd05e91b037281",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 170.355,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 348,
+            "skipped": 0,
+            "todo": null,
+            "total": 348
+          }
+        },
+        "production": {
+          "coverage": null,
+          "duration_seconds": 172.411,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 407,
+            "skipped": 0,
+            "todo": null,
+            "total": 407
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 122,
+              "total": 232
+            },
+            "lines": {
+              "covered": 1172,
+              "total": 1424
+            }
+          },
+          "duration_seconds": 1.033,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 59,
+            "skipped": 0,
+            "todo": null,
+            "total": 59
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/48142793948",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-08T18:09:43Z",
       "event": "push",
       "id": "48126862673",
@@ -11373,5 +11435,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-08T18:14:37Z"
+  "updated_at": "2026-12-08T20:17:57Z"
 }
