@@ -1,5 +1,16 @@
 {
-  "backend": [],
+  "backend": [
+    {
+      "author": "SergioEspa",
+      "base_ref": "feat/US06-2",
+      "draft": false,
+      "head_ref": "task/145-cancelar-oportunitat",
+      "number": 174,
+      "title": "feat(opportunity): Possibilitat de cancel·lar oportunitats abans de rebre fons",
+      "updated_at": "2026-12-09T18:20:29Z",
+      "url": "https://github.com/UB-ES-F4-2026/backend/pull/174"
+    }
+  ],
   "frontend": [
     {
       "author": "AlexCervantesCabos",
@@ -22,5 +33,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/134"
     }
   ],
-  "updated_at": "2026-12-08T23:47:31Z"
+  "updated_at": "2026-12-09T18:51:29Z"
 }

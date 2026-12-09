@@ -4,6 +4,68 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-09T15:09:35Z",
+      "event": "push",
+      "id": "48332756977",
+      "pr": 174,
+      "ref": "task/145-cancelar-oportunitat",
+      "sha": "50db701f4b1e372f2d5249e2e102e772a47de87d",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 115.101,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 342,
+            "skipped": 0,
+            "todo": null,
+            "total": 342
+          }
+        },
+        "production": {
+          "coverage": null,
+          "duration_seconds": 143.308,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 422,
+            "skipped": 0,
+            "todo": null,
+            "total": 422
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 135,
+              "total": 268
+            },
+            "lines": {
+              "covered": 1375,
+              "total": 1689
+            }
+          },
+          "duration_seconds": 0.874,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 80,
+            "skipped": 0,
+            "todo": null,
+            "total": 80
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/48332756977",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-08T23:42:53Z",
       "event": "push",
       "id": "48189307771",
@@ -11837,5 +11899,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-08T23:48:47Z"
+  "updated_at": "2026-12-09T18:51:19Z"
 }
