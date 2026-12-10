@@ -1,5 +1,16 @@
 {
-  "backend": [],
+  "backend": [
+    {
+      "author": "SergioEspa",
+      "base_ref": "dev",
+      "draft": false,
+      "head_ref": "feat/US06-2",
+      "number": 175,
+      "title": "Tasques de la feature de backend associada a la US06.2 finalitzades",
+      "updated_at": "2026-12-10T12:20:48Z",
+      "url": "https://github.com/UB-ES-F4-2026/backend/pull/175"
+    }
+  ],
   "frontend": [
     {
       "author": "martibatista03",
@@ -22,5 +33,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/140"
     }
   ],
-  "updated_at": "2026-12-10T11:50:20Z"
+  "updated_at": "2026-12-10T12:23:33Z"
 }
