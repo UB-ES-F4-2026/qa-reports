@@ -2,6 +2,16 @@
   "backend": [],
   "frontend": [
     {
+      "author": "Punii12",
+      "base_ref": "feat/US05-3",
+      "draft": false,
+      "head_ref": "task/122-pagina-notificaciones",
+      "number": 146,
+      "title": "Tasca: Pàgina de notificacions (US 05.3)",
+      "updated_at": "2026-12-10T22:28:33Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/146"
+    },
+    {
       "author": "AlexCervantesCabos",
       "base_ref": "feat/US02-4",
       "draft": true,
@@ -22,5 +32,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/140"
     }
   ],
-  "updated_at": "2026-12-10T22:28:08Z"
+  "updated_at": "2026-12-10T22:29:08Z"
 }
