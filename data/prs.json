@@ -13,6 +13,16 @@
   ],
   "frontend": [
     {
+      "author": "Punii12",
+      "base_ref": "dev",
+      "draft": false,
+      "head_ref": "feat/US01-10",
+      "number": 143,
+      "title": "US01.10- Accedir al meu espai personal",
+      "updated_at": "2026-12-10T15:34:04Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/143"
+    },
+    {
       "author": "martibatista03",
       "base_ref": "feat/US02-4",
       "draft": false,
@@ -33,5 +43,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/140"
     }
   ],
-  "updated_at": "2026-12-10T15:33:45Z"
+  "updated_at": "2026-12-10T15:36:03Z"
 }
