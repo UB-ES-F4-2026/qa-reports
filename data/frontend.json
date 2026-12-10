@@ -3,6 +3,63 @@
   "runs": [
     {
       "attempt": 1,
+      "conclusion": "success",
+      "created_at": "2026-12-10T22:27:13Z",
+      "event": "push",
+      "id": "48662499881",
+      "pr": 145,
+      "ref": "bug/119-sincronitzacio-marcador",
+      "sha": "a3b9e438f2440bdf7a896a427bc257d25790680f",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 27.55,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 131,
+            "skipped": 0,
+            "todo": 0,
+            "total": 131
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 1474,
+              "total": 1644
+            },
+            "functions": {
+              "covered": 571,
+              "total": 596
+            },
+            "lines": {
+              "covered": 1874,
+              "total": 1927
+            },
+            "statements": {
+              "covered": 2201,
+              "total": 2300
+            }
+          },
+          "duration_seconds": 128.03,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 973,
+            "skipped": 0,
+            "todo": 0,
+            "total": 973
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/48662499881",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
       "conclusion": "cancelled",
       "created_at": "2026-12-10T22:26:52Z",
       "event": "push",
@@ -5395,5 +5452,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-10T22:29:07Z"
+  "updated_at": "2026-12-10T22:31:07Z"
 }
