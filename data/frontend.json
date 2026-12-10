@@ -4,6 +4,63 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-10T11:46:52Z",
+      "event": "push",
+      "id": "48538832668",
+      "pr": 141,
+      "ref": "task/119-marcador-guardar",
+      "sha": "03048b508cf217b4ce6e647baaa1f4951cf006de",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 27.83,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 121,
+            "skipped": 0,
+            "todo": 0,
+            "total": 121
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 1371,
+              "total": 1487
+            },
+            "functions": {
+              "covered": 527,
+              "total": 540
+            },
+            "lines": {
+              "covered": 1751,
+              "total": 1787
+            },
+            "statements": {
+              "covered": 2053,
+              "total": 2123
+            }
+          },
+          "duration_seconds": 106.19,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 864,
+            "skipped": 0,
+            "todo": 0,
+            "total": 864
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/48538832668",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-08T22:10:22Z",
       "event": "push",
       "id": "48173422506",
@@ -3510,5 +3567,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-08T23:33:17Z"
+  "updated_at": "2026-12-10T11:50:20Z"
 }

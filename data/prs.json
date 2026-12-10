@@ -1,17 +1,16 @@
 {
-  "backend": [
-    {
-      "author": "SergioEspa",
-      "base_ref": "feat/US06-2",
-      "draft": false,
-      "head_ref": "task/145-cancelar-oportunitat",
-      "number": 174,
-      "title": "feat(opportunity): Possibilitat de cancel·lar oportunitats abans de rebre fons",
-      "updated_at": "2026-12-09T23:05:09Z",
-      "url": "https://github.com/UB-ES-F4-2026/backend/pull/174"
-    }
-  ],
+  "backend": [],
   "frontend": [
+    {
+      "author": "martibatista03",
+      "base_ref": "feat/US02-4",
+      "draft": false,
+      "head_ref": "task/119-marcador-guardar",
+      "number": 141,
+      "title": "Tasca 119: Afegir marcador per guardar oportunitats",
+      "updated_at": "2026-12-10T11:49:14Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/141"
+    },
     {
       "author": "AlexCervantesCabos",
       "base_ref": "feat/US03-2",
@@ -23,5 +22,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/140"
     }
   ],
-  "updated_at": "2026-12-10T07:58:52Z"
+  "updated_at": "2026-12-10T11:50:20Z"
 }
