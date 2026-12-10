@@ -13,16 +13,6 @@
     },
     {
       "author": "AlexCervantesCabos",
-      "base_ref": "feat/US02-4",
-      "draft": true,
-      "head_ref": "bug/119-sincronitzacio-marcador",
-      "number": 145,
-      "title": "Sincronitza el marcador entre el catàleg i la fitxa",
-      "updated_at": "2026-12-10T22:27:16Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/145"
-    },
-    {
-      "author": "AlexCervantesCabos",
       "base_ref": "feat/US03-2",
       "draft": false,
       "head_ref": "bug/resum-inversions-completades",
@@ -32,5 +22,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/140"
     }
   ],
-  "updated_at": "2026-12-10T22:29:08Z"
+  "updated_at": "2026-12-10T22:38:08Z"
 }
