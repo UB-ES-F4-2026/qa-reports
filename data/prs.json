@@ -2,16 +2,6 @@
   "backend": [],
   "frontend": [
     {
-      "author": "martibatista03",
-      "base_ref": "feat/US02-4",
-      "draft": false,
-      "head_ref": "task/120-pagina-oportunitats-guardades",
-      "number": 144,
-      "title": "afegida la pàgina on es tenen les oportunitats guardades, dins de Mi …",
-      "updated_at": "2026-12-10T22:12:05Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/144"
-    },
-    {
       "author": "AlexCervantesCabos",
       "base_ref": "feat/US03-2",
       "draft": false,
@@ -22,5 +12,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/140"
     }
   ],
-  "updated_at": "2026-12-10T22:16:04Z"
+  "updated_at": "2026-12-10T22:25:53Z"
 }
