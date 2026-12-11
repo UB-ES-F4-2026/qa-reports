@@ -2,16 +2,6 @@
   "backend": [],
   "frontend": [
     {
-      "author": "AlexCervantesCabos",
-      "base_ref": "dev",
-      "draft": false,
-      "head_ref": "bug/131-galeria-imagenes",
-      "number": 151,
-      "title": "fix: mostrar la galeria completa de les oportunitats",
-      "updated_at": "2026-12-11T17:06:12Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/151"
-    },
-    {
       "author": "martibatista03",
       "base_ref": "feat/US07",
       "draft": false,
@@ -32,5 +22,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/140"
     }
   ],
-  "updated_at": "2026-12-11T17:06:38Z"
+  "updated_at": "2026-12-11T17:11:46Z"
 }
