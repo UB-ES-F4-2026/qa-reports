@@ -4,6 +4,120 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-11T15:57:15Z",
+      "event": "pull_request",
+      "id": "48819402721",
+      "pr": 149,
+      "ref": "bug/133-detalle-inmobiliario-publico",
+      "sha": "4667b4a6592b74bc315e9489bc10bcc6e560ff0f",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 40.35,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 131,
+            "skipped": 0,
+            "todo": 0,
+            "total": 131
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 1471,
+              "total": 1639
+            },
+            "functions": {
+              "covered": 563,
+              "total": 587
+            },
+            "lines": {
+              "covered": 1858,
+              "total": 1910
+            },
+            "statements": {
+              "covered": 2186,
+              "total": 2282
+            }
+          },
+          "duration_seconds": 133.62,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 979,
+            "skipped": 0,
+            "todo": 0,
+            "total": 979
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/48819402721",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
+      "created_at": "2026-12-11T15:57:09Z",
+      "event": "push",
+      "id": "48819386203",
+      "pr": 149,
+      "ref": "bug/133-detalle-inmobiliario-publico",
+      "sha": "4667b4a6592b74bc315e9489bc10bcc6e560ff0f",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 36.67,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 131,
+            "skipped": 0,
+            "todo": 0,
+            "total": 131
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 1471,
+              "total": 1639
+            },
+            "functions": {
+              "covered": 563,
+              "total": 587
+            },
+            "lines": {
+              "covered": 1858,
+              "total": 1910
+            },
+            "statements": {
+              "covered": 2186,
+              "total": 2282
+            }
+          },
+          "duration_seconds": 125.74,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 979,
+            "skipped": 0,
+            "todo": 0,
+            "total": 979
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/48819386203",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-11T15:48:11Z",
       "event": "push",
       "id": "48817689844",
@@ -8638,5 +8752,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-11T15:52:13Z"
+  "updated_at": "2026-12-11T16:00:44Z"
 }

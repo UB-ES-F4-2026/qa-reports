@@ -5,6 +5,16 @@
       "author": "AlexCervantesCabos",
       "base_ref": "dev",
       "draft": true,
+      "head_ref": "bug/133-detalle-inmobiliario-publico",
+      "number": 149,
+      "title": "fix: permetre consultar el detall immobiliari sense sessió",
+      "updated_at": "2026-12-11T15:57:11Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/149"
+    },
+    {
+      "author": "AlexCervantesCabos",
+      "base_ref": "dev",
+      "draft": true,
       "head_ref": "bug/130-participacion-estimada",
       "number": 148,
       "title": "fix: amagar la participació estimada amb imports superiors al pendent",
@@ -22,5 +32,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/140"
     }
   ],
-  "updated_at": "2026-12-11T13:16:32Z"
+  "updated_at": "2026-12-11T16:00:44Z"
 }
