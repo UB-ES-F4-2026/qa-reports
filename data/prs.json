@@ -2,6 +2,16 @@
   "backend": [],
   "frontend": [
     {
+      "author": "Punii12",
+      "base_ref": "dev",
+      "draft": false,
+      "head_ref": "feat/US05-3",
+      "number": 152,
+      "title": "US05.3: Rebre novetats sobre les meves inversions",
+      "updated_at": "2026-12-11T19:27:22Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/152"
+    },
+    {
       "author": "martibatista03",
       "base_ref": "feat/US07",
       "draft": false,
@@ -22,5 +32,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/140"
     }
   ],
-  "updated_at": "2026-12-11T17:11:46Z"
+  "updated_at": "2026-12-11T19:31:15Z"
 }
