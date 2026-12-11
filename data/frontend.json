@@ -4,6 +4,63 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-11T16:09:25Z",
+      "event": "push",
+      "id": "48821715812",
+      "pr": 150,
+      "ref": "task/126-crear-panell-moderacio",
+      "sha": "886e3c312ef0f7e7f66aff7d2b367b8520612449",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 36.86,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 131,
+            "skipped": 0,
+            "todo": 0,
+            "total": 131
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 1525,
+              "total": 1696
+            },
+            "functions": {
+              "covered": 596,
+              "total": 621
+            },
+            "lines": {
+              "covered": 1924,
+              "total": 1977
+            },
+            "statements": {
+              "covered": 2265,
+              "total": 2364
+            }
+          },
+          "duration_seconds": 136.11,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 1023,
+            "skipped": 0,
+            "todo": 0,
+            "total": 1023
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/48821715812",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-11T15:57:15Z",
       "event": "pull_request",
       "id": "48819402721",
@@ -9915,5 +9972,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-11T16:02:26Z"
+  "updated_at": "2026-12-11T16:13:08Z"
 }
