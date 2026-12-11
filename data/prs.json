@@ -2,6 +2,36 @@
   "backend": [],
   "frontend": [
     {
+      "author": "AlexCervantesCabos",
+      "base_ref": "dev",
+      "draft": false,
+      "head_ref": "bug/131-galeria-imagenes",
+      "number": 151,
+      "title": "fix: mostrar la galeria completa de les oportunitats",
+      "updated_at": "2026-12-11T17:01:56Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/151"
+    },
+    {
+      "author": "AlexCervantesCabos",
+      "base_ref": "dev",
+      "draft": false,
+      "head_ref": "bug/133-detalle-inmobiliario-publico",
+      "number": 149,
+      "title": "fix: permetre consultar el detall immobiliari sense sessió",
+      "updated_at": "2026-12-11T17:01:54Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/149"
+    },
+    {
+      "author": "AlexCervantesCabos",
+      "base_ref": "dev",
+      "draft": false,
+      "head_ref": "bug/130-participacion-estimada",
+      "number": 148,
+      "title": "fix: amagar la participació estimada amb imports superiors al pendent",
+      "updated_at": "2026-12-11T17:01:52Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/148"
+    },
+    {
       "author": "martibatista03",
       "base_ref": "feat/US07",
       "draft": false,
@@ -10,26 +40,6 @@
       "title": "creat panell de moderació",
       "updated_at": "2026-12-11T16:10:22Z",
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/150"
-    },
-    {
-      "author": "AlexCervantesCabos",
-      "base_ref": "dev",
-      "draft": true,
-      "head_ref": "bug/133-detalle-inmobiliario-publico",
-      "number": 149,
-      "title": "fix: permetre consultar el detall immobiliari sense sessió",
-      "updated_at": "2026-12-11T16:01:37Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/149"
-    },
-    {
-      "author": "AlexCervantesCabos",
-      "base_ref": "dev",
-      "draft": true,
-      "head_ref": "bug/130-participacion-estimada",
-      "number": 148,
-      "title": "fix: amagar la participació estimada amb imports superiors al pendent",
-      "updated_at": "2026-12-11T13:16:03Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/148"
     },
     {
       "author": "AlexCervantesCabos",
@@ -42,5 +52,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/140"
     }
   ],
-  "updated_at": "2026-12-11T16:13:08Z"
+  "updated_at": "2026-12-11T17:03:00Z"
 }

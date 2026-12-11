@@ -4,6 +4,63 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-11T16:59:58Z",
+      "event": "pull_request",
+      "id": "48831253919",
+      "pr": 151,
+      "ref": "bug/131-galeria-imagenes",
+      "sha": "aba293ed529b0651c96c9f216655d52ad95ce641",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 38.07,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 133,
+            "skipped": 0,
+            "todo": 0,
+            "total": 133
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 1484,
+              "total": 1657
+            },
+            "functions": {
+              "covered": 573,
+              "total": 597
+            },
+            "lines": {
+              "covered": 1878,
+              "total": 1930
+            },
+            "statements": {
+              "covered": 2205,
+              "total": 2304
+            }
+          },
+          "duration_seconds": 102.47,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 982,
+            "skipped": 0,
+            "todo": 0,
+            "total": 982
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/48831253919",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-11T16:09:25Z",
       "event": "push",
       "id": "48821715812",
@@ -9972,5 +10029,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-11T16:13:08Z"
+  "updated_at": "2026-12-11T17:03:00Z"
 }
