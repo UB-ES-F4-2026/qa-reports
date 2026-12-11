@@ -8,7 +8,7 @@
       "head_ref": "bug/130-participacion-estimada",
       "number": 148,
       "title": "fix: amagar la participació estimada amb imports superiors al pendent",
-      "updated_at": "2026-12-11T13:11:52Z",
+      "updated_at": "2026-12-11T13:16:03Z",
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/148"
     },
     {
@@ -22,5 +22,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/140"
     }
   ],
-  "updated_at": "2026-12-11T13:14:05Z"
+  "updated_at": "2026-12-11T13:16:32Z"
 }
