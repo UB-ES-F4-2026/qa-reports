@@ -2,16 +2,6 @@
   "backend": [],
   "frontend": [
     {
-      "author": "martibatista03",
-      "base_ref": "dev",
-      "draft": false,
-      "head_ref": "feat/US02-4",
-      "number": 147,
-      "title": "feat: completar les oportunitats guardades de la US02.4",
-      "updated_at": "2026-12-11T09:02:57Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/147"
-    },
-    {
       "author": "AlexCervantesCabos",
       "base_ref": "feat/US03-2",
       "draft": false,
@@ -22,5 +12,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/140"
     }
   ],
-  "updated_at": "2026-12-11T09:03:48Z"
+  "updated_at": "2026-12-11T09:31:25Z"
 }
