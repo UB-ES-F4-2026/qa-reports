@@ -12,16 +12,6 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/151"
     },
     {
-      "author": "AlexCervantesCabos",
-      "base_ref": "dev",
-      "draft": false,
-      "head_ref": "bug/133-detalle-inmobiliario-publico",
-      "number": 149,
-      "title": "fix: permetre consultar el detall immobiliari sense sessió",
-      "updated_at": "2026-12-11T17:01:54Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/149"
-    },
-    {
       "author": "martibatista03",
       "base_ref": "feat/US07",
       "draft": false,
@@ -42,5 +32,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/140"
     }
   ],
-  "updated_at": "2026-12-11T17:05:05Z"
+  "updated_at": "2026-12-11T17:06:10Z"
 }
