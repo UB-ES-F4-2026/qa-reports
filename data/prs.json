@@ -3,6 +3,16 @@
   "frontend": [
     {
       "author": "AlexCervantesCabos",
+      "base_ref": "dev",
+      "draft": true,
+      "head_ref": "bug/130-participacion-estimada",
+      "number": 148,
+      "title": "fix: amagar la participació estimada amb imports superiors al pendent",
+      "updated_at": "2026-12-11T13:11:52Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/148"
+    },
+    {
+      "author": "AlexCervantesCabos",
       "base_ref": "feat/US03-2",
       "draft": false,
       "head_ref": "bug/resum-inversions-completades",
@@ -12,5 +22,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/140"
     }
   ],
-  "updated_at": "2026-12-11T09:31:25Z"
+  "updated_at": "2026-12-11T13:14:05Z"
 }
