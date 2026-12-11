@@ -8,7 +8,7 @@
       "head_ref": "bug/133-detalle-inmobiliario-publico",
       "number": 149,
       "title": "fix: permetre consultar el detall immobiliari sense sessió",
-      "updated_at": "2026-12-11T15:57:11Z",
+      "updated_at": "2026-12-11T16:01:37Z",
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/149"
     },
     {
@@ -32,5 +32,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/140"
     }
   ],
-  "updated_at": "2026-12-11T16:00:44Z"
+  "updated_at": "2026-12-11T16:02:27Z"
 }
