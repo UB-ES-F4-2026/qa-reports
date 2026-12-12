@@ -4,6 +4,63 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-12T15:25:03Z",
+      "event": "push",
+      "id": "48991267450",
+      "pr": 153,
+      "ref": "task/124-editar-oportunitats",
+      "sha": "91e1f886fc13b611990f0d3e8d24068203a04f1f",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 29.29,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 141,
+            "skipped": 0,
+            "todo": 0,
+            "total": 141
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 1781,
+              "total": 1966
+            },
+            "functions": {
+              "covered": 644,
+              "total": 667
+            },
+            "lines": {
+              "covered": 2103,
+              "total": 2155
+            },
+            "statements": {
+              "covered": 2514,
+              "total": 2614
+            }
+          },
+          "duration_seconds": 109.55,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 1084,
+            "skipped": 0,
+            "todo": 0,
+            "total": 1084
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/48991267450",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-12T15:13:34Z",
       "event": "push",
       "id": "48990091367",
@@ -15419,5 +15476,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-12T15:18:24Z"
+  "updated_at": "2026-12-12T15:28:12Z"
 }
