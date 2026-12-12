@@ -1,5 +1,36 @@
 {
   "backend": [],
-  "frontend": [],
-  "updated_at": "2026-12-12T16:18:01Z"
+  "frontend": [
+    {
+      "author": "AlexCervantesCabos",
+      "base_ref": "dev",
+      "draft": true,
+      "head_ref": "feat/US06-2",
+      "number": 158,
+      "title": "feat: integrar els formularis per editar oportunitats a dev",
+      "updated_at": "2026-12-12T16:25:17Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/158"
+    },
+    {
+      "author": "AlexCervantesCabos",
+      "base_ref": "dev",
+      "draft": true,
+      "head_ref": "feat/US07",
+      "number": 157,
+      "title": "feat: integrar el panell de moderació a dev",
+      "updated_at": "2026-12-12T16:25:06Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/157"
+    },
+    {
+      "author": "AlexCervantesCabos",
+      "base_ref": "dev",
+      "draft": true,
+      "head_ref": "feat/US06-3",
+      "number": 156,
+      "title": "feat: integrar la publicació de novetats a dev",
+      "updated_at": "2026-12-12T16:25:04Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/156"
+    }
+  ],
+  "updated_at": "2026-12-12T16:28:25Z"
 }
