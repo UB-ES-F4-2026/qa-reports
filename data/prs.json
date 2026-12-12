@@ -3,6 +3,16 @@
   "frontend": [
     {
       "author": "Punii12",
+      "base_ref": "feat/US06-2",
+      "draft": false,
+      "head_ref": "task/124-editar-oportunitats",
+      "number": 153,
+      "title": "Tasca: Afegir les accions i l'edició d'oportunitats a Mis oportunidades",
+      "updated_at": "2026-12-11T23:49:20Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/153"
+    },
+    {
+      "author": "Punii12",
       "base_ref": "dev",
       "draft": false,
       "head_ref": "feat/US05-3",
@@ -32,5 +42,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/140"
     }
   ],
-  "updated_at": "2026-12-11T19:33:29Z"
+  "updated_at": "2026-12-12T08:44:08Z"
 }
