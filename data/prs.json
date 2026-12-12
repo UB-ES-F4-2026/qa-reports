@@ -2,6 +2,16 @@
   "backend": [],
   "frontend": [
     {
+      "author": "martibatista03",
+      "base_ref": "feat/US07-2",
+      "draft": false,
+      "head_ref": "task/127-adquisicions-pendents",
+      "number": 160,
+      "title": "Task/127 adquisicions pendents",
+      "updated_at": "2026-12-12T19:33:54Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/160"
+    },
+    {
       "author": "AlexCervantesCabos",
       "base_ref": "dev",
       "draft": true,
@@ -32,5 +42,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/157"
     }
   ],
-  "updated_at": "2026-12-12T19:29:18Z"
+  "updated_at": "2026-12-12T19:37:01Z"
 }
