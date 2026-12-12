@@ -2,26 +2,6 @@
   "backend": [],
   "frontend": [
     {
-      "author": "martibatista03",
-      "base_ref": "feat/US07-2",
-      "draft": false,
-      "head_ref": "task/127-adquisicions-pendents",
-      "number": 160,
-      "title": "feat: consultar les adquisicions pendents i el detall de moderació",
-      "updated_at": "2026-12-12T22:25:04Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/160"
-    },
-    {
-      "author": "AlexCervantesCabos",
-      "base_ref": "dev",
-      "draft": false,
-      "head_ref": "feat/US06-2",
-      "number": 158,
-      "title": "feat: integrar els formularis per editar i cancel·lar oportunitats a dev",
-      "updated_at": "2026-12-12T21:07:27Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/158"
-    },
-    {
       "author": "AlexCervantesCabos",
       "base_ref": "dev",
       "draft": true,
@@ -42,5 +22,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/157"
     }
   ],
-  "updated_at": "2026-12-12T22:28:56Z"
+  "updated_at": "2026-12-12T22:35:34Z"
 }
