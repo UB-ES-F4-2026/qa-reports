@@ -2,6 +2,16 @@
   "backend": [],
   "frontend": [
     {
+      "author": "AlexCervantesCabos",
+      "base_ref": "dev",
+      "draft": true,
+      "head_ref": "feat/US06-2",
+      "number": 158,
+      "title": "feat: integrar els formularis per editar oportunitats a dev",
+      "updated_at": "2026-12-12T20:53:03Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/158"
+    },
+    {
       "author": "martibatista03",
       "base_ref": "feat/US07-2",
       "draft": false,
@@ -10,16 +20,6 @@
       "title": "Task/127 adquisicions pendents",
       "updated_at": "2026-12-12T19:33:54Z",
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/160"
-    },
-    {
-      "author": "AlexCervantesCabos",
-      "base_ref": "dev",
-      "draft": true,
-      "head_ref": "feat/US06-2",
-      "number": 158,
-      "title": "feat: integrar els formularis per editar oportunitats a dev",
-      "updated_at": "2026-12-12T19:26:06Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/158"
     },
     {
       "author": "AlexCervantesCabos",
@@ -42,5 +42,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/157"
     }
   ],
-  "updated_at": "2026-12-12T19:37:01Z"
+  "updated_at": "2026-12-12T20:57:33Z"
 }
