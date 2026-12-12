@@ -2,6 +2,16 @@
   "backend": [],
   "frontend": [
     {
+      "author": "Punii12",
+      "base_ref": "feat/US06-2",
+      "draft": false,
+      "head_ref": "task/125-cancelar-oportunitats",
+      "number": 159,
+      "title": "Tasca: Crear el diàleg <<Cancelar Oportunidad>> (US 06.2)",
+      "updated_at": "2026-12-12T18:54:42Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/159"
+    },
+    {
       "author": "AlexCervantesCabos",
       "base_ref": "dev",
       "draft": true,
@@ -32,5 +42,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/157"
     }
   ],
-  "updated_at": "2026-12-12T16:30:58Z"
+  "updated_at": "2026-12-12T18:54:49Z"
 }
