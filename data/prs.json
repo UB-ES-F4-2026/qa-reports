@@ -1,15 +1,26 @@
 {
-  "backend": [],
+  "backend": [
+    {
+      "author": "AlexCervantesCabos",
+      "base_ref": "dev",
+      "draft": false,
+      "head_ref": "feat/US08-3",
+      "number": 187,
+      "title": "feat: integrar els imports rebuts i les inversions agrupades a dev",
+      "updated_at": "2026-12-13T23:03:07Z",
+      "url": "https://github.com/UB-ES-F4-2026/backend/pull/187"
+    }
+  ],
   "frontend": [
     {
-      "author": "Punii12",
-      "base_ref": "feat/US08-3",
+      "author": "AlexCervantesCabos",
+      "base_ref": "dev",
       "draft": false,
-      "head_ref": "task/166-mostrar-imports-rebuts",
-      "number": 174,
-      "title": "Tasca:  Mostrar els imports rebuts a «Mis inversiones» (US08.3)",
-      "updated_at": "2026-12-13T22:44:50Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/174"
+      "head_ref": "feat/US08-3",
+      "number": 176,
+      "title": "feat: integrar la consulta dels imports rebuts a Mis inversiones",
+      "updated_at": "2026-12-13T23:03:10Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/176"
     },
     {
       "author": "Lordeblader",
@@ -32,5 +43,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/173"
     }
   ],
-  "updated_at": "2026-12-13T22:45:23Z"
+  "updated_at": "2026-12-13T23:03:20Z"
 }
