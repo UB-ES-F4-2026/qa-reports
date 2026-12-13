@@ -4,6 +4,63 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-13T22:29:49Z",
+      "event": "pull_request",
+      "id": "49172752702",
+      "pr": 175,
+      "ref": "bug/112-detall-immobiliari-sense-dades",
+      "sha": "09a58e917062bfe5766eff9a9c01a00a442a8c11",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 52.3,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 195,
+            "skipped": 0,
+            "todo": 0,
+            "total": 195
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 2550,
+              "total": 2780
+            },
+            "functions": {
+              "covered": 905,
+              "total": 930
+            },
+            "lines": {
+              "covered": 2893,
+              "total": 2947
+            },
+            "statements": {
+              "covered": 3500,
+              "total": 3625
+            }
+          },
+          "duration_seconds": 175.06,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 1481,
+            "skipped": 0,
+            "todo": 0,
+            "total": 1481
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/49172752702",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-13T22:21:51Z",
       "event": "push",
       "id": "49171922509",
@@ -29005,5 +29062,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-13T22:28:40Z"
+  "updated_at": "2026-12-13T22:34:10Z"
 }
