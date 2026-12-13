@@ -4,6 +4,63 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-13T22:04:30Z",
+      "event": "pull_request",
+      "id": "49170044558",
+      "pr": 172,
+      "ref": "bug/132-eliminar-textos-simulacio",
+      "sha": "509bab8bd46d83f1f98664e185a9b26da210de99",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 39.28,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 190,
+            "skipped": 0,
+            "todo": 0,
+            "total": 190
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 2473,
+              "total": 2701
+            },
+            "functions": {
+              "covered": 879,
+              "total": 904
+            },
+            "lines": {
+              "covered": 2822,
+              "total": 2876
+            },
+            "statements": {
+              "covered": 3410,
+              "total": 3535
+            }
+          },
+          "duration_seconds": 129.3,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 1447,
+            "skipped": 0,
+            "todo": 0,
+            "total": 1447
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/49170044558",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-13T21:57:14Z",
       "event": "push",
       "id": "49169265133",
@@ -25050,5 +25107,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-13T22:07:41Z"
+  "updated_at": "2026-12-13T22:08:06Z"
 }
