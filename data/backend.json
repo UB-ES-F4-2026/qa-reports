@@ -66,6 +66,68 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-13T16:08:44Z",
+      "event": "push",
+      "id": "49132143040",
+      "pr": 180,
+      "ref": "task/176-repartir-fons",
+      "sha": "d06cd9f0ef9cc93c2c46c34fec66975bb8b6e011",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 307.649,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 495,
+            "skipped": 0,
+            "todo": null,
+            "total": 495
+          }
+        },
+        "production": {
+          "coverage": null,
+          "duration_seconds": 402.106,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 600,
+            "skipped": 0,
+            "todo": null,
+            "total": 600
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 193,
+              "total": 358
+            },
+            "lines": {
+              "covered": 1767,
+              "total": 2172
+            }
+          },
+          "duration_seconds": 0.877,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 105,
+            "skipped": 0,
+            "todo": null,
+            "total": 105
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/49132143040",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-10T15:36:03Z",
       "event": "push",
       "id": "48582365168",
@@ -13563,5 +13625,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-13T16:15:48Z"
+  "updated_at": "2026-12-13T16:16:49Z"
 }
