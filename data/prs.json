@@ -1,16 +1,5 @@
 {
   "backend": [],
-  "frontend": [
-    {
-      "author": "AlexCervantesCabos",
-      "base_ref": "dev",
-      "draft": true,
-      "head_ref": "feat/US06-3",
-      "number": 156,
-      "title": "feat: integrar la publicació de novetats a dev",
-      "updated_at": "2026-12-13T11:55:44Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/156"
-    }
-  ],
-  "updated_at": "2026-12-13T11:56:15Z"
+  "frontend": [],
+  "updated_at": "2026-12-13T12:03:41Z"
 }
