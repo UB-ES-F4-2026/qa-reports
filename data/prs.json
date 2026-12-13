@@ -4,13 +4,13 @@
     {
       "author": "Punii12",
       "base_ref": "dev",
-      "draft": true,
+      "draft": false,
       "head_ref": "feat/US08-2",
       "number": 171,
       "title": "US08.2: Consultar els repartiments fets en una oportunitat",
-      "updated_at": "2026-12-13T21:43:50Z",
+      "updated_at": "2026-12-13T22:00:22Z",
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/171"
     }
   ],
-  "updated_at": "2026-12-13T21:51:42Z"
+  "updated_at": "2026-12-13T22:01:13Z"
 }
