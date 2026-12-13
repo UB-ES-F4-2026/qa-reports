@@ -1,5 +1,16 @@
 {
   "backend": [],
-  "frontend": [],
-  "updated_at": "2026-12-13T16:22:05Z"
+  "frontend": [
+    {
+      "author": "Punii12",
+      "base_ref": "feat/US08-1",
+      "draft": false,
+      "head_ref": "task/163-repartir-fons",
+      "number": 167,
+      "title": "Feature: Repartir fons entre els inversors",
+      "updated_at": "2026-12-13T17:15:37Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/167"
+    }
+  ],
+  "updated_at": "2026-12-13T17:17:33Z"
 }
