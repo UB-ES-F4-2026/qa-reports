@@ -3,6 +3,161 @@
   "runs": [
     {
       "attempt": 1,
+      "conclusion": "cancelled",
+      "created_at": "2026-12-13T20:35:08Z",
+      "event": "pull_request",
+      "id": "49160522659",
+      "pr": 184,
+      "ref": "bug/multiples-imatges-seed-e2e",
+      "sha": "d5d44af4cfe1e5f717ae4cb39d960c210520126c",
+      "suites": {
+        "e2e": {
+          "cases": [],
+          "coverage": null,
+          "duration_seconds": null,
+          "outcome": "cancelled",
+          "paired_ref": "dev",
+          "report_url": "https://f4-e2e-backend-pr-184.surge.sh",
+          "tests": {
+            "errors": null,
+            "failed": null,
+            "flaky": null,
+            "passed": null,
+            "skipped": null,
+            "todo": null,
+            "total": null
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/49160522659",
+      "workflow": "e2e"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "cancelled",
+      "created_at": "2026-12-13T20:35:08Z",
+      "event": "pull_request",
+      "id": "49160522636",
+      "pr": 184,
+      "ref": "bug/multiples-imatges-seed-e2e",
+      "sha": "d5d44af4cfe1e5f717ae4cb39d960c210520126c",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": null,
+          "outcome": "cancelled",
+          "tests": {
+            "errors": null,
+            "failed": null,
+            "passed": null,
+            "skipped": null,
+            "todo": null,
+            "total": null
+          }
+        },
+        "production": {
+          "coverage": null,
+          "duration_seconds": null,
+          "outcome": "cancelled",
+          "tests": {
+            "errors": null,
+            "failed": null,
+            "passed": null,
+            "skipped": null,
+            "todo": null,
+            "total": null
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 193,
+              "total": 360
+            },
+            "lines": {
+              "covered": 1769,
+              "total": 2176
+            }
+          },
+          "duration_seconds": 0.878,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 105,
+            "skipped": 0,
+            "todo": null,
+            "total": 105
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/49160522636",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "cancelled",
+      "created_at": "2026-12-13T20:35:05Z",
+      "event": "push",
+      "id": "49160516298",
+      "pr": 184,
+      "ref": "bug/multiples-imatges-seed-e2e",
+      "sha": "d5d44af4cfe1e5f717ae4cb39d960c210520126c",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": null,
+          "outcome": "cancelled",
+          "tests": {
+            "errors": null,
+            "failed": null,
+            "passed": null,
+            "skipped": null,
+            "todo": null,
+            "total": null
+          }
+        },
+        "production": {
+          "coverage": null,
+          "duration_seconds": null,
+          "outcome": "cancelled",
+          "tests": {
+            "errors": null,
+            "failed": null,
+            "passed": null,
+            "skipped": null,
+            "todo": null,
+            "total": null
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 193,
+              "total": 360
+            },
+            "lines": {
+              "covered": 1769,
+              "total": 2176
+            }
+          },
+          "duration_seconds": 0.887,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 105,
+            "skipped": 0,
+            "todo": null,
+            "total": 105
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/49160516298",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
       "conclusion": "success",
       "created_at": "2026-12-13T20:28:59Z",
       "event": "push",
@@ -74,7 +229,6 @@
       "sha": "912b65dddd74a32ebb6895365409efeb4d97a211",
       "suites": {
         "e2e": {
-          "cases": [],
           "coverage": null,
           "duration_seconds": null,
           "outcome": "failure",
@@ -16499,5 +16653,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-13T20:36:55Z"
+  "updated_at": "2026-12-13T20:40:36Z"
 }
