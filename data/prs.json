@@ -1,5 +1,37 @@
 {
-  "backend": [],
-  "frontend": [],
-  "updated_at": "2026-12-13T21:31:21Z"
+  "backend": [
+    {
+      "author": "Punii12",
+      "base_ref": "dev",
+      "draft": false,
+      "head_ref": "feat/US08-2",
+      "number": 185,
+      "title": "US08.2: Consultar els repartiments fets en una oportunitat",
+      "updated_at": "2026-12-13T21:40:55Z",
+      "url": "https://github.com/UB-ES-F4-2026/backend/pull/185"
+    },
+    {
+      "author": "Lordeblader",
+      "base_ref": "feat/US08-3",
+      "draft": false,
+      "head_ref": "task/179-consultar-imports-rebuts",
+      "number": 186,
+      "title": "Tasca: Consultar els imports rebuts dels repartiments (US08.3)",
+      "updated_at": "2026-12-13T21:37:21Z",
+      "url": "https://github.com/UB-ES-F4-2026/backend/pull/186"
+    }
+  ],
+  "frontend": [
+    {
+      "author": "Punii12",
+      "base_ref": "dev",
+      "draft": true,
+      "head_ref": "feat/US08-2",
+      "number": 171,
+      "title": "US08.2: Consultar els repartiments fets en una oportunitat",
+      "updated_at": "2026-12-13T21:37:29Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/171"
+    }
+  ],
+  "updated_at": "2026-12-13T21:41:27Z"
 }
