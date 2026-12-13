@@ -1,5 +1,16 @@
 {
-  "backend": [],
+  "backend": [
+    {
+      "author": "Lordeblader",
+      "base_ref": "feat/US08-1",
+      "draft": false,
+      "head_ref": "task/176-repartir-fons",
+      "number": 180,
+      "title": "Repartir fons entre els inversors d'una oportunitat (#176)",
+      "updated_at": "2026-12-13T16:08:44Z",
+      "url": "https://github.com/UB-ES-F4-2026/backend/pull/180"
+    }
+  ],
   "frontend": [],
-  "updated_at": "2026-12-13T12:03:41Z"
+  "updated_at": "2026-12-13T16:15:56Z"
 }
