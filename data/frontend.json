@@ -4,6 +4,63 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-13T21:00:49Z",
+      "event": "push",
+      "id": "49163227216",
+      "pr": 170,
+      "ref": "task/165-historial-repartiments",
+      "sha": "238cbe899881a9342be41dc9489ac8c77ed4af49",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 32.21,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 194,
+            "skipped": 0,
+            "todo": 0,
+            "total": 194
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 2536,
+              "total": 2765
+            },
+            "functions": {
+              "covered": 904,
+              "total": 929
+            },
+            "lines": {
+              "covered": 2890,
+              "total": 2944
+            },
+            "statements": {
+              "covered": 3497,
+              "total": 3621
+            }
+          },
+          "duration_seconds": 231.3,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 1472,
+            "skipped": 0,
+            "todo": 0,
+            "total": 1472
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/49163227216",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-13T21:00:46Z",
       "event": "push",
       "id": "49163221274",
@@ -22973,5 +23030,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-13T21:05:14Z"
+  "updated_at": "2026-12-13T21:06:02Z"
 }
