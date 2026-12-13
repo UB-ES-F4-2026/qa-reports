@@ -1,16 +1,5 @@
 {
-  "backend": [
-    {
-      "author": "Punii12",
-      "base_ref": "dev",
-      "draft": false,
-      "head_ref": "feat/US08-1",
-      "number": 182,
-      "title": "US08.1: Repartir fons entre els inversors d'una oportunitat",
-      "updated_at": "2026-12-13T19:29:54Z",
-      "url": "https://github.com/UB-ES-F4-2026/backend/pull/182"
-    }
-  ],
+  "backend": [],
   "frontend": [
     {
       "author": "Punii12",
@@ -23,5 +12,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/169"
     }
   ],
-  "updated_at": "2026-12-13T19:31:07Z"
+  "updated_at": "2026-12-13T19:52:07Z"
 }
