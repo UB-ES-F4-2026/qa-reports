@@ -66,6 +66,68 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-13T21:37:21Z",
+      "event": "push",
+      "id": "49167190568",
+      "pr": 186,
+      "ref": "task/179-consultar-imports-rebuts",
+      "sha": "e3a5bcfa98f8ef96cfa23dedc40e734d56fb848a",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 396.444,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 513,
+            "skipped": 0,
+            "todo": null,
+            "total": 513
+          }
+        },
+        "production": {
+          "coverage": null,
+          "duration_seconds": 396.782,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 621,
+            "skipped": 0,
+            "todo": null,
+            "total": 621
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 197,
+              "total": 366
+            },
+            "lines": {
+              "covered": 1809,
+              "total": 2221
+            }
+          },
+          "duration_seconds": 0.882,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 108,
+            "skipped": 0,
+            "todo": null,
+            "total": 108
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/49167190568",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-13T21:35:07Z",
       "event": "pull_request",
       "id": "49166949693",
@@ -20305,5 +20367,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-13T21:45:04Z"
+  "updated_at": "2026-12-13T21:45:29Z"
 }
