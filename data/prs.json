@@ -7,8 +7,8 @@
       "draft": false,
       "head_ref": "task/128-completar-adquisicio",
       "number": 161,
-      "title": "solved task 128",
-      "updated_at": "2026-12-13T05:53:08Z",
+      "title": "feat: completar adquisicions amb confirmació i protecció de sessió",
+      "updated_at": "2026-12-13T10:26:32Z",
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/161"
     },
     {
@@ -32,5 +32,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/157"
     }
   ],
-  "updated_at": "2026-12-13T05:57:00Z"
+  "updated_at": "2026-12-13T10:29:13Z"
 }
