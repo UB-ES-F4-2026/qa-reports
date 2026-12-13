@@ -8,9 +8,19 @@
       "head_ref": "feat/US08-2",
       "number": 171,
       "title": "US08.2: Consultar els repartiments fets en una oportunitat",
-      "updated_at": "2026-12-13T22:00:22Z",
+      "updated_at": "2026-12-13T22:06:50Z",
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/171"
+    },
+    {
+      "author": "Lordeblader",
+      "base_ref": "dev",
+      "draft": false,
+      "head_ref": "bug/132-eliminar-textos-simulacio",
+      "number": 172,
+      "title": "fix: Eliminar els textos de «Simulació»",
+      "updated_at": "2026-12-13T22:04:26Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/172"
     }
   ],
-  "updated_at": "2026-12-13T22:01:13Z"
+  "updated_at": "2026-12-13T22:07:41Z"
 }
