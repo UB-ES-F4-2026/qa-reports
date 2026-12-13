@@ -2,6 +2,16 @@
   "backend": [],
   "frontend": [
     {
+      "author": "Punii12",
+      "base_ref": "feat/US08-3",
+      "draft": false,
+      "head_ref": "task/166-mostrar-imports-rebuts",
+      "number": 174,
+      "title": "Tasca:  Mostrar els imports rebuts a «Mis inversiones» (US08.3)",
+      "updated_at": "2026-12-13T22:37:25Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/174"
+    },
+    {
       "author": "Lordeblader",
       "base_ref": "dev",
       "draft": false,
@@ -20,17 +30,7 @@
       "title": "fix: «Mis oportunidades» mostrava el nom de la promotora anterior en canviar de compte",
       "updated_at": "2026-12-13T22:26:43Z",
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/173"
-    },
-    {
-      "author": "Punii12",
-      "base_ref": "feat/US08-3",
-      "draft": false,
-      "head_ref": "task/166-mostrar-imports-rebuts",
-      "number": 174,
-      "title": "Tasca:  Mostrar els imports rebuts a «Mis inversiones» (US08.3)",
-      "updated_at": "2026-12-13T22:26:22Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/174"
     }
   ],
-  "updated_at": "2026-12-13T22:36:48Z"
+  "updated_at": "2026-12-13T22:38:08Z"
 }
