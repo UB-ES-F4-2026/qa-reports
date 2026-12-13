@@ -4,6 +4,63 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-13T22:20:12Z",
+      "event": "pull_request",
+      "id": "49171740885",
+      "pr": 173,
+      "ref": "bug/113-nom-promotora-canvi-compte",
+      "sha": "3f902bd8e90ef9478c66b32ca3ceff8f5e5f6100",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 35.94,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 197,
+            "skipped": 0,
+            "todo": 0,
+            "total": 197
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 2538,
+              "total": 2765
+            },
+            "functions": {
+              "covered": 906,
+              "total": 931
+            },
+            "lines": {
+              "covered": 2895,
+              "total": 2949
+            },
+            "statements": {
+              "covered": 3504,
+              "total": 3627
+            }
+          },
+          "duration_seconds": 206.42,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 1475,
+            "skipped": 0,
+            "todo": 0,
+            "total": 1475
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/49171740885",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-13T22:20:09Z",
       "event": "push",
       "id": "49171734772",
@@ -27183,5 +27240,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-13T22:23:35Z"
+  "updated_at": "2026-12-13T22:25:10Z"
 }
