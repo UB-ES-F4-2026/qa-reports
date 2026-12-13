@@ -8,9 +8,19 @@
       "head_ref": "bug/132-eliminar-textos-simulacio",
       "number": 172,
       "title": "fix: Eliminar els textos de «Simulació»",
-      "updated_at": "2026-12-13T22:14:57Z",
+      "updated_at": "2026-12-13T22:20:43Z",
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/172"
+    },
+    {
+      "author": "Lordeblader",
+      "base_ref": "dev",
+      "draft": false,
+      "head_ref": "bug/113-nom-promotora-canvi-compte",
+      "number": 173,
+      "title": "fix: «Mis oportunidades» mostrava el nom de la promotora anterior en canviar de compte",
+      "updated_at": "2026-12-13T22:20:09Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/173"
     }
   ],
-  "updated_at": "2026-12-13T22:16:36Z"
+  "updated_at": "2026-12-13T22:21:38Z"
 }
