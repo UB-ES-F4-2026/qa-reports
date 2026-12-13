@@ -4,6 +4,68 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-13T17:45:46Z",
+      "event": "push",
+      "id": "49142480432",
+      "pr": 181,
+      "ref": "task/177-notificar-repartiments",
+      "sha": "ffd230c0bcb49226563c6295b26e6ee5e8c72177",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 362.674,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 503,
+            "skipped": 0,
+            "todo": null,
+            "total": 503
+          }
+        },
+        "production": {
+          "coverage": null,
+          "duration_seconds": 328.419,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 608,
+            "skipped": 0,
+            "todo": null,
+            "total": 608
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 193,
+              "total": 360
+            },
+            "lines": {
+              "covered": 1769,
+              "total": 2176
+            }
+          },
+          "duration_seconds": 0.878,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 105,
+            "skipped": 0,
+            "todo": null,
+            "total": 105
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/49142480432",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-13T16:17:17Z",
       "event": "push",
       "id": "49133056804",
@@ -13687,5 +13749,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-13T16:24:46Z"
+  "updated_at": "2026-12-13T17:53:08Z"
 }

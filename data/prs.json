@@ -1,5 +1,16 @@
 {
-  "backend": [],
+  "backend": [
+    {
+      "author": "Lordeblader",
+      "base_ref": "feat/US08-1",
+      "draft": false,
+      "head_ref": "task/177-notificar-repartiments",
+      "number": 181,
+      "title": "Notificar els repartiments als inversors (#177)",
+      "updated_at": "2026-12-13T17:45:46Z",
+      "url": "https://github.com/UB-ES-F4-2026/backend/pull/181"
+    }
+  ],
   "frontend": [
     {
       "author": "Punii12",
@@ -8,9 +19,9 @@
       "head_ref": "task/163-repartir-fons",
       "number": 167,
       "title": "Feature: Repartir fons entre els inversors",
-      "updated_at": "2026-12-13T17:15:37Z",
+      "updated_at": "2026-12-13T17:48:57Z",
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/167"
     }
   ],
-  "updated_at": "2026-12-13T17:17:33Z"
+  "updated_at": "2026-12-13T17:53:15Z"
 }
