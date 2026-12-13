@@ -1,6 +1,16 @@
 {
   "backend": [
     {
+      "author": "SergioEspa",
+      "base_ref": "dev",
+      "draft": false,
+      "head_ref": "bug/multiples-imatges-seed-e2e",
+      "number": 184,
+      "title": "fix: Múltiples imatges de colors al seed E2E",
+      "updated_at": "2026-12-13T20:22:40Z",
+      "url": "https://github.com/UB-ES-F4-2026/backend/pull/184"
+    },
+    {
       "author": "Punii12",
       "base_ref": "feat/US08-2",
       "draft": false,
@@ -12,5 +22,5 @@
     }
   ],
   "frontend": [],
-  "updated_at": "2026-12-13T20:13:57Z"
+  "updated_at": "2026-12-13T20:23:29Z"
 }
