@@ -1,5 +1,16 @@
 {
-  "backend": [],
+  "backend": [
+    {
+      "author": "Punii12",
+      "base_ref": "feat/US08-2",
+      "draft": false,
+      "head_ref": "task/178-consultar-repartiments",
+      "number": 183,
+      "title": "Tasca: Consultar els repartiments d'una oportunitat pròpia (US08.2)",
+      "updated_at": "2026-12-13T20:13:45Z",
+      "url": "https://github.com/UB-ES-F4-2026/backend/pull/183"
+    }
+  ],
   "frontend": [],
-  "updated_at": "2026-12-13T19:54:49Z"
+  "updated_at": "2026-12-13T20:13:57Z"
 }
