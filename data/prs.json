@@ -2,16 +2,6 @@
   "backend": [],
   "frontend": [
     {
-      "author": "martibatista03",
-      "base_ref": "feat/US07-2",
-      "draft": false,
-      "head_ref": "task/128-completar-adquisicio",
-      "number": 161,
-      "title": "feat: completar adquisicions amb confirmació i protecció de sessió",
-      "updated_at": "2026-12-13T10:29:38Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/161"
-    },
-    {
       "author": "AlexCervantesCabos",
       "base_ref": "dev",
       "draft": true,
@@ -32,5 +22,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/157"
     }
   ],
-  "updated_at": "2026-12-13T10:33:19Z"
+  "updated_at": "2026-12-13T10:41:41Z"
 }
