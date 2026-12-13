@@ -59,8 +59,8 @@
       "workflow": "ci"
     },
     {
-      "attempt": 1,
-      "conclusion": "failure",
+      "attempt": 2,
+      "conclusion": "success",
       "created_at": "2026-12-13T11:15:24Z",
       "event": "pull_request",
       "id": "49102715077",
@@ -19664,5 +19664,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-13T11:18:39Z"
+  "updated_at": "2026-12-13T11:23:52Z"
 }
