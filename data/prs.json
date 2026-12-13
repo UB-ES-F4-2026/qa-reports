@@ -5,6 +5,16 @@
       "author": "AlexCervantesCabos",
       "base_ref": "dev",
       "draft": true,
+      "head_ref": "feat/US07-2",
+      "number": 162,
+      "title": "feat: integrar la gestió completa de les adquisicions a dev",
+      "updated_at": "2026-12-13T11:15:20Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/162"
+    },
+    {
+      "author": "AlexCervantesCabos",
+      "base_ref": "dev",
+      "draft": true,
       "head_ref": "feat/US06-3",
       "number": 156,
       "title": "feat: integrar la publicació de novetats a dev",
@@ -22,5 +32,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/157"
     }
   ],
-  "updated_at": "2026-12-13T10:41:41Z"
+  "updated_at": "2026-12-13T11:17:51Z"
 }
