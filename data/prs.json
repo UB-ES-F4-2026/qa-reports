@@ -7,20 +7,10 @@
       "head_ref": "bug/multiples-imatges-seed-e2e",
       "number": 184,
       "title": "fix: Múltiples imatges de colors al seed E2E",
-      "updated_at": "2026-12-13T20:22:40Z",
+      "updated_at": "2026-12-13T20:35:35Z",
       "url": "https://github.com/UB-ES-F4-2026/backend/pull/184"
-    },
-    {
-      "author": "Punii12",
-      "base_ref": "feat/US08-2",
-      "draft": false,
-      "head_ref": "task/178-consultar-repartiments",
-      "number": 183,
-      "title": "Tasca: Consultar els repartiments d'una oportunitat pròpia (US08.2)",
-      "updated_at": "2026-12-13T20:13:45Z",
-      "url": "https://github.com/UB-ES-F4-2026/backend/pull/183"
     }
   ],
   "frontend": [],
-  "updated_at": "2026-12-13T20:23:29Z"
+  "updated_at": "2026-12-13T20:37:02Z"
 }
