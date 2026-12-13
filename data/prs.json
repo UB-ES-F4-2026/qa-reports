@@ -1,5 +1,16 @@
 {
   "backend": [],
-  "frontend": [],
-  "updated_at": "2026-12-13T18:04:57Z"
+  "frontend": [
+    {
+      "author": "Punii12",
+      "base_ref": "feat/US08-1",
+      "draft": false,
+      "head_ref": "task/164-notificar-repartiment",
+      "number": 168,
+      "title": " Mostrar les notificacions de repartiment (US08.1)",
+      "updated_at": "2026-12-13T18:32:34Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/168"
+    }
+  ],
+  "updated_at": "2026-12-13T18:34:10Z"
 }
