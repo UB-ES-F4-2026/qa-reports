@@ -2,6 +2,16 @@
   "backend": [],
   "frontend": [
     {
+      "author": "martibatista03",
+      "base_ref": "feat/US07-2",
+      "draft": false,
+      "head_ref": "task/128-completar-adquisicio",
+      "number": 161,
+      "title": "solved task 128",
+      "updated_at": "2026-12-13T05:53:08Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/161"
+    },
+    {
       "author": "AlexCervantesCabos",
       "base_ref": "dev",
       "draft": true,
@@ -22,5 +32,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/157"
     }
   ],
-  "updated_at": "2026-12-12T22:35:34Z"
+  "updated_at": "2026-12-13T05:57:00Z"
 }
