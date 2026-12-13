@@ -1,16 +1,5 @@
 {
   "backend": [],
-  "frontend": [
-    {
-      "author": "Lordeblader",
-      "base_ref": "feat/US08-2",
-      "draft": false,
-      "head_ref": "task/165-historial-repartiments",
-      "number": 170,
-      "title": "Mostrar l'historial de repartiments a «Mis oportunidades» (US08.2)",
-      "updated_at": "2026-12-13T21:00:50Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/170"
-    }
-  ],
-  "updated_at": "2026-12-13T21:05:14Z"
+  "frontend": [],
+  "updated_at": "2026-12-13T21:31:21Z"
 }
