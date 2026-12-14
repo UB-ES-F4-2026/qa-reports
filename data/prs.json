@@ -1,16 +1,5 @@
 {
   "backend": [],
-  "frontend": [
-    {
-      "author": "Lordeblader",
-      "base_ref": "release/1.3",
-      "draft": false,
-      "head_ref": "task/185-disseny-logotip-login",
-      "number": 186,
-      "title": "feat: aplicar el disseny de la maqueta al logotip i a l'inici de sessió (#185)",
-      "updated_at": "2026-12-14T23:09:12Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/186"
-    }
-  ],
-  "updated_at": "2026-12-14T23:09:42Z"
+  "frontend": [],
+  "updated_at": "2026-12-14T23:41:00Z"
 }

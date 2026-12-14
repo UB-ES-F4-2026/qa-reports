@@ -4,6 +4,64 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-14T23:35:09Z",
+      "event": "push",
+      "id": "49420797103",
+      "pr": null,
+      "ref": "release/1.3",
+      "security_collected": 1,
+      "sha": "4f2d87cf9c222495e2e3950336f3e6b3d1b533fc",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 52.91,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 212,
+            "skipped": 0,
+            "todo": 0,
+            "total": 212
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 2697,
+              "total": 2936
+            },
+            "functions": {
+              "covered": 960,
+              "total": 987
+            },
+            "lines": {
+              "covered": 3053,
+              "total": 3109
+            },
+            "statements": {
+              "covered": 3697,
+              "total": 3827
+            }
+          },
+          "duration_seconds": 131.6,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 1571,
+            "skipped": 0,
+            "todo": 0,
+            "total": 1571
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/49420797103",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-14T23:03:15Z",
       "event": "pull_request",
       "id": "49415265063",
@@ -27428,8 +27486,9 @@
       "created_at": "2026-12-13T17:59:44Z",
       "event": "push",
       "id": "49143925111",
-      "pr": 167,
+      "pr": null,
       "ref": "task/163-repartir-fons",
+      "security_collected": 1,
       "sha": "8b82ed3d080f1c9a1234a6107d5b66bfd8bb91c3",
       "suites": {
         "integration": {
@@ -27487,6 +27546,7 @@
       "id": "49133444022",
       "pr": null,
       "ref": "task/163-repartir-fons",
+      "security_collected": 1,
       "sha": "61fefee01b7078af70e1885372dd896c868ab23e",
       "suites": {
         "integration": {
@@ -27544,6 +27604,7 @@
       "id": "49133188218",
       "pr": null,
       "ref": "feat/US08-1",
+      "security_collected": 1,
       "sha": "61fefee01b7078af70e1885372dd896c868ab23e",
       "suites": {
         "integration": {
@@ -27631,6 +27692,7 @@
       "id": "49106692819",
       "pr": null,
       "ref": "dev",
+      "security_collected": 1,
       "sha": "61fefee01b7078af70e1885372dd896c868ab23e",
       "suites": {
         "integration": {
@@ -27688,6 +27750,7 @@
       "id": "49105943887",
       "pr": 156,
       "ref": "feat/US06-3",
+      "security_collected": 1,
       "sha": "81c369965fb368237aa859fdad975d99fd5741ad",
       "suites": {
         "integration": {
@@ -29305,8 +29368,9 @@
       "created_at": "2026-12-13T11:50:05Z",
       "event": "push",
       "id": "49105939331",
-      "pr": 156,
+      "pr": null,
       "ref": "feat/US06-3",
+      "security_collected": 1,
       "sha": "81c369965fb368237aa859fdad975d99fd5741ad",
       "suites": {
         "integration": {
@@ -29364,6 +29428,7 @@
       "id": "49105535068",
       "pr": 156,
       "ref": "feat/US06-3",
+      "security_collected": 1,
       "sha": "510aa1e097a0c8ec6e72f6e72f627a2a5a174de6",
       "suites": {
         "integration": {
@@ -29449,8 +29514,9 @@
       "created_at": "2026-12-13T11:45:38Z",
       "event": "push",
       "id": "49105530883",
-      "pr": 156,
+      "pr": null,
       "ref": "feat/US06-3",
+      "security_collected": 1,
       "sha": "510aa1e097a0c8ec6e72f6e72f627a2a5a174de6",
       "suites": {
         "integration": {
@@ -29508,6 +29574,7 @@
       "id": "49104843608",
       "pr": 156,
       "ref": "feat/US06-3",
+      "security_collected": 1,
       "sha": "d05e5b76c662f849efaaf7c16df0b690f9089a43",
       "suites": {
         "integration": {
@@ -29593,8 +29660,9 @@
       "created_at": "2026-12-13T11:38:08Z",
       "event": "push",
       "id": "49104839075",
-      "pr": 156,
+      "pr": null,
       "ref": "feat/US06-3",
+      "security_collected": 1,
       "sha": "d05e5b76c662f849efaaf7c16df0b690f9089a43",
       "suites": {
         "integration": {
@@ -29682,6 +29750,7 @@
       "id": "49104213486",
       "pr": null,
       "ref": "dev",
+      "security_collected": 1,
       "sha": "ba018a31ae011ff1d26baa689ea47af5247629bd",
       "suites": {
         "integration": {
@@ -29739,6 +29808,7 @@
       "id": "49102715083",
       "pr": 162,
       "ref": "feat/US07-2",
+      "security_collected": 1,
       "sha": "3ee5ad62d0240afdfc5f32c93175023e30ac1618",
       "suites": {
         "integration": {
@@ -29827,6 +29897,7 @@
       "id": "49102243554",
       "pr": null,
       "ref": "feat/US07-2",
+      "security_collected": 1,
       "sha": "3ee5ad62d0240afdfc5f32c93175023e30ac1618",
       "suites": {
         "integration": {
@@ -29884,6 +29955,7 @@
       "id": "49099329430",
       "pr": null,
       "ref": "feat/US07-2",
+      "security_collected": 1,
       "sha": "92860d808649229677a939382a91acbb9138a209",
       "suites": {
         "integration": {
@@ -29939,8 +30011,9 @@
       "created_at": "2026-12-13T10:29:39Z",
       "event": "push",
       "id": "49098497078",
-      "pr": 161,
+      "pr": null,
       "ref": "task/128-completar-adquisicio",
+      "security_collected": 1,
       "sha": "e2426ec26b0cc72f27d6e389fac4ed9b01a5d801",
       "suites": {
         "integration": {
@@ -29996,8 +30069,9 @@
       "created_at": "2026-12-13T10:26:03Z",
       "event": "push",
       "id": "49098177414",
-      "pr": 161,
+      "pr": null,
       "ref": "task/128-completar-adquisicio",
+      "security_collected": 1,
       "sha": "66e5574b2065e21a9c6d18b8b7bb3dc816d7e154",
       "suites": {
         "integration": {
@@ -30053,8 +30127,9 @@
       "created_at": "2026-12-13T05:52:28Z",
       "event": "push",
       "id": "49073783103",
-      "pr": 161,
+      "pr": null,
       "ref": "task/128-completar-adquisicio",
+      "security_collected": 1,
       "sha": "8657f31d82d4a2df03ced9e8dc58775b062aa2dc",
       "suites": {
         "integration": {
@@ -30142,6 +30217,7 @@
       "id": "49035022970",
       "pr": null,
       "ref": "dev",
+      "security_collected": 1,
       "sha": "4b224e86dc8437f7dea7eccb593a18d8ca76676f",
       "suites": {
         "integration": {
@@ -30199,6 +30275,7 @@
       "id": "49034880103",
       "pr": null,
       "ref": "feat/US07-2",
+      "security_collected": 1,
       "sha": "e359442bc6f1ce5f2b27e6506cdcc59cb54c0c80",
       "suites": {
         "integration": {
@@ -30254,8 +30331,9 @@
       "created_at": "2026-12-12T22:24:49Z",
       "event": "push",
       "id": "49034128963",
-      "pr": 160,
+      "pr": null,
       "ref": "task/127-adquisicions-pendents",
+      "security_collected": 1,
       "sha": "fbca692caaa5fd46c7ea9e59e858ca70ddc9a937",
       "suites": {
         "integration": {
@@ -46631,5 +46709,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-14T23:11:34Z"
+  "updated_at": "2026-12-14T23:41:00Z"
 }
