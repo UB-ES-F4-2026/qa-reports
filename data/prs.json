@@ -21,17 +21,6 @@
       "url": "https://github.com/UB-ES-F4-2026/backend/pull/190"
     }
   ],
-  "frontend": [
-    {
-      "author": "Punii12",
-      "base_ref": "feat/US07-1",
-      "draft": false,
-      "head_ref": "task/177-aprovar-rebutjar-oportunitats",
-      "number": 180,
-      "title": " Tasca: Pantalla «Pendientes de revisión» amb aprovació i rebuig (US07.1)",
-      "updated_at": "2026-12-14T11:30:29Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/180"
-    }
-  ],
-  "updated_at": "2026-12-14T11:48:51Z"
+  "frontend": [],
+  "updated_at": "2026-12-14T11:57:13Z"
 }
