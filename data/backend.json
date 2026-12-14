@@ -1908,6 +1908,68 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-14T12:46:08Z",
+      "event": "pull_request",
+      "id": "49289422552",
+      "pr": 191,
+      "ref": "bug/133-webhook-stripe-400",
+      "sha": "213263e359c543497507c463300197c999ed4f54",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 387.227,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 570,
+            "skipped": 0,
+            "todo": null,
+            "total": 570
+          }
+        },
+        "production": {
+          "coverage": null,
+          "duration_seconds": 335.892,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 697,
+            "skipped": 0,
+            "todo": null,
+            "total": 697
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 262,
+              "total": 440
+            },
+            "lines": {
+              "covered": 2079,
+              "total": 2520
+            }
+          },
+          "duration_seconds": 1.143,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 127,
+            "skipped": 0,
+            "todo": null,
+            "total": 127
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/49289422552",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-14T12:45:37Z",
       "event": "pull_request",
       "id": "49289329756",
@@ -29561,5 +29623,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-14T12:53:51Z"
+  "updated_at": "2026-12-14T12:54:18Z"
 }
