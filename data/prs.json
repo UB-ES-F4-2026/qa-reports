@@ -2,16 +2,6 @@
   "backend": [],
   "frontend": [
     {
-      "author": "AlexCervantesCabos",
-      "base_ref": "dev",
-      "draft": false,
-      "head_ref": "feat/US08-3",
-      "number": 176,
-      "title": "feat: integrar la consulta dels imports rebuts a Mis inversiones",
-      "updated_at": "2026-12-14T09:03:03Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/176"
-    },
-    {
       "author": "Lordeblader",
       "base_ref": "dev",
       "draft": false,
@@ -32,5 +22,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/173"
     }
   ],
-  "updated_at": "2026-12-14T09:03:31Z"
+  "updated_at": "2026-12-14T09:04:59Z"
 }
