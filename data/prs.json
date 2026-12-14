@@ -16,22 +16,12 @@
       "author": "Lordeblader",
       "base_ref": "dev",
       "draft": false,
-      "head_ref": "bug/112-detall-immobiliari-sense-dades",
-      "number": 175,
-      "title": "fix: mapa i característiques del detall immobiliari quan no hi ha dades",
-      "updated_at": "2026-12-14T09:26:12Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/175"
-    },
-    {
-      "author": "Lordeblader",
-      "base_ref": "dev",
-      "draft": false,
       "head_ref": "bug/113-nom-promotora-canvi-compte",
       "number": 173,
       "title": "fix: «Mis oportunidades» mostrava el nom de la promotora anterior en canviar de compte",
-      "updated_at": "2026-12-14T09:25:58Z",
+      "updated_at": "2026-12-14T09:32:44Z",
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/173"
     }
   ],
-  "updated_at": "2026-12-14T09:27:45Z"
+  "updated_at": "2026-12-14T09:33:03Z"
 }
