@@ -1,26 +1,5 @@
 {
-  "backend": [
-    {
-      "author": "Lordeblader",
-      "base_ref": "dev",
-      "draft": false,
-      "head_ref": "bug/134-contrasenya-72-bytes",
-      "number": 190,
-      "title": "Bug: errors 500 per contrasenyes de més de 72 bytes i textos no vàlids",
-      "updated_at": "2026-12-14T12:52:28Z",
-      "url": "https://github.com/UB-ES-F4-2026/backend/pull/190"
-    },
-    {
-      "author": "Lordeblader",
-      "base_ref": "dev",
-      "draft": false,
-      "head_ref": "bug/133-webhook-stripe-400",
-      "number": 191,
-      "title": "Bug: el webhook de Stripe respon 500 amb un usuari inexistent o un JSON inesperat",
-      "updated_at": "2026-12-14T12:52:26Z",
-      "url": "https://github.com/UB-ES-F4-2026/backend/pull/191"
-    }
-  ],
+  "backend": [],
   "frontend": [],
-  "updated_at": "2026-12-14T12:53:03Z"
+  "updated_at": "2026-12-14T12:57:56Z"
 }
