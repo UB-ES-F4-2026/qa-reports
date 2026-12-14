@@ -22875,8 +22875,9 @@
       "created_at": "2026-12-13T22:14:58Z",
       "event": "push",
       "id": "49171180535",
-      "pr": 172,
+      "pr": null,
       "ref": "bug/132-eliminar-textos-simulacio",
+      "security_collected": 1,
       "sha": "1cfac5a088efbcc2e29a67c3514726c2ca56c839",
       "suites": {
         "integration": {
@@ -22934,6 +22935,7 @@
       "id": "49170986765",
       "pr": null,
       "ref": "task/166-mostrar-imports-rebuts",
+      "security_collected": 1,
       "sha": "9de8004c71b7ea00860f154c17013fb146b87c61",
       "suites": {
         "integration": {
@@ -23021,6 +23023,7 @@
       "id": "49170427105",
       "pr": null,
       "ref": "dev",
+      "security_collected": 1,
       "sha": "1acf73568709784b7ed689ea222a28945f087c3a",
       "suites": {
         "integration": {
@@ -23078,6 +23081,7 @@
       "id": "49170044558",
       "pr": 172,
       "ref": "bug/132-eliminar-textos-simulacio",
+      "security_collected": 1,
       "sha": "509bab8bd46d83f1f98664e185a9b26da210de99",
       "suites": {
         "integration": {
@@ -23165,6 +23169,7 @@
       "id": "49169265133",
       "pr": null,
       "ref": "bug/132-eliminar-textos-simulacio",
+      "security_collected": 1,
       "sha": "509bab8bd46d83f1f98664e185a9b26da210de99",
       "suites": {
         "integration": {
@@ -23222,6 +23227,7 @@
       "id": "49168709840",
       "pr": null,
       "ref": "task/166-mostrar-imports-rebuts",
+      "security_collected": 1,
       "sha": "3069c0ab0cb26ed68ee7bcb25968aa07c0537109",
       "suites": {
         "integration": {
@@ -23279,6 +23285,7 @@
       "id": "49168608016",
       "pr": null,
       "ref": "feat/US08-3",
+      "security_collected": 1,
       "sha": "3069c0ab0cb26ed68ee7bcb25968aa07c0537109",
       "suites": {
         "integration": {
@@ -25014,6 +25021,7 @@
       "id": "49167216795",
       "pr": 171,
       "ref": "feat/US08-2",
+      "security_collected": 1,
       "sha": "de6391b329ea0205e110fb1f35cc6fc7c0d57aad",
       "suites": {
         "integration": {
@@ -25071,6 +25079,7 @@
       "id": "49166531312",
       "pr": null,
       "ref": "feat/US08-2",
+      "security_collected": 1,
       "sha": "de6391b329ea0205e110fb1f35cc6fc7c0d57aad",
       "suites": {
         "integration": {
@@ -25128,6 +25137,7 @@
       "id": "49166057066",
       "pr": null,
       "ref": "task/165-historial-repartiments",
+      "security_collected": 1,
       "sha": "28d4bdc7ecc392aea0ef3ef942b8439cef557bde",
       "suites": {
         "integration": {
@@ -25183,8 +25193,9 @@
       "created_at": "2026-12-13T21:00:49Z",
       "event": "push",
       "id": "49163227216",
-      "pr": 170,
+      "pr": null,
       "ref": "task/165-historial-repartiments",
+      "security_collected": 1,
       "sha": "238cbe899881a9342be41dc9489ac8c77ed4af49",
       "suites": {
         "integration": {
@@ -25242,6 +25253,7 @@
       "id": "49163221274",
       "pr": null,
       "ref": "feat/US08-2",
+      "security_collected": 1,
       "sha": "3069c0ab0cb26ed68ee7bcb25968aa07c0537109",
       "suites": {
         "integration": {
@@ -25299,6 +25311,7 @@
       "id": "49156055567",
       "pr": null,
       "ref": "dev",
+      "security_collected": 1,
       "sha": "3069c0ab0cb26ed68ee7bcb25968aa07c0537109",
       "suites": {
         "integration": {
@@ -25386,6 +25399,7 @@
       "id": "49152949731",
       "pr": 169,
       "ref": "feat/US08-1",
+      "security_collected": 1,
       "sha": "5122b409e02ce2eb7cea5f5231a5ad5c5c312691",
       "suites": {
         "integration": {
@@ -27068,6 +27082,7 @@
       "id": "49152222287",
       "pr": null,
       "ref": "feat/US08-1",
+      "security_collected": 1,
       "sha": "5122b409e02ce2eb7cea5f5231a5ad5c5c312691",
       "suites": {
         "integration": {
@@ -27125,6 +27140,7 @@
       "id": "49149445170",
       "pr": null,
       "ref": "feat/US08-1",
+      "security_collected": 1,
       "sha": "aaf206b5d74a2a8912f318e67e706067f81bace4",
       "suites": {
         "integration": {
@@ -27180,8 +27196,9 @@
       "created_at": "2026-12-13T18:45:23Z",
       "event": "push",
       "id": "49148813878",
-      "pr": 168,
+      "pr": null,
       "ref": "task/164-notificar-repartiment",
+      "security_collected": 1,
       "sha": "4f2fcaac03241e611f37740a9a1e5c9bf4ec29a5",
       "suites": {
         "integration": {
@@ -27237,8 +27254,9 @@
       "created_at": "2026-12-13T18:28:35Z",
       "event": "push",
       "id": "49147026031",
-      "pr": 168,
+      "pr": null,
       "ref": "task/164-notificar-repartiment",
+      "security_collected": 1,
       "sha": "1a631e66cee0ee5694035263ac466806496369ca",
       "suites": {
         "integration": {
@@ -27296,6 +27314,7 @@
       "id": "49144648258",
       "pr": null,
       "ref": "task/164-notificar-repartiment",
+      "security_collected": 1,
       "sha": "f4d7d333a7cbc99bec43bed8a0e04e64126493dc",
       "suites": {
         "integration": {
@@ -27353,6 +27372,7 @@
       "id": "49144494355",
       "pr": null,
       "ref": "feat/US08-1",
+      "security_collected": 1,
       "sha": "f4d7d333a7cbc99bec43bed8a0e04e64126493dc",
       "suites": {
         "integration": {
@@ -46611,5 +46631,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-14T23:09:42Z"
+  "updated_at": "2026-12-14T23:11:34Z"
 }

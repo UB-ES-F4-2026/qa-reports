@@ -19314,6 +19314,7 @@
       "id": "49157288209",
       "pr": null,
       "ref": "feat/US08-2",
+      "security_collected": 1,
       "sha": "11fc763f962125bd215b33722a38ca5685e8e1c0",
       "suites": {
         "integration": {
@@ -19376,6 +19377,7 @@
       "id": "49155333984",
       "pr": null,
       "ref": "dev",
+      "security_collected": 1,
       "sha": "11fc763f962125bd215b33722a38ca5685e8e1c0",
       "suites": {
         "integration": {
@@ -19468,6 +19470,7 @@
       "id": "49152922913",
       "pr": 182,
       "ref": "feat/US08-1",
+      "security_collected": 1,
       "sha": "1adedc999a08eedf2b1369de49c15d948e50d241",
       "suites": {
         "integration": {
@@ -21092,6 +21095,7 @@
       "id": "49151767092",
       "pr": null,
       "ref": "feat/US08-1",
+      "security_collected": 1,
       "sha": "1adedc999a08eedf2b1369de49c15d948e50d241",
       "suites": {
         "integration": {
@@ -21154,6 +21158,7 @@
       "id": "49143344617",
       "pr": null,
       "ref": "feat/US08-1",
+      "security_collected": 1,
       "sha": "8ce2d6e775843c3f7565a364acebdb665517788b",
       "suites": {
         "integration": {
@@ -21214,8 +21219,9 @@
       "created_at": "2026-12-13T17:45:46Z",
       "event": "push",
       "id": "49142480432",
-      "pr": 181,
+      "pr": null,
       "ref": "task/177-notificar-repartiments",
+      "security_collected": 1,
       "sha": "ffd230c0bcb49226563c6295b26e6ee5e8c72177",
       "suites": {
         "integration": {
@@ -21278,6 +21284,7 @@
       "id": "49133056804",
       "pr": null,
       "ref": "feat/US08-1",
+      "security_collected": 1,
       "sha": "2c0403d2d763f0a797f60371be76d8386815d1c5",
       "suites": {
         "integration": {
@@ -21340,6 +21347,7 @@
       "id": "49132143099",
       "pr": null,
       "ref": "feat/US08-1",
+      "security_collected": 1,
       "sha": "c5e56d954752b64fdb04c2f95e193253872d8f21",
       "suites": {
         "integration": {
@@ -21400,8 +21408,9 @@
       "created_at": "2026-12-13T16:08:44Z",
       "event": "push",
       "id": "49132143040",
-      "pr": 180,
+      "pr": null,
       "ref": "task/176-repartir-fons",
+      "security_collected": 1,
       "sha": "d06cd9f0ef9cc93c2c46c34fec66975bb8b6e011",
       "suites": {
         "integration": {
@@ -21464,6 +21473,7 @@
       "id": "48582365168",
       "pr": null,
       "ref": "dev",
+      "security_collected": 1,
       "sha": "c5e56d954752b64fdb04c2f95e193253872d8f21",
       "suites": {
         "integration": {
@@ -22549,6 +22559,7 @@
       "id": "48580870865",
       "pr": 175,
       "ref": "feat/US06-2",
+      "security_collected": 1,
       "sha": "54f5e835a0cf63ab1c7064c52ec861f3434b0e23",
       "suites": {
         "integration": {
@@ -22609,8 +22620,9 @@
       "created_at": "2026-12-10T15:28:55Z",
       "event": "push",
       "id": "48580856863",
-      "pr": 175,
+      "pr": null,
       "ref": "feat/US06-2",
+      "security_collected": 1,
       "sha": "54f5e835a0cf63ab1c7064c52ec861f3434b0e23",
       "suites": {
         "integration": {
@@ -22673,6 +22685,7 @@
       "id": "48544621089",
       "pr": 175,
       "ref": "feat/US06-2",
+      "security_collected": 1,
       "sha": "53bae5a60eacaf4f7445391098f4739acb0e7573",
       "suites": {
         "integration": {
@@ -22763,8 +22776,9 @@
       "created_at": "2026-12-10T12:16:28Z",
       "event": "push",
       "id": "48543870949",
-      "pr": 175,
+      "pr": null,
       "ref": "feat/US06-2",
+      "security_collected": 1,
       "sha": "53bae5a60eacaf4f7445391098f4739acb0e7573",
       "suites": {
         "integration": {
@@ -22827,6 +22841,7 @@
       "id": "48525605331",
       "pr": null,
       "ref": "feat/US06-2",
+      "security_collected": 1,
       "sha": "85aeca0412de88b80b1d84219fe947cb997f6bd6",
       "suites": {
         "integration": {
@@ -22889,6 +22904,7 @@
       "id": "48524933512",
       "pr": null,
       "ref": "task/145-cancelar-oportunitat",
+      "security_collected": 1,
       "sha": "28c3399d19832d3e1934a3ca1c6537eda31b1180",
       "suites": {
         "integration": {
@@ -22951,6 +22967,7 @@
       "id": "48521445718",
       "pr": null,
       "ref": "task/145-cancelar-oportunitat",
+      "security_collected": 1,
       "sha": "b3de21fb406d7ecf94b6cdaf8c20017c82c27514",
       "suites": {
         "integration": {
@@ -23013,6 +23030,7 @@
       "id": "48521418708",
       "pr": null,
       "ref": "task/145-cancelar-oportunitat",
+      "security_collected": 1,
       "sha": "0f953104a1e1097765d59614e7dfb85cc55e75b9",
       "suites": {
         "integration": {
@@ -23064,8 +23082,9 @@
       "created_at": "2026-12-09T15:09:35Z",
       "event": "push",
       "id": "48332756977",
-      "pr": 174,
+      "pr": null,
       "ref": "task/145-cancelar-oportunitat",
+      "security_collected": 1,
       "sha": "50db701f4b1e372f2d5249e2e102e772a47de87d",
       "suites": {
         "integration": {
@@ -23158,6 +23177,7 @@
       "id": "48189307723",
       "pr": null,
       "ref": "dev",
+      "security_collected": 1,
       "sha": "c6ffa32d48860822cef71613ec9dddc3dc7badb7",
       "suites": {
         "integration": {
@@ -33993,5 +34013,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-14T23:08:47Z"
+  "updated_at": "2026-12-14T23:10:50Z"
 }
