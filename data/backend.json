@@ -12963,6 +12963,7 @@
       "id": "49249021625",
       "pr": null,
       "ref": "dev",
+      "security_collected": 1,
       "sha": "0b458bd1aabd69df6e5201170eb5417bd4777035",
       "suites": {
         "integration": {
@@ -13025,6 +13026,7 @@
       "id": "49184968377",
       "pr": null,
       "ref": "feat/US07-1",
+      "security_collected": 1,
       "sha": "5b2a32873595fc24555f34ff3e004a7264cc9f3e",
       "suites": {
         "integration": {
@@ -13087,6 +13089,7 @@
       "id": "49184906983",
       "pr": null,
       "ref": "task/188-revisar-oportunitats",
+      "security_collected": 1,
       "sha": "37d85ba05afe5d7e694476a4c8eda706187dce96",
       "suites": {
         "integration": {
@@ -14870,6 +14873,7 @@
       "id": "49176256122",
       "pr": 187,
       "ref": "feat/US08-3",
+      "security_collected": 1,
       "sha": "787b93b1e5a3e4e78429a5863a5eebc99078d0cb",
       "suites": {
         "integration": {
@@ -14932,6 +14936,7 @@
       "id": "49173556422",
       "pr": null,
       "ref": "feat/US08-3",
+      "security_collected": 1,
       "sha": "787b93b1e5a3e4e78429a5863a5eebc99078d0cb",
       "suites": {
         "integration": {
@@ -14994,6 +14999,7 @@
       "id": "49172891793",
       "pr": null,
       "ref": "feat/US08-3",
+      "security_collected": 1,
       "sha": "14eef55a429de0e66ff24d60b64e92f228326490",
       "suites": {
         "integration": {
@@ -15056,6 +15062,7 @@
       "id": "49168365011",
       "pr": null,
       "ref": "feat/US08-3",
+      "security_collected": 1,
       "sha": "6077ddc7b9ef7991a4c4670c549ecaef8af49d7a",
       "suites": {
         "integration": {
@@ -15148,6 +15155,7 @@
       "id": "49168093147",
       "pr": null,
       "ref": "dev",
+      "security_collected": 1,
       "sha": "5b2a32873595fc24555f34ff3e004a7264cc9f3e",
       "suites": {
         "integration": {
@@ -15210,6 +15218,7 @@
       "id": "49167190778",
       "pr": null,
       "ref": "feat/US08-3",
+      "security_collected": 1,
       "sha": "dc254b8fae81a5ce01dba1edf507c129f6f164ac",
       "suites": {
         "integration": {
@@ -15270,8 +15279,9 @@
       "created_at": "2026-12-13T21:37:21Z",
       "event": "push",
       "id": "49167190568",
-      "pr": 186,
+      "pr": null,
       "ref": "task/179-consultar-imports-rebuts",
+      "security_collected": 1,
       "sha": "e3a5bcfa98f8ef96cfa23dedc40e734d56fb848a",
       "suites": {
         "integration": {
@@ -15334,6 +15344,7 @@
       "id": "49166949693",
       "pr": 185,
       "ref": "feat/US08-2",
+      "security_collected": 1,
       "sha": "eec77b4bf4b18a5f3a51f3b05d44877f42ea0314",
       "suites": {
         "integration": {
@@ -17021,6 +17032,7 @@
       "id": "49161976705",
       "pr": null,
       "ref": "dev",
+      "security_collected": 1,
       "sha": "dc254b8fae81a5ce01dba1edf507c129f6f164ac",
       "suites": {
         "integration": {
@@ -18738,6 +18750,7 @@
       "id": "49161021379",
       "pr": 184,
       "ref": "bug/multiples-imatges-seed-e2e",
+      "security_collected": 1,
       "sha": "9b2697cd45a2ab966377de38c3d996473876cfbc",
       "suites": {
         "integration": {
@@ -18798,8 +18811,9 @@
       "created_at": "2026-12-13T20:39:50Z",
       "event": "push",
       "id": "49161016994",
-      "pr": 184,
+      "pr": null,
       "ref": "bug/multiples-imatges-seed-e2e",
+      "security_collected": 1,
       "sha": "9b2697cd45a2ab966377de38c3d996473876cfbc",
       "suites": {
         "integration": {
@@ -18892,6 +18906,7 @@
       "id": "49160522636",
       "pr": 184,
       "ref": "bug/multiples-imatges-seed-e2e",
+      "security_collected": 1,
       "sha": "d5d44af4cfe1e5f717ae4cb39d960c210520126c",
       "suites": {
         "integration": {
@@ -18952,8 +18967,9 @@
       "created_at": "2026-12-13T20:35:05Z",
       "event": "push",
       "id": "49160516298",
-      "pr": 184,
+      "pr": null,
       "ref": "bug/multiples-imatges-seed-e2e",
+      "security_collected": 1,
       "sha": "d5d44af4cfe1e5f717ae4cb39d960c210520126c",
       "suites": {
         "integration": {
@@ -19016,6 +19032,7 @@
       "id": "49159844732",
       "pr": null,
       "ref": "feat/US08-2",
+      "security_collected": 1,
       "sha": "eec77b4bf4b18a5f3a51f3b05d44877f42ea0314",
       "suites": {
         "integration": {
@@ -19108,6 +19125,7 @@
       "id": "49159070913",
       "pr": 184,
       "ref": "bug/multiples-imatges-seed-e2e",
+      "security_collected": 1,
       "sha": "912b65dddd74a32ebb6895365409efeb4d97a211",
       "suites": {
         "integration": {
@@ -19168,8 +19186,9 @@
       "created_at": "2026-12-13T20:18:26Z",
       "event": "push",
       "id": "49158715565",
-      "pr": 184,
+      "pr": null,
       "ref": "bug/multiples-imatges-seed-e2e",
+      "security_collected": 1,
       "sha": "912b65dddd74a32ebb6895365409efeb4d97a211",
       "suites": {
         "integration": {
@@ -19232,6 +19251,7 @@
       "id": "49157366027",
       "pr": null,
       "ref": "task/178-consultar-repartiments",
+      "security_collected": 1,
       "sha": "c505f456918b7e68b02a4c2dfab7c0225f7c3af7",
       "suites": {
         "integration": {
@@ -33973,5 +33993,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-14T22:24:56Z"
+  "updated_at": "2026-12-14T23:08:47Z"
 }
