@@ -4,6 +4,16 @@
       "author": "Lordeblader",
       "base_ref": "dev",
       "draft": false,
+      "head_ref": "bug/133-webhook-stripe-400",
+      "number": 191,
+      "title": "Bug: el webhook de Stripe respon 500 amb un usuari inexistent o un JSON inesperat",
+      "updated_at": "2026-12-14T11:30:49Z",
+      "url": "https://github.com/UB-ES-F4-2026/backend/pull/191"
+    },
+    {
+      "author": "Lordeblader",
+      "base_ref": "dev",
+      "draft": false,
       "head_ref": "bug/134-contrasenya-72-bytes",
       "number": 190,
       "title": "Bug: errors 500 per contrasenyes de més de 72 bytes i textos no vàlids",
@@ -12,6 +22,16 @@
     }
   ],
   "frontend": [
+    {
+      "author": "Punii12",
+      "base_ref": "feat/US07-1",
+      "draft": false,
+      "head_ref": "task/177-aprovar-rebutjar-oportunitats",
+      "number": 180,
+      "title": " Tasca: Pantalla «Pendientes de revisión» amb aprovació i rebuig (US07.1)",
+      "updated_at": "2026-12-14T11:30:29Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/180"
+    },
     {
       "author": "Punii12",
       "base_ref": "dev",
@@ -23,5 +43,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/179"
     }
   ],
-  "updated_at": "2026-12-14T10:43:37Z"
+  "updated_at": "2026-12-14T11:31:21Z"
 }
