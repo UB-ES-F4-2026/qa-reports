@@ -4,6 +4,63 @@
     {
       "attempt": 1,
       "conclusion": "success",
+      "created_at": "2026-12-14T11:29:19Z",
+      "event": "push",
+      "id": "49275958253",
+      "pr": 180,
+      "ref": "task/177-aprovar-rebutjar-oportunitats",
+      "sha": "d9b68ed6e94a0cebcdd7fff3463259a85e4227ef",
+      "suites": {
+        "integration": {
+          "coverage": null,
+          "duration_seconds": 53.79,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 210,
+            "skipped": 0,
+            "todo": 0,
+            "total": 210
+          }
+        },
+        "unit": {
+          "coverage": {
+            "branches": {
+              "covered": 2693,
+              "total": 2932
+            },
+            "functions": {
+              "covered": 956,
+              "total": 983
+            },
+            "lines": {
+              "covered": 3043,
+              "total": 3099
+            },
+            "statements": {
+              "covered": 3685,
+              "total": 3815
+            }
+          },
+          "duration_seconds": 122.85,
+          "outcome": "success",
+          "tests": {
+            "errors": 0,
+            "failed": 0,
+            "passed": 1563,
+            "skipped": 0,
+            "todo": 0,
+            "total": 1563
+          }
+        }
+      },
+      "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/49275958253",
+      "workflow": "ci"
+    },
+    {
+      "attempt": 1,
+      "conclusion": "success",
       "created_at": "2026-12-14T10:29:25Z",
       "event": "push",
       "id": "49265439872",
@@ -35443,5 +35500,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-14T10:34:03Z"
+  "updated_at": "2026-12-14T11:32:42Z"
 }
