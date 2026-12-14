@@ -7,7 +7,7 @@
       "head_ref": "QA/ci-security-checks",
       "number": 193,
       "title": "QA: afegeix controls de seguretat a la CI",
-      "updated_at": "2026-12-14T21:43:04Z",
+      "updated_at": "2026-12-14T21:49:17Z",
       "url": "https://github.com/UB-ES-F4-2026/backend/pull/193"
     }
   ],
@@ -19,9 +19,9 @@
       "head_ref": "QA/ci-security-checks",
       "number": 182,
       "title": "QA: afegeix controls de seguretat a la CI",
-      "updated_at": "2026-12-14T21:43:09Z",
+      "updated_at": "2026-12-14T21:49:26Z",
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/182"
     }
   ],
-  "updated_at": "2026-12-14T21:46:08Z"
+  "updated_at": "2026-12-14T21:49:53Z"
 }
