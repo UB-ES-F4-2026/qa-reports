@@ -9,6 +9,30 @@
       "id": "49401976774",
       "pr": null,
       "ref": "dev",
+      "security": {
+        "checks": {
+          "dependencies": {
+            "outcome": "success",
+            "report": {
+              "complete": true,
+              "finding_count": 0,
+              "findings": [],
+              "truncated": false
+            },
+            "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/49401976774/job/152053965540"
+          },
+          "sast": {
+            "outcome": "success",
+            "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/49401976774/job/152053965357"
+          },
+          "secrets": {
+            "outcome": "success",
+            "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/49401976774/job/152053965208"
+          }
+        },
+        "schema": 1
+      },
+      "security_collected": 1,
       "sha": "e502137157717b203e24885e2485622ff4e21495",
       "suites": {
         "integration": {
@@ -1975,6 +1999,30 @@
       "id": "49400204665",
       "pr": 193,
       "ref": "QA/ci-security-checks",
+      "security": {
+        "checks": {
+          "dependencies": {
+            "outcome": "success",
+            "report": {
+              "complete": true,
+              "finding_count": 0,
+              "findings": [],
+              "truncated": false
+            },
+            "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/49400204665/job/152047641330"
+          },
+          "sast": {
+            "outcome": "success",
+            "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/49400204665/job/152047642119"
+          },
+          "secrets": {
+            "outcome": "success",
+            "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/49400204665/job/152047641815"
+          }
+        },
+        "schema": 1
+      },
+      "security_collected": 1,
       "sha": "e22efea40135842b32117e9fa2624e942c461895",
       "suites": {
         "integration": {
@@ -3939,8 +3987,32 @@
       "created_at": "2026-12-14T21:42:01Z",
       "event": "push",
       "id": "49399989063",
-      "pr": 193,
+      "pr": null,
       "ref": "QA/ci-security-checks",
+      "security": {
+        "checks": {
+          "dependencies": {
+            "outcome": "success",
+            "report": {
+              "complete": true,
+              "finding_count": 0,
+              "findings": [],
+              "truncated": false
+            },
+            "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/49399989063/job/152046868280"
+          },
+          "sast": {
+            "outcome": "success",
+            "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/49399989063/job/152046867681"
+          },
+          "secrets": {
+            "outcome": "success",
+            "url": "https://github.com/UB-ES-F4-2026/backend/actions/runs/49399989063/job/152046868596"
+          }
+        },
+        "schema": 1
+      },
+      "security_collected": 1,
       "sha": "e22efea40135842b32117e9fa2624e942c461895",
       "suites": {
         "integration": {
@@ -5907,6 +5979,7 @@
       "id": "49296000731",
       "pr": null,
       "ref": "release/1.3",
+      "security_collected": 1,
       "sha": "edef2fc96b7cc1c84f3238cd84ed2b09718dafce",
       "suites": {
         "integration": {
@@ -5969,6 +6042,7 @@
       "id": "49291383600",
       "pr": null,
       "ref": "dev",
+      "security_collected": 1,
       "sha": "edef2fc96b7cc1c84f3238cd84ed2b09718dafce",
       "suites": {
         "integration": {
@@ -6091,6 +6165,7 @@
       "id": "49291352663",
       "pr": null,
       "ref": "dev",
+      "security_collected": 1,
       "sha": "1f2532967ad9f8b61ff560b0793619ae9fd6e763",
       "suites": {
         "integration": {
@@ -8048,6 +8123,7 @@
       "id": "49289422552",
       "pr": 191,
       "ref": "bug/133-webhook-stripe-400",
+      "security_collected": 1,
       "sha": "213263e359c543497507c463300197c999ed4f54",
       "suites": {
         "integration": {
@@ -10014,6 +10090,7 @@
       "id": "49289329656",
       "pr": 190,
       "ref": "bug/134-contrasenya-72-bytes",
+      "security_collected": 1,
       "sha": "817d8e933156519b72ba24c50a654f0522293edb",
       "suites": {
         "integration": {
@@ -10074,8 +10151,9 @@
       "created_at": "2026-12-14T12:45:33Z",
       "event": "push",
       "id": "49289315485",
-      "pr": 190,
+      "pr": null,
       "ref": "bug/134-contrasenya-72-bytes",
+      "security_collected": 1,
       "sha": "817d8e933156519b72ba24c50a654f0522293edb",
       "suites": {
         "integration": {
@@ -10138,6 +10216,7 @@
       "id": "49286124762",
       "pr": null,
       "ref": "dev",
+      "security_collected": 1,
       "sha": "452ba71727ee6929688920f8d6750844003661f3",
       "suites": {
         "integration": {
@@ -10230,6 +10309,7 @@
       "id": "49281637240",
       "pr": 192,
       "ref": "feat/US07-1",
+      "security_collected": 1,
       "sha": "52d456da86eff2c3d9509c2476e634e6d4ca1be2",
       "suites": {
         "integration": {
@@ -12194,8 +12274,9 @@
       "created_at": "2026-12-14T12:02:30Z",
       "event": "push",
       "id": "49281627803",
-      "pr": 192,
+      "pr": null,
       "ref": "feat/US07-1",
+      "security_collected": 1,
       "sha": "52d456da86eff2c3d9509c2476e634e6d4ca1be2",
       "suites": {
         "integration": {
@@ -12288,6 +12369,7 @@
       "id": "49281026882",
       "pr": 192,
       "ref": "feat/US07-1",
+      "security_collected": 1,
       "sha": "db86230458404da6352307527ff126d36e3b18e6",
       "suites": {
         "integration": {
@@ -12350,6 +12432,7 @@
       "id": "49276581005",
       "pr": null,
       "ref": "feat/US07-1",
+      "security_collected": 1,
       "sha": "db86230458404da6352307527ff126d36e3b18e6",
       "suites": {
         "integration": {
@@ -12412,6 +12495,7 @@
       "id": "49275274282",
       "pr": 191,
       "ref": "bug/133-webhook-stripe-400",
+      "security_collected": 1,
       "sha": "1caadefee9d08eed8fbaecfca9ccf2fd5cfc41d1",
       "suites": {
         "integration": {
@@ -12502,8 +12586,9 @@
       "created_at": "2026-12-14T11:25:14Z",
       "event": "push",
       "id": "49275262352",
-      "pr": 191,
+      "pr": null,
       "ref": "bug/133-webhook-stripe-400",
+      "security_collected": 1,
       "sha": "1caadefee9d08eed8fbaecfca9ccf2fd5cfc41d1",
       "suites": {
         "integration": {
@@ -12566,6 +12651,7 @@
       "id": "49266822116",
       "pr": 190,
       "ref": "bug/134-contrasenya-72-bytes",
+      "security_collected": 1,
       "sha": "08806d40e711ddb9ea8bf562b375b98be8655fde",
       "suites": {
         "integration": {
@@ -12656,8 +12742,9 @@
       "created_at": "2026-12-14T10:37:03Z",
       "event": "push",
       "id": "49266810285",
-      "pr": 190,
+      "pr": null,
       "ref": "bug/134-contrasenya-72-bytes",
+      "security_collected": 1,
       "sha": "08806d40e711ddb9ea8bf562b375b98be8655fde",
       "suites": {
         "integration": {
@@ -12720,6 +12807,7 @@
       "id": "49255460078",
       "pr": null,
       "ref": "feat/US07-1",
+      "security_collected": 1,
       "sha": "8e17b60d53604bbc97d00f4a8134531f5afd5f80",
       "suites": {
         "integration": {
@@ -12780,8 +12868,9 @@
       "created_at": "2026-12-14T09:18:18Z",
       "event": "push",
       "id": "49252719789",
-      "pr": 189,
+      "pr": null,
       "ref": "task/188-revisar-oportunitats",
+      "security_collected": 1,
       "sha": "d2dc1bba1d9228defbd6cccc1b9904a63f5f1783",
       "suites": {
         "integration": {
@@ -33884,5 +33973,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-14T22:00:21Z"
+  "updated_at": "2026-12-14T22:24:56Z"
 }

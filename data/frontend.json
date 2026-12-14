@@ -1913,6 +1913,7 @@
       "id": "49405444695",
       "pr": null,
       "ref": "release/1.3",
+      "security_collected": 1,
       "sha": "99db9dabd3c3ff5a8f28e2bd35507a6c6433a4e5",
       "suites": {
         "integration": {
@@ -3872,8 +3873,9 @@
       "created_at": "2026-12-14T21:56:10Z",
       "event": "push",
       "id": "49402728197",
-      "pr": 184,
+      "pr": null,
       "ref": "bug/183-volver-al-origen",
+      "security_collected": 1,
       "sha": "57e0db9b17dbe41f75473b8b95acd70a1bbe688c",
       "suites": {
         "integration": {
@@ -3931,6 +3933,30 @@
       "id": "49401631965",
       "pr": null,
       "ref": "dev",
+      "security": {
+        "checks": {
+          "dependencies": {
+            "outcome": "success",
+            "report": {
+              "complete": true,
+              "finding_count": 0,
+              "findings": [],
+              "truncated": false
+            },
+            "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/49401631965/job/152052732940"
+          },
+          "sast": {
+            "outcome": "success",
+            "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/49401631965/job/152052732928"
+          },
+          "secrets": {
+            "outcome": "success",
+            "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/49401631965/job/152052732744"
+          }
+        },
+        "schema": 1
+      },
+      "security_collected": 1,
       "sha": "bdbe68c2851e914f98ab51e258b2f312d765c41f",
       "suites": {
         "integration": {
@@ -5892,6 +5918,30 @@
       "id": "49400217649",
       "pr": 182,
       "ref": "QA/ci-security-checks",
+      "security": {
+        "checks": {
+          "dependencies": {
+            "outcome": "success",
+            "report": {
+              "complete": true,
+              "finding_count": 0,
+              "findings": [],
+              "truncated": false
+            },
+            "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/49400217649/job/152047685171"
+          },
+          "sast": {
+            "outcome": "success",
+            "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/49400217649/job/152047684596"
+          },
+          "secrets": {
+            "outcome": "success",
+            "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/49400217649/job/152047685396"
+          }
+        },
+        "schema": 1
+      },
+      "security_collected": 1,
       "sha": "f50157808f672c866e6eb65fb5dd1100e3f7af01",
       "suites": {
         "integration": {
@@ -7851,8 +7901,32 @@
       "created_at": "2026-12-14T21:42:07Z",
       "event": "push",
       "id": "49400008219",
-      "pr": 182,
+      "pr": null,
       "ref": "QA/ci-security-checks",
+      "security": {
+        "checks": {
+          "dependencies": {
+            "outcome": "success",
+            "report": {
+              "complete": true,
+              "finding_count": 0,
+              "findings": [],
+              "truncated": false
+            },
+            "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/49400008219/job/152046936862"
+          },
+          "sast": {
+            "outcome": "success",
+            "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/49400008219/job/152046936956"
+          },
+          "secrets": {
+            "outcome": "success",
+            "url": "https://github.com/UB-ES-F4-2026/frontend/actions/runs/49400008219/job/152046936368"
+          }
+        },
+        "schema": 1
+      },
+      "security_collected": 1,
       "sha": "f50157808f672c866e6eb65fb5dd1100e3f7af01",
       "suites": {
         "integration": {
@@ -7910,6 +7984,7 @@
       "id": "49296019503",
       "pr": null,
       "ref": "release/1.3",
+      "security_collected": 1,
       "sha": "3aa8362456a8f240c36a7ef4ee180146fa80454a",
       "suites": {
         "integration": {
@@ -7997,6 +8072,7 @@
       "id": "49286138097",
       "pr": null,
       "ref": "dev",
+      "security_collected": 1,
       "sha": "3aa8362456a8f240c36a7ef4ee180146fa80454a",
       "suites": {
         "integration": {
@@ -8084,6 +8160,7 @@
       "id": "49283401021",
       "pr": 181,
       "ref": "feat/US07-1",
+      "security_collected": 1,
       "sha": "95383f65a52dba880752c45d726f0dda29287899",
       "suites": {
         "integration": {
@@ -10043,8 +10120,9 @@
       "created_at": "2026-12-14T12:12:25Z",
       "event": "push",
       "id": "49283386702",
-      "pr": 181,
+      "pr": null,
       "ref": "feat/US07-1",
+      "security_collected": 1,
       "sha": "95383f65a52dba880752c45d726f0dda29287899",
       "suites": {
         "integration": {
@@ -10132,6 +10210,7 @@
       "id": "49281963749",
       "pr": 181,
       "ref": "feat/US07-1",
+      "security_collected": 1,
       "sha": "281ddcfe3bf9a0eefdc5b4f6a8c7d469a829df16",
       "suites": {
         "integration": {
@@ -10187,8 +10266,9 @@
       "created_at": "2026-12-14T12:04:22Z",
       "event": "push",
       "id": "49281951168",
-      "pr": 181,
+      "pr": null,
       "ref": "feat/US07-1",
+      "security_collected": 1,
       "sha": "281ddcfe3bf9a0eefdc5b4f6a8c7d469a829df16",
       "suites": {
         "integration": {
@@ -10246,6 +10326,7 @@
       "id": "49281413111",
       "pr": 181,
       "ref": "feat/US07-1",
+      "security_collected": 1,
       "sha": "1263641de1c4b81a5e593572b00e4f629ab70950",
       "suites": {
         "integration": {
@@ -10331,8 +10412,9 @@
       "created_at": "2026-12-14T12:00:17Z",
       "event": "push",
       "id": "49281233776",
-      "pr": 181,
+      "pr": null,
       "ref": "feat/US07-1",
+      "security_collected": 1,
       "sha": "1263641de1c4b81a5e593572b00e4f629ab70950",
       "suites": {
         "integration": {
@@ -10390,6 +10472,7 @@
       "id": "49279990667",
       "pr": null,
       "ref": "feat/US07-1",
+      "security_collected": 1,
       "sha": "5c336987a4b2f251b44d3e001582c03a9dcf4a2b",
       "suites": {
         "integration": {
@@ -10447,6 +10530,7 @@
       "id": "49278785647",
       "pr": null,
       "ref": "dev",
+      "security_collected": 1,
       "sha": "61143cd2f0d0f237fddb91576d31b3687a349eaf",
       "suites": {
         "integration": {
@@ -12337,6 +12421,7 @@
       "id": "49277501001",
       "pr": 179,
       "ref": "bug/178-scroll-persistent",
+      "security_collected": 1,
       "sha": "ad708b04eeff2b5b582f29ce5722cddd57d8cd2b",
       "suites": {
         "integration": {
@@ -12392,8 +12477,9 @@
       "created_at": "2026-12-14T11:38:09Z",
       "event": "push",
       "id": "49277490328",
-      "pr": 179,
+      "pr": null,
       "ref": "bug/178-scroll-persistent",
+      "security_collected": 1,
       "sha": "ad708b04eeff2b5b582f29ce5722cddd57d8cd2b",
       "suites": {
         "integration": {
@@ -12449,8 +12535,9 @@
       "created_at": "2026-12-14T11:29:19Z",
       "event": "push",
       "id": "49275958253",
-      "pr": 180,
+      "pr": null,
       "ref": "task/177-aprovar-rebutjar-oportunitats",
+      "security_collected": 1,
       "sha": "d9b68ed6e94a0cebcdd7fff3463259a85e4227ef",
       "suites": {
         "integration": {
@@ -12508,6 +12595,7 @@
       "id": "49265439872",
       "pr": null,
       "ref": "task/177-aprovar-rebutjar-oportunitats",
+      "security_collected": 1,
       "sha": "e852ad560da27c7faf8d33876d9f04d90a6c4530",
       "suites": {
         "integration": {
@@ -12565,6 +12653,7 @@
       "id": "49265308506",
       "pr": null,
       "ref": "feat/US07-1",
+      "security_collected": 1,
       "sha": "e852ad560da27c7faf8d33876d9f04d90a6c4530",
       "suites": {
         "integration": {
@@ -44540,5 +44629,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-14T22:16:44Z"
+  "updated_at": "2026-12-14T22:25:57Z"
 }
