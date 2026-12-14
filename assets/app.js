@@ -725,6 +725,76 @@
     COMPONENTS.forEach(function (c) { box.appendChild(flowsCard(c, snaps[c.key])); });
   }
 
+  // ---------- Seguretat ----------
+  var SECURITY_CHECKS = [
+    { key: 'dependencies', label: 'Dependències', tool: 'pip-audit / npm audit' },
+    { key: 'secrets', label: 'Detecció de secrets', tool: 'Gitleaks' },
+    { key: 'sast', label: 'Anàlisi estàtica de seguretat', tool: 'Ruff / Semgrep' }
+  ];
+  var SECURITY_STATUS = { success: 'Correcte', failure: 'Fallada', skipped: 'Omès', cancelled: 'Cancel·lat', unknown: 'Sense resultat' };
+
+  function securityCard(comp, snap) {
+    var card = el('article', { class: 'card comp', 'aria-labelledby': 'security-' + comp.key });
+    var run = snap && snap.ci;
+    card.appendChild(el('div', { class: 'comp-head' }, [
+      el('h3', { id: 'security-' + comp.key, class: 'comp-title' }, [
+        el('span', { class: 'swatch', style: '--c:' + comp.color, 'aria-hidden': 'true' }), comp.label
+      ]),
+      el('p', { class: 'meta' }, [snap ? snap.branch : 'Sense dades', run ? link(run.url, shortSha(run.sha), 'ext') : null,
+        run ? fmtDate(run.created_at) : null])
+    ]));
+    var checks = run && run.security && run.security.checks;
+    if (!checks) {
+      card.appendChild(el('p', { class: 'empty-box', text: 'Encara no hi ha resultats de seguretat per a aquesta execució. No equival a haver superat els controls.' }));
+      return card;
+    }
+    var rows = el('ul', { class: 'suites' });
+    SECURITY_CHECKS.forEach(function (spec) {
+      var check = checks[spec.key], status = statusOf(check && check.outcome);
+      var row = el('li', { class: 'suite security-check' }, [
+        el('div', { class: 'suite-top' }, [
+          el('span', { class: 'suite-name', text: spec.label }), badge(status, SECURITY_STATUS[status])
+        ]),
+        el('p', { class: 'suite-note', text: spec.key === 'dependencies' ? (comp.key === 'backend' ? 'pip-audit' : 'npm audit') :
+          spec.key === 'sast' ? (comp.key === 'backend' ? 'Ruff · regles de seguretat' : 'Semgrep') : spec.tool })
+      ]);
+      if (spec.key === 'dependencies') {
+        var report = check && check.report;
+        if (!report) {
+          row.appendChild(el('p', { class: 'suite-note', text: 'Informe de dependències no disponible.' }));
+        } else {
+          var count = num(report.finding_count);
+          var note = count === 0 && report.complete && status === 'success' ? 'Cap avís de dependències conegut.' :
+            count === 0 ? 'L’informe no conté avisos; comprova també el resultat del job.' : plural(count || 0, 'avís', 'avisos');
+          if (!report.complete) note += ' Informe parcial: hi ha dependències sense resultat.';
+          row.appendChild(el('p', { class: 'suite-note', text: note }));
+          if (Array.isArray(report.findings) && report.findings.length) {
+            var detail = el('details', { class: 'security-findings' }, [el('summary', { text: 'Veure els avisos' })]);
+            var list = el('ul');
+            report.findings.forEach(function (finding) {
+              var advisoryUrl = /^GHSA-[A-Za-z0-9-]+$/.test(finding.advisory) ? 'https://github.com/advisories/' + finding.advisory : null;
+              list.appendChild(el('li', {}, [el('b', { text: finding.package }), ' · ' + finding.version + ' · ',
+                link(advisoryUrl, finding.advisory), ' · ' + (finding.severity === 'unknown' ? 'severitat no informada' : finding.severity)]));
+            });
+            detail.appendChild(list);
+            if (report.truncated) detail.appendChild(el('p', { text: 'Es mostren els primers 100 avisos; consulta l’informe complet a Actions.' }));
+            row.appendChild(detail);
+          }
+        }
+      }
+      if (check) row.appendChild(link(check.url, 'Veure el control a Actions', 'runlink ext'));
+      rows.appendChild(row);
+    });
+    card.appendChild(rows);
+    return card;
+  }
+
+  function renderSecurity(snaps) {
+    var box = document.getElementById('security');
+    box.textContent = '';
+    COMPONENTS.forEach(function (comp) { box.appendChild(securityCard(comp, snaps[comp.key])); });
+  }
+
   // ---------- Gràfics ----------
   var METRICS = {
     coverage: { label: 'Cobertura', title: 'Cobertura de línies (proves unitàries)', percent: true, good: 'up',
@@ -951,6 +1021,13 @@
         icon(st), el('span', { text: spec.label }), el('span', { class: 'n', text: txt })
       ]));
     });
+    var security = ci && ci.security && ci.security.checks;
+    if (security) SECURITY_CHECKS.forEach(function (spec) {
+      var check = security[spec.key], st = statusOf(check && check.outcome);
+      chips.appendChild(el('span', { class: 'chip ' + st, title: spec.label + ': ' + SECURITY_STATUS[st] }, [
+        icon(st), el('span', { text: spec.label }), el('span', { class: 'n', text: SECURITY_STATUS[st] })
+      ]));
+    });
     wrap.appendChild(chips);
     var links = el('div', { class: 'meta' });
     if (ci && safeUrl(ci.url)) links.appendChild(link(ci.url, 'Execució de proves', 'runlink ext'));
@@ -1030,6 +1107,7 @@
     var snaps = currentSnaps();
     renderSummary(snaps);
     renderColumns(snaps);
+    renderSecurity(snaps);
     renderFlows(snaps);
     renderTrends(snaps);
   }
