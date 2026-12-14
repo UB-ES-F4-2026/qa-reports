@@ -1,6 +1,16 @@
 {
   "backend": [
     {
+      "author": "Punii12",
+      "base_ref": "dev",
+      "draft": false,
+      "head_ref": "feat/US07-1",
+      "number": 192,
+      "title": "US07.1 · Revisar i aprovar oportunitats",
+      "updated_at": "2026-12-14T12:02:28Z",
+      "url": "https://github.com/UB-ES-F4-2026/backend/pull/192"
+    },
+    {
       "author": "Lordeblader",
       "base_ref": "dev",
       "draft": false,
@@ -21,6 +31,17 @@
       "url": "https://github.com/UB-ES-F4-2026/backend/pull/190"
     }
   ],
-  "frontend": [],
-  "updated_at": "2026-12-14T11:57:13Z"
+  "frontend": [
+    {
+      "author": "Punii12",
+      "base_ref": "dev",
+      "draft": false,
+      "head_ref": "feat/US07-1",
+      "number": 181,
+      "title": "US07.1 · Revisar i aprovar oportunitats",
+      "updated_at": "2026-12-14T12:01:09Z",
+      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/181"
+    }
+  ],
+  "updated_at": "2026-12-14T12:03:25Z"
 }
