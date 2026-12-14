@@ -7,21 +7,10 @@
       "head_ref": "task/188-revisar-oportunitats",
       "number": 189,
       "title": " Tasca: Revisar, aprovar i rebutjar oportunitats pendents (US07.1)",
-      "updated_at": "2026-12-14T09:21:16Z",
+      "updated_at": "2026-12-14T09:33:16Z",
       "url": "https://github.com/UB-ES-F4-2026/backend/pull/189"
     }
   ],
-  "frontend": [
-    {
-      "author": "Lordeblader",
-      "base_ref": "dev",
-      "draft": false,
-      "head_ref": "bug/113-nom-promotora-canvi-compte",
-      "number": 173,
-      "title": "fix: «Mis oportunidades» mostrava el nom de la promotora anterior en canviar de compte",
-      "updated_at": "2026-12-14T09:32:44Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/173"
-    }
-  ],
-  "updated_at": "2026-12-14T09:33:03Z"
+  "frontend": [],
+  "updated_at": "2026-12-14T09:33:37Z"
 }
