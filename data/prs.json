@@ -1,16 +1,5 @@
 {
   "backend": [],
-  "frontend": [
-    {
-      "author": "Lordeblader",
-      "base_ref": "release/1.3",
-      "draft": false,
-      "head_ref": "bug/183-volver-al-origen",
-      "number": 184,
-      "title": "fix: tornar del detall d'una oportunitat a la pantalla d'origen",
-      "updated_at": "2026-12-14T22:02:14Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/184"
-    }
-  ],
-  "updated_at": "2026-12-14T22:02:46Z"
+  "frontend": [],
+  "updated_at": "2026-12-14T22:14:40Z"
 }
