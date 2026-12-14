@@ -1,5 +1,16 @@
 {
-  "backend": [],
+  "backend": [
+    {
+      "author": "Lordeblader",
+      "base_ref": "dev",
+      "draft": false,
+      "head_ref": "bug/134-contrasenya-72-bytes",
+      "number": 190,
+      "title": "Bug: errors 500 per contrasenyes de més de 72 bytes i textos no vàlids",
+      "updated_at": "2026-12-14T10:42:42Z",
+      "url": "https://github.com/UB-ES-F4-2026/backend/pull/190"
+    }
+  ],
   "frontend": [
     {
       "author": "Punii12",
@@ -12,5 +23,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/179"
     }
   ],
-  "updated_at": "2026-12-14T10:32:54Z"
+  "updated_at": "2026-12-14T10:43:37Z"
 }
