@@ -1856,8 +1856,8 @@
       "workflow": "ci"
     },
     {
-      "attempt": 1,
-      "conclusion": "failure",
+      "attempt": 2,
+      "conclusion": "success",
       "created_at": "2026-12-13T23:03:10Z",
       "event": "pull_request",
       "id": "49176256157",
@@ -1868,27 +1868,27 @@
         "e2e": {
           "cases": [
             {
-              "duration_seconds": 4.512,
+              "duration_seconds": 4.283,
               "file": "flows/edit-opportunity.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.385,
+                  "duration_seconds": 0.359,
                   "status": "passed",
                   "title": "US06.2 c1–c2 · Accions només gestionables i formulari amb dades actuals"
                 },
                 {
-                  "duration_seconds": 1.084,
+                  "duration_seconds": 1.064,
                   "status": "passed",
                   "title": "US06.2 c4 · Cancel·lar conserva o descarta segons la confirmació"
                 },
                 {
-                  "duration_seconds": 0.415,
+                  "duration_seconds": 0.445,
                   "status": "passed",
                   "title": "US06.2 c4 · Atrás i recarregar protegeixen els canvis"
                 },
                 {
-                  "duration_seconds": 0.615,
+                  "duration_seconds": 0.498,
                   "status": "passed",
                   "title": "US06.2 c3 · Desar persisteix el canvi i anuncia el resultat"
                 }
@@ -1896,27 +1896,27 @@
               "title": "US06.2 · editar i descartar una oportunitat real_estate"
             },
             {
-              "duration_seconds": 4.253,
+              "duration_seconds": 3.692,
               "file": "flows/edit-opportunity.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.362,
+                  "duration_seconds": 0.313,
                   "status": "passed",
                   "title": "US06.2 c1–c2 · Accions només gestionables i formulari amb dades actuals"
                 },
                 {
-                  "duration_seconds": 0.998,
+                  "duration_seconds": 0.966,
                   "status": "passed",
                   "title": "US06.2 c4 · Cancel·lar conserva o descarta segons la confirmació"
                 },
                 {
-                  "duration_seconds": 0.39,
+                  "duration_seconds": 0.335,
                   "status": "passed",
                   "title": "US06.2 c4 · Atrás i recarregar protegeixen els canvis"
                 },
                 {
-                  "duration_seconds": 0.569,
+                  "duration_seconds": 0.417,
                   "status": "passed",
                   "title": "US06.2 c3 · Desar persisteix el canvi i anuncia el resultat"
                 }
@@ -1924,32 +1924,32 @@
               "title": "US06.2 · editar i descartar una oportunitat equity"
             },
             {
-              "duration_seconds": 6.29,
+              "duration_seconds": 5.048,
               "file": "flows/notifications.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.164,
+                  "duration_seconds": 0.138,
                   "status": "passed",
                   "title": "US05.3 c1, c6 · Pestanya, barra i estat buit"
                 },
                 {
-                  "duration_seconds": 0.435,
+                  "duration_seconds": 0.345,
                   "status": "passed",
                   "title": "US05.3 c3, c4, c7 · Ordre, oportunitat, data, vista prèvia i no llegides"
                 },
                 {
-                  "duration_seconds": 0.691,
+                  "duration_seconds": 0.568,
                   "status": "passed",
                   "title": "US05.3 c8, c9, c10 · Obrir, tornar, recarregar i reobrir conserva la lectura"
                 },
                 {
-                  "duration_seconds": 1.27,
+                  "duration_seconds": 1.074,
                   "status": "passed",
                   "title": "US05.3 c5 · Una altra persona no pot llegir la notificació"
                 },
                 {
-                  "duration_seconds": 0.489,
+                  "duration_seconds": 0.391,
                   "status": "passed",
                   "title": "US05.3 · Sense sessió, llista i detall redirigeixen al login"
                 }
@@ -1957,17 +1957,17 @@
               "title": "US05.3 · consulta, lectura persistent i privacitat de les notificacions"
             },
             {
-              "duration_seconds": 2.253,
+              "duration_seconds": 1.813,
               "file": "flows/opportunity-gallery.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.822,
+                  "duration_seconds": 0.558,
                   "status": "passed",
                   "title": "BUG04 c1 · Es mostren totes les imatges retornades pel backend"
                 },
                 {
-                  "duration_seconds": 0.091,
+                  "duration_seconds": 0.197,
                   "status": "passed",
                   "title": "BUG04 c2–c3 · Ampliació, controls segons el nombre i tancament"
                 }
@@ -1975,17 +1975,17 @@
               "title": "BUG04 · galeria real de Piso en Girona"
             },
             {
-              "duration_seconds": 2.456,
+              "duration_seconds": 2.05,
               "file": "flows/opportunity-gallery.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.927,
+                  "duration_seconds": 0.785,
                   "status": "passed",
                   "title": "BUG04 c1 · Es mostren totes les imatges retornades pel backend"
                 },
                 {
-                  "duration_seconds": 0.212,
+                  "duration_seconds": 0.217,
                   "status": "passed",
                   "title": "BUG04 c2–c3 · Ampliació, controls segons el nombre i tancament"
                 }
@@ -1993,37 +1993,37 @@
               "title": "BUG04 · galeria real de Cervecera artesana en Girona"
             },
             {
-              "duration_seconds": 4.652,
+              "duration_seconds": 3.24,
               "file": "flows/auth.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 1.868,
+                  "duration_seconds": 1.331,
                   "status": "passed",
                   "title": "1. Navegar al registro desde la barra de navegación principal"
                 },
                 {
-                  "duration_seconds": 0.552,
+                  "duration_seconds": 0.452,
                   "status": "passed",
                   "title": "2. Completar Paso 1 (Datos personales) y verificar persistencia entre pasos"
                 },
                 {
-                  "duration_seconds": 0.647,
+                  "duration_seconds": 0.417,
                   "status": "passed",
                   "title": "3. Completar Paso 2 (Datos de acceso) y crear la cuenta"
                 },
                 {
-                  "duration_seconds": 0.403,
+                  "duration_seconds": 0.418,
                   "status": "passed",
                   "title": "4. Rechazar intento de login con contraseña incorrecta"
                 },
                 {
-                  "duration_seconds": 0.925,
+                  "duration_seconds": 0.39,
                   "status": "passed",
                   "title": "5. Iniciar sesión con las credenciales registradas y redirigir al inicio"
                 },
                 {
-                  "duration_seconds": 0.07,
+                  "duration_seconds": 0.088,
                   "status": "passed",
                   "title": "6. Cerrar sesión desde el Header y volver a /login"
                 }
@@ -2031,57 +2031,57 @@
               "title": "Flujo de Autenticación (Registro, Login y Sesión) › completa el ciclo de registro en 2 pasos, login, persistencia y logout"
             },
             {
-              "duration_seconds": 6.439,
+              "duration_seconds": 5.158,
               "file": "flows/session.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.729,
+                  "duration_seconds": 0.599,
                   "status": "passed",
                   "title": "US01.8 CA06 y BUG03 · Un visitante no ve «Cerrar sesión» y la página de inicio le ofrece «Crear cuenta»"
                 },
                 {
-                  "duration_seconds": 0.397,
+                  "duration_seconds": 0.277,
                   "status": "passed",
                   "title": "TR05 c2 · Sin token o con un token inválido, las rutas protegidas responden 401 y la web lleva al inicio de sesión"
                 },
                 {
-                  "duration_seconds": 0.999,
+                  "duration_seconds": 0.794,
                   "status": "passed",
                   "title": "TR05 c1 y c6 · El inicio de sesión entrega el token en una cookie HttpOnly, Secure y SameSite que la página no puede leer"
                 },
                 {
-                  "duration_seconds": 0.422,
+                  "duration_seconds": 0.316,
                   "status": "passed",
                   "title": "BUG03 · Con sesión iniciada, la página de inicio no muestra «Crear cuenta», tampoco tras recargar"
                 },
                 {
-                  "duration_seconds": 0.141,
+                  "duration_seconds": 0.122,
                   "status": "passed",
                   "title": "TR05 c4 · Con el token ya invalidado en el servidor, la siguiente acción lleva al inicio de sesión"
                 },
                 {
-                  "duration_seconds": 0.868,
+                  "duration_seconds": 0.74,
                   "status": "passed",
                   "title": "US01.8 CA09 · Después de perder la sesión se puede volver a iniciar"
                 },
                 {
-                  "duration_seconds": 0.942,
+                  "duration_seconds": 0.788,
                   "status": "passed",
                   "title": "US01.8 CA04 y TR05 c5 · «Cerrar sesión» no pide confirmación, borra la cookie y el servidor rechaza el token antiguo"
                 },
                 {
-                  "duration_seconds": 0.267,
+                  "duration_seconds": 0.195,
                   "status": "passed",
                   "title": "US01.8 CA07 · Volver atrás no recupera la sesión ni muestra contenido protegido"
                 },
                 {
-                  "duration_seconds": 0.13,
+                  "duration_seconds": 0.116,
                   "status": "passed",
                   "title": "US01.8 CA08 · Repetir el cierre desde otra pestaña no restaura la sesión ni muestra errores"
                 },
                 {
-                  "duration_seconds": 1.086,
+                  "duration_seconds": 0.886,
                   "status": "passed",
                   "title": "US01.8 CA09 y BUG03 · Se puede volver a entrar y, al salir, la página de inicio vuelve a ofrecer «Crear cuenta»"
                 }
@@ -2089,27 +2089,27 @@
               "title": "Flujo de Sesión: cookie, rutas protegidas y cierre (TR05, US01.8 y BUG03) › protege las rutas privadas, guarda el token fuera del alcance de la página, lo in…"
             },
             {
-              "duration_seconds": 2.235,
+              "duration_seconds": 2.019,
               "file": "flows/my-space.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.086,
+                  "duration_seconds": 0.061,
                   "status": "passed",
                   "title": "US01.10 c1 · La capçalera obre «Mi espacio» a «Mis datos»"
                 },
                 {
-                  "duration_seconds": 0.015,
+                  "duration_seconds": 0.005,
                   "status": "passed",
                   "title": "US01.10 c3 · Les dades personals corresponen al compte en ús"
                 },
                 {
-                  "duration_seconds": 0.008,
+                  "duration_seconds": 0.006,
                   "status": "passed",
                   "title": "US01.10 c5 · El compte sense entitat només veu les seccions comunes"
                 },
                 {
-                  "duration_seconds": 0.485,
+                  "duration_seconds": 0.386,
                   "status": "passed",
                   "title": "US01.10 c2 · La barra conserva l’ordre i marca la secció activa"
                 }
@@ -2117,12 +2117,12 @@
               "title": "US01.10 · Mi espacio › un compte consulta les seves dades i navega entre les seccions personals"
             },
             {
-              "duration_seconds": 3.893,
+              "duration_seconds": 2.589,
               "file": "flows/my-space.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 3.732,
+                  "duration_seconds": 2.489,
                   "status": "passed",
                   "title": "US01.10 c4 · L’entitat promotora té la seva secció i l’última pestanya"
                 }
@@ -2130,12 +2130,12 @@
               "title": "US01.10 · Mi espacio › L’entitat promotora té la seva secció i l’última pestanya"
             },
             {
-              "duration_seconds": 2.209,
+              "duration_seconds": 1.759,
               "file": "flows/my-space.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 2.106,
+                  "duration_seconds": 1.667,
                   "status": "passed",
                   "title": "US01.10 c6 · Un visitant no pot entrar a les seccions personals"
                 }
@@ -2143,42 +2143,42 @@
               "title": "US01.10 · Mi espacio › Un visitant no pot entrar a les seccions personals"
             },
             {
-              "duration_seconds": 7.206,
+              "duration_seconds": 5.554,
               "file": "flows/promoter-registration.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.812,
+                  "duration_seconds": 0.67,
                   "status": "passed",
                   "title": "US01.9 c1 · La casilla «Registrarme como entidad promotora» está desmarcada y los datos de la entidad no se muestran"
                 },
                 {
-                  "duration_seconds": 0.14,
+                  "duration_seconds": 0.091,
                   "status": "passed",
                   "title": "US01.9 c2 · Al marcarla aparecen «Razón social» (obligatorio), «Año de fundación» y «Ubicación» (opcionales)"
                 },
                 {
-                  "duration_seconds": 1.102,
+                  "duration_seconds": 0.719,
                   "status": "passed",
                   "title": "US01.9 c3 · Al desmarcarla los campos desaparecen y el registro no envía ninguna entidad"
                 },
                 {
-                  "duration_seconds": 1.334,
+                  "duration_seconds": 1.116,
                   "status": "passed",
                   "title": "US01.9 c6 · La cuenta normal no tiene «Mis oportunidades» y la sección le indica que es solo para entidades promotoras"
                 },
                 {
-                  "duration_seconds": 1.089,
+                  "duration_seconds": 0.829,
                   "status": "passed",
                   "title": "US01.9 c4 · Con la razón social vacía o un año no válido, «Continuar» no pasa al paso 2 y muestra el error bajo el campo"
                 },
                 {
-                  "duration_seconds": 0.852,
+                  "duration_seconds": 0.662,
                   "status": "passed",
                   "title": "US01.9 c5 · Completar los dos pasos con la casilla marcada crea la cuenta y la entidad y lleva al inicio de sesión"
                 },
                 {
-                  "duration_seconds": 1.725,
+                  "duration_seconds": 1.367,
                   "status": "passed",
                   "title": "US01.9 c5 · Al iniciar sesión, la entidad promotora accede a «Mis oportunidades» y puede empezar a crear una oportunidad"
                 }
@@ -2186,27 +2186,27 @@
               "title": "Flujo de Registro como Entidad Promotora (US01.9) › registra una cuenta normal y una entidad promotora y comprueba el acceso a «Mis oportunidades»"
             },
             {
-              "duration_seconds": 1.615,
+              "duration_seconds": 1.088,
               "file": "flows/catalog.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 1.26,
+                  "duration_seconds": 0.849,
                   "status": "passed",
                   "title": "US02.1 c1 · El catálogo es accesible sin sesión desde la página de inicio"
                 },
                 {
-                  "duration_seconds": 0.051,
+                  "duration_seconds": 0.015,
                   "status": "passed",
                   "title": "US02.3.1 CA07 · El recuento coincide con las oportunidades mostradas, en orden y sin duplicados"
                 },
                 {
-                  "duration_seconds": 0.109,
+                  "duration_seconds": 0.091,
                   "status": "passed",
                   "title": "US02.1 c2 · Cada oportunidad muestra su nombre, el tipo de activo, el capital comprometido y el objetivo"
                 },
                 {
-                  "duration_seconds": 0.044,
+                  "duration_seconds": 0.03,
                   "status": "passed",
                   "title": "US02.1 c3 y c4 · No aparecen las oportunidades en borrador, rechazadas, financiadas, vencidas ni cerradas"
                 }
@@ -2214,57 +2214,57 @@
               "title": "Flujo de Catálogo de Oportunidades (US02.1, US02.3.1 y US02.3.2) › un visitante consulta el catálogo: ve las oportunidades en financiación y ninguna que no e…"
             },
             {
-              "duration_seconds": 5.579,
+              "duration_seconds": 3.764,
               "file": "flows/catalog.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 1.185,
+                  "duration_seconds": 0.809,
                   "status": "passed",
                   "title": "US02.3.1 CA01 y US02.3.2 c1 · Sin sesión hay buscador en castellano y el filtro «Tipo de activo» empieza en «Todos» con los dos tipos"
                 },
                 {
-                  "duration_seconds": 0.276,
+                  "duration_seconds": 0.181,
                   "status": "passed",
                   "title": "US02.3.1 CA02 · Escribir no filtra; «Buscar» y Enter lanzan la misma consulta sobre el título"
                 },
                 {
-                  "duration_seconds": 0.255,
+                  "duration_seconds": 0.195,
                   "status": "passed",
                   "title": "US02.3.1 CA03 · La búsqueda ignora espacios, mayúsculas y acentos, y no mira la descripción"
                 },
                 {
-                  "duration_seconds": 0.018,
+                  "duration_seconds": 0.013,
                   "status": "passed",
                   "title": "US02.3.1 CA11 · Sin coincidencias se muestra «0 oportunidades encontradas» y un mensaje distinto del de catálogo vacío"
                 },
                 {
-                  "duration_seconds": 0.774,
+                  "duration_seconds": 0.483,
                   "status": "passed",
                   "title": "US02.3.1 CA06 · La búsqueda no devuelve oportunidades en borrador, rechazadas, financiadas, vencidas ni cerradas"
                 },
                 {
-                  "duration_seconds": 0.238,
+                  "duration_seconds": 0.162,
                   "status": "passed",
                   "title": "US02.3.1 CA05 · Buscar con el campo vacío recupera el catálogo completo"
                 },
                 {
-                  "duration_seconds": 1.019,
+                  "duration_seconds": 0.649,
                   "status": "passed",
                   "title": "US02.3.2 c2 · Elegir «Empresarial» o «Inmobiliaria» filtra sin pulsar «Buscar» y actualiza el recuento"
                 },
                 {
-                  "duration_seconds": 1.1,
+                  "duration_seconds": 0.672,
                   "status": "passed",
                   "title": "US02.3.2 c3 · Tras buscar «girona», elegir «Empresarial» deja solo «Cervecera artesana en Girona»"
                 },
                 {
-                  "duration_seconds": 0.164,
+                  "duration_seconds": 0.117,
                   "status": "passed",
                   "title": "US02.3.2 c4 · Con «Empresarial» seleccionado, buscar un nombre devuelve solo las empresariales que coinciden"
                 },
                 {
-                  "duration_seconds": 0.384,
+                  "duration_seconds": 0.355,
                   "status": "passed",
                   "title": "US02.3.2 c5 · Sin resultados para el tipo y el nombre: «0 oportunidades encontradas» y el mensaje de sin coincidencias"
                 }
@@ -2272,42 +2272,42 @@
               "title": "Flujo de Catálogo de Oportunidades (US02.1, US02.3.1 y US02.3.2) › un visitante busca por nombre y filtra por tipo de activo"
             },
             {
-              "duration_seconds": 10.217,
+              "duration_seconds": 7.895,
               "file": "flows/saved-opportunities.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.293,
+                  "duration_seconds": 0.216,
                   "status": "passed",
                   "title": "US02.4 c10 · Llista buida i accés al catàleg"
                 },
                 {
-                  "duration_seconds": 1.051,
+                  "duration_seconds": 0.696,
                   "status": "passed",
                   "title": "US02.4 c1 · Guardar al catàleg sense obrir la fitxa ni duplicar la targeta"
                 },
                 {
-                  "duration_seconds": 0.163,
+                  "duration_seconds": 0.116,
                   "status": "passed",
                   "title": "US02.4 c4 · Secció seleccionada, títol, subtítol, marcador i fitxa corresponent"
                 },
                 {
-                  "duration_seconds": 0.799,
+                  "duration_seconds": 0.615,
                   "status": "passed",
                   "title": "US02.4 c6 · Eliminar des de la fitxa sincronitza el catàleg i la llista"
                 },
                 {
-                  "duration_seconds": 1.143,
+                  "duration_seconds": 0.7,
                   "status": "passed",
                   "title": "US02.4 c2 · Guardar des de la fitxa sincronitza el catàleg"
                 },
                 {
-                  "duration_seconds": 2.61,
+                  "duration_seconds": 2.147,
                   "status": "passed",
                   "title": "US02.4 c5 i c9 · Persisteix entre sessions i no apareix en un altre compte"
                 },
                 {
-                  "duration_seconds": 2.583,
+                  "duration_seconds": 2.068,
                   "status": "passed",
                   "title": "US02.4 c6 · Eliminar des del catàleg i des de la llista persisteix després de recarregar"
                 }
@@ -2315,42 +2315,42 @@
               "title": "US02.4 · Oportunitats guardades › guardar, retrobar i eliminar una oportunitat real-estate"
             },
             {
-              "duration_seconds": 9.733,
+              "duration_seconds": 7.956,
               "file": "flows/saved-opportunities.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.294,
+                  "duration_seconds": 0.246,
                   "status": "passed",
                   "title": "US02.4 c10 · Llista buida i accés al catàleg"
                 },
                 {
-                  "duration_seconds": 0.989,
+                  "duration_seconds": 0.718,
                   "status": "passed",
                   "title": "US02.4 c1 · Guardar al catàleg sense obrir la fitxa ni duplicar la targeta"
                 },
                 {
-                  "duration_seconds": 0.163,
+                  "duration_seconds": 0.126,
                   "status": "passed",
                   "title": "US02.4 c4 · Secció seleccionada, títol, subtítol, marcador i fitxa corresponent"
                 },
                 {
-                  "duration_seconds": 0.669,
+                  "duration_seconds": 0.559,
                   "status": "passed",
                   "title": "US02.4 c6 · Eliminar des de la fitxa sincronitza el catàleg i la llista"
                 },
                 {
-                  "duration_seconds": 0.9,
+                  "duration_seconds": 0.641,
                   "status": "passed",
                   "title": "US02.4 c2 · Guardar des de la fitxa sincronitza el catàleg"
                 },
                 {
-                  "duration_seconds": 2.549,
+                  "duration_seconds": 2.222,
                   "status": "passed",
                   "title": "US02.4 c5 i c9 · Persisteix entre sessions i no apareix en un altre compte"
                 },
                 {
-                  "duration_seconds": 2.525,
+                  "duration_seconds": 2.114,
                   "status": "passed",
                   "title": "US02.4 c6 · Eliminar des del catàleg i des de la llista persisteix després de recarregar"
                 }
@@ -2358,17 +2358,17 @@
               "title": "US02.4 · Oportunitats guardades › guardar, retrobar i eliminar una oportunitat equity"
             },
             {
-              "duration_seconds": 4.574,
+              "duration_seconds": 3.64,
               "file": "flows/saved-opportunities.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 1.579,
+                  "duration_seconds": 1.34,
                   "status": "passed",
                   "title": "US02.4 c8 · Cerca parcial, tipus combinat, cap coincidència i restabliment"
                 },
                 {
-                  "duration_seconds": 1.439,
+                  "duration_seconds": 1.16,
                   "status": "passed",
                   "title": "US02.4 c7 · Les finançades, vençudes i tancades continuen visibles amb el seu estat"
                 }
@@ -2376,12 +2376,12 @@
               "title": "US02.4 · Oportunitats guardades › cerca, filtres i oportunitats que ja no admeten aportacions"
             },
             {
-              "duration_seconds": 5.589,
+              "duration_seconds": 4.489,
               "file": "flows/saved-opportunities.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 2.861,
+                  "duration_seconds": 2.381,
                   "status": "passed",
                   "title": "US02.4 c7 · Es poden eliminar de la llista pròpia tot i no admetre aportacions"
                 }
@@ -2389,49 +2389,49 @@
               "title": "US02.4 · Oportunitats guardades › eliminar oportunitats no disponibles d’una llista pròpia"
             },
             {
-              "duration_seconds": 3.687,
+              "duration_seconds": 2.879,
               "file": "flows/saved-opportunities.flow.ts",
               "status": "passed",
               "steps": [],
               "title": "US02.4 · Oportunitats guardades › US02.4 c3 i c9 · Sense sessió no es guarda res ni es consulta la llista privada"
             },
             {
-              "duration_seconds": 4.617,
+              "duration_seconds": 3.551,
               "file": "flows/real-estate-investment.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 1.027,
+                  "duration_seconds": 0.763,
                   "status": "passed",
                   "title": "1. Acceder a /opportunities sin sesión y capturar el catálogo"
                 },
                 {
-                  "duration_seconds": 0.949,
+                  "duration_seconds": 0.638,
                   "status": "passed",
                   "title": "BUG07 c1–c3 · Detall públic des del catàleg i per URL; invertir demana sessió"
                 },
                 {
-                  "duration_seconds": 0.714,
+                  "duration_seconds": 0.611,
                   "status": "passed",
                   "title": "3. Crear cuenta de prueba e iniciar sesión en /login"
                 },
                 {
-                  "duration_seconds": 0.488,
+                  "duration_seconds": 0.373,
                   "status": "passed",
                   "title": "4. Buscar una oportunidad inmobiliaria del catálogo"
                 },
                 {
-                  "duration_seconds": 0.177,
+                  "duration_seconds": 0.115,
                   "status": "passed",
                   "title": "5. Acceder a la oportunidad de tipo inmobiliario filtrada"
                 },
                 {
-                  "duration_seconds": 0.477,
+                  "duration_seconds": 0.501,
                   "status": "passed",
                   "title": "6. Pulsar en 'Quiero invertir', comprobar el diálogo de aportación y cancelarlo"
                 },
                 {
-                  "duration_seconds": 0.555,
+                  "duration_seconds": 0.356,
                   "status": "passed",
                   "title": "7. Interactuar con el mapa de ubicación aproximada"
                 }
@@ -2439,47 +2439,47 @@
               "title": "Flujo de Oportunidades, Detalle Inmobiliario e Inversión › consulta el detalle inmobiliario sin sesión y se identifica para invertir"
             },
             {
-              "duration_seconds": 2.072,
+              "duration_seconds": 1.71,
               "file": "flows/business-detail.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 1.276,
+                  "duration_seconds": 1.074,
                   "status": "passed",
                   "title": "US02.2.2 c1 · Desde el catálogo, una «Oportunidad Empresarial» abre su detalle"
                 },
                 {
-                  "duration_seconds": 0.014,
+                  "duration_seconds": 0.012,
                   "status": "passed",
                   "title": "US02.2.2 c2 · Sin sesión no aparece «Inicia sesión para ver los detalles»"
                 },
                 {
-                  "duration_seconds": 0.057,
+                  "duration_seconds": 0.04,
                   "status": "passed",
                   "title": "US02.2.2 c3 · Cabecera y financiación: título, ubicación, galería, entidad promotora, capital, porcentaje, objetivo, fecha límite y aportación mínima"
                 },
                 {
-                  "duration_seconds": 0.015,
+                  "duration_seconds": 0.01,
                   "status": "passed",
                   "title": "US02.2.2 c4 · «Sector», «Fase de la empresa» y «Condiciones de la inversión»; sin «Características del inmueble»"
                 },
                 {
-                  "duration_seconds": 0.011,
+                  "duration_seconds": 0.008,
                   "status": "passed",
                   "title": "US02.2.2 c5 · «Fechas del proyecto» solo tiene «Publicación» y «Fin de financiación»; no hay «Ubicación aproximada» ni mapa"
                 },
                 {
-                  "duration_seconds": 0.492,
+                  "duration_seconds": 0.359,
                   "status": "passed",
                   "title": "US02.2.2 c2 · El enlace directo tampoco redirige al inicio de sesión"
                 },
                 {
-                  "duration_seconds": 0.007,
+                  "duration_seconds": 0.006,
                   "status": "passed",
                   "title": "US02.2.2 c6 · En financiación, «Quiero invertir» está activo"
                 },
                 {
-                  "duration_seconds": 0.064,
+                  "duration_seconds": 0.088,
                   "status": "passed",
                   "title": "US02.2.2 c7 · Sin sesión, «Quiero invertir» lleva al inicio de sesión"
                 }
@@ -2487,57 +2487,57 @@
               "title": "Flujo de Detalle de Oportunidad Empresarial (US02.2.2) › un visitante abre una oportunidad empresarial desde el catálogo, revisa sus datos y al invertir lleg…"
             },
             {
-              "duration_seconds": 4.053,
+              "duration_seconds": 3.233,
               "file": "flows/real-estate-detail.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.865,
+                  "duration_seconds": 0.719,
                   "status": "passed",
                   "title": "US02.2.1 · La ficha de una oportunidad publicada se puede consultar sin sesión por su enlace"
                 },
                 {
-                  "duration_seconds": 1.461,
+                  "duration_seconds": 1.099,
                   "status": "passed",
                   "title": "1. Iniciar sesión como inversora y abrir el inmueble desde el catálogo"
                 },
                 {
-                  "duration_seconds": 0.148,
+                  "duration_seconds": 0.06,
                   "status": "passed",
                   "title": "US02.2.1 c1 · Cabecera y financiación: enlace de vuelta, galería, título, ubicación, estado, capital, objetivo, progreso, fecha límite, aportación mínima, «Quiero invertir» y aviso de riesgo"
                 },
                 {
-                  "duration_seconds": 0.012,
+                  "duration_seconds": 0.009,
                   "status": "passed",
                   "title": "US02.2.1 c1 · «Entidad promotora» con nombre, «Proyectos publicados», «Años de experiencia» y «Ubicación»"
                 },
                 {
-                  "duration_seconds": 0.012,
+                  "duration_seconds": 0.009,
                   "status": "passed",
                   "title": "US02.2.1 c1 · «Resumen del proyecto» («Finalidad», «Uso previsto») y «Características del inmueble» (superficie y «Viviendas previstas» de un residencial)"
                 },
                 {
-                  "duration_seconds": 0.003,
+                  "duration_seconds": 0.002,
                   "status": "passed",
                   "title": "US02.2.1 c4 · «Fechas del proyecto»: publicación pasada, fin de financiación futuro y solo las fechas opcionales de este proyecto (alquiler, sin obras)"
                 },
                 {
-                  "duration_seconds": 0.008,
+                  "duration_seconds": 0.006,
                   "status": "passed",
                   "title": "US02.2.1 c1 · «Ubicación aproximada» muestra el mapa centrado en las coordenadas públicas"
                 },
                 {
-                  "duration_seconds": 0.5,
+                  "duration_seconds": 0.457,
                   "status": "passed",
                   "title": "US02.2.1 c4 · Un terreno en venta muestra su finalidad, su uso y la fecha de obras, sin fecha de alquiler"
                 },
                 {
-                  "duration_seconds": 0.486,
+                  "duration_seconds": 0.354,
                   "status": "passed",
                   "title": "US02.2.1 c6 · Una oportunidad que ha alcanzado su objetivo muestra «Financiación completada» y no se puede invertir"
                 },
                 {
-                  "duration_seconds": 0.399,
+                  "duration_seconds": 0.381,
                   "status": "passed",
                   "title": "US02.2.1 c6 · Una oportunidad con el plazo vencido muestra «Plazo finalizado» y no se puede invertir"
                 }
@@ -2545,27 +2545,27 @@
               "title": "Flujo de Detalle de Oportunidad Inmobiliaria (US02.2.1) › revisa la ficha de un inmueble en financiación y los estados de una oportunidad financiada y de otr…"
             },
             {
-              "duration_seconds": 1.808,
+              "duration_seconds": 1.564,
               "file": "flows/balance.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 1.417,
+                  "duration_seconds": 1.264,
                   "status": "passed",
                   "title": "1. Registrar usuario nuevo e iniciar sesión"
                 },
                 {
-                  "duration_seconds": 0.158,
+                  "duration_seconds": 0.12,
                   "status": "passed",
                   "title": "2. Navegar a 'Mi saldo' desde «Mi espacio»"
                 },
                 {
-                  "duration_seconds": 0.022,
+                  "duration_seconds": 0.016,
                   "status": "passed",
                   "title": "3. Comprobar el saldo disponible, el comprometido y el total devueltos por la API"
                 },
                 {
-                  "duration_seconds": 0.087,
+                  "duration_seconds": 0.064,
                   "status": "passed",
                   "title": "4. Cerrar sesión desde el Header y verificar redirección"
                 }
@@ -2573,32 +2573,32 @@
               "title": "Flujo de Consulta de Saldo (Mi saldo) › inicia sesión, accede a 'Mi saldo' desde «Mi espacio», comprueba el saldo y cierra sesión"
             },
             {
-              "duration_seconds": 2.605,
+              "duration_seconds": 1.96,
               "file": "flows/wallet-deposit.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.812,
+                  "duration_seconds": 0.551,
                   "status": "passed",
                   "title": "US04.2 c6 · Sin sesión, la pantalla de ingreso lleva al inicio de sesión"
                 },
                 {
-                  "duration_seconds": 1.01,
+                  "duration_seconds": 0.863,
                   "status": "passed",
                   "title": "1. Registrar un usuario nuevo e iniciar sesión"
                 },
                 {
-                  "duration_seconds": 0.24,
+                  "duration_seconds": 0.201,
                   "status": "passed",
                   "title": "US04.2 c1 · En «Mi saldo», «Ingresar fondos» abre la pantalla con el importe y el mínimo de 0,50 €, sin avisos de simulación"
                 },
                 {
-                  "duration_seconds": 0.159,
+                  "duration_seconds": 0.129,
                   "status": "passed",
                   "title": "US04.2 c2 · «Continuar al pago» rechaza un importe inferior a 0,50 € y uno con más de dos decimales"
                 },
                 {
-                  "duration_seconds": 0.215,
+                  "duration_seconds": 0.116,
                   "status": "passed",
                   "title": "US04.2 c5 · «Cancelar» en el paso del importe vuelve a «Mi saldo» sin cambios"
                 }
@@ -2606,52 +2606,52 @@
               "title": "Flujo de Ingreso de Fondos, hasta el pago (US04.2) › abre «Ingresar fondos» desde «Mi saldo», valida el importe y cancela sin cambios"
             },
             {
-              "duration_seconds": 5.659,
+              "duration_seconds": 4.566,
               "file": "flows/wallet-withdrawal.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.734,
+                  "duration_seconds": 0.571,
                   "status": "passed",
                   "title": "US04.3 c8 · Sin sesión, la pantalla de retirada lleva al inicio de sesión"
                 },
                 {
-                  "duration_seconds": 1.039,
+                  "duration_seconds": 0.839,
                   "status": "passed",
                   "title": "1. Registrar un usuario con 250,00 € de saldo e iniciar sesión"
                 },
                 {
-                  "duration_seconds": 0.343,
+                  "duration_seconds": 0.242,
                   "status": "passed",
                   "title": "US04.3 c1 · Desde «Mi saldo», «Retirar fondos» abre la pantalla con importe, IBAN, titular y saldo disponible, sin avisos de simulación"
                 },
                 {
-                  "duration_seconds": 0.043,
+                  "duration_seconds": 0.032,
                   "status": "passed",
                   "title": "US04.3 c3 · «Retirar todo» rellena el importe con todo el saldo"
                 },
                 {
-                  "duration_seconds": 0.345,
+                  "duration_seconds": 0.243,
                   "status": "passed",
                   "title": "US04.3 c4 · Un importe superior al saldo, un IBAN no válido y un titular vacío muestran su error y no pasan a la confirmación"
                 },
                 {
-                  "duration_seconds": 0.208,
+                  "duration_seconds": 0.244,
                   "status": "passed",
                   "title": "US04.3 c5 · La confirmación muestra importe, IBAN enmascarado, titular y saldo restante; «Volver» conserva los datos"
                 },
                 {
-                  "duration_seconds": 0.693,
+                  "duration_seconds": 0.484,
                   "status": "passed",
                   "title": "US04.3 c6 · «Confirmar retirada» vuelve a «Mi saldo» con «Retirada realizada» y el saldo baja a 150,00 €"
                 },
                 {
-                  "duration_seconds": 0.462,
+                  "duration_seconds": 0.421,
                   "status": "passed",
                   "title": "US04.3 c7 · «Cancelar» y «Volver a mi saldo» regresan a «Mi saldo» sin cambios"
                 },
                 {
-                  "duration_seconds": 1.661,
+                  "duration_seconds": 1.368,
                   "status": "passed",
                   "title": "US04.3 c2 · Con 0,00 € de saldo, «Retirar fondos» está desactivado y se explica el motivo"
                 }
@@ -2659,52 +2659,52 @@
               "title": "Flujo de Retirada de Fondos (US04.3) › con 250,00 € retira 100,00 € a una cuenta bancaria y comprueba el saldo; sin saldo o sin sesión no puede retirar"
             },
             {
-              "duration_seconds": 5.438,
+              "duration_seconds": 4.093,
               "file": "flows/real-estate-commitment.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 1.46,
+                  "duration_seconds": 1.156,
                   "status": "passed",
                   "title": "1. Registrar un usuario con 250,00 € de saldo e iniciar sesión"
                 },
                 {
-                  "duration_seconds": 0.847,
+                  "duration_seconds": 0.524,
                   "status": "passed",
                   "title": "2. Abrir desde el catálogo la oportunidad inmobiliaria en financiación"
                 },
                 {
-                  "duration_seconds": 0.105,
+                  "duration_seconds": 0.209,
                   "status": "passed",
                   "title": "US03.1.1 c1 · «Quiero invertir» abre «Comprometer aportación» con saldo, mínimo, pendiente e importe"
                 },
                 {
-                  "duration_seconds": 0.569,
+                  "duration_seconds": 0.293,
                   "status": "passed",
                   "title": "US03.1.1 c2 · Un importe inferior al mínimo, superior al pendiente o con tres decimales no pasa a la confirmación"
                 },
                 {
-                  "duration_seconds": 0.101,
+                  "duration_seconds": 0.057,
                   "status": "passed",
                   "title": "US03.1.1 c3 · Con 250,00 € un importe de 300,00 € avisa de saldo insuficiente y enlaza a «Ingresar fondos»"
                 },
                 {
-                  "duration_seconds": 0.796,
+                  "duration_seconds": 0.663,
                   "status": "passed",
                   "title": "US03.1.1 c8 · «Cancelar» cierra el diálogo sin cambiar el capital ni el saldo"
                 },
                 {
-                  "duration_seconds": 0.542,
+                  "duration_seconds": 0.407,
                   "status": "passed",
                   "title": "US03.1.1 c4 · La confirmación muestra importe, oportunidad y saldo restante; «Volver» conserva el importe y la casilla de riesgos activa el botón"
                 },
                 {
-                  "duration_seconds": 0.666,
+                  "duration_seconds": 0.518,
                   "status": "passed",
                   "title": "US03.1.1 c5 · «Confirmar aportación» muestra «Aportación comprometida» y el detalle suma 100,00 €"
                 },
                 {
-                  "duration_seconds": 0.216,
+                  "duration_seconds": 0.157,
                   "status": "passed",
                   "title": "US03.1.1 c5 · «Mi saldo» muestra 150,00 € disponibles y 100,00 € comprometidos"
                 }
@@ -2712,57 +2712,57 @@
               "title": "Flujo de Aportación a una Oportunidad Inmobiliaria (US03.1.1) › con 250,00 € de saldo compromete 100,00 € y comprueba el detalle y «Mi saldo»"
             },
             {
-              "duration_seconds": 4.832,
+              "duration_seconds": 3.856,
               "file": "flows/business-investment.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 1.408,
+                  "duration_seconds": 1.198,
                   "status": "passed",
                   "title": "1. Registrar un usuario con 1.500,00 € de saldo e iniciar sesión"
                 },
                 {
-                  "duration_seconds": 0.841,
+                  "duration_seconds": 0.509,
                   "status": "passed",
                   "title": "2. Abrir desde el catálogo la oportunidad empresarial en financiación"
                 },
                 {
-                  "duration_seconds": 0.088,
+                  "duration_seconds": 0.101,
                   "status": "passed",
                   "title": "US03.1.2 c1 · «Quiero invertir» abre «Comprometer inversión» con saldo, mínimo, pendiente e importe"
                 },
                 {
-                  "duration_seconds": 0.038,
+                  "duration_seconds": 0.04,
                   "status": "passed",
                   "title": "US03.1.2 c2 · 1.000,00 € equivalen a una «Participación estimada» del 0,033 % y se actualiza al cambiar el importe"
                 },
                 {
-                  "duration_seconds": 0.366,
+                  "duration_seconds": 0.347,
                   "status": "passed",
                   "title": "US03.1.2 c3 · Un importe inferior al mínimo o con tres decimales no pasa a la confirmación"
                 },
                 {
-                  "duration_seconds": 0.104,
+                  "duration_seconds": 0.06,
                   "status": "passed",
                   "title": "US03.1.2 c4 · Con 1.500,00 € un importe de 2.000,00 € avisa de saldo insuficiente y enlaza a «Ingresar fondos»"
                 },
                 {
-                  "duration_seconds": 0.671,
+                  "duration_seconds": 0.513,
                   "status": "passed",
                   "title": "US03.1.2 c9 · Cerrar el diálogo no cambia el capital ni el saldo"
                 },
                 {
-                  "duration_seconds": 0.536,
+                  "duration_seconds": 0.425,
                   "status": "passed",
                   "title": "US03.1.2 c5 · La confirmación muestra importe, oportunidad, valoración previa, participación y saldo restante; «Volver» conserva el importe y la casilla de riesgos activa el botón"
                 },
                 {
-                  "duration_seconds": 0.239,
+                  "duration_seconds": 0.215,
                   "status": "passed",
                   "title": "US03.1.2 c6 · «Confirmar inversión» muestra «Inversión comprometida» con el importe y la participación, y «Mi saldo» queda en 500,00 € y 1.000,00 €"
                 },
                 {
-                  "duration_seconds": 0.402,
+                  "duration_seconds": 0.345,
                   "status": "passed",
                   "title": "US03.1.2 c6 · El detalle de la oportunidad suma 1.000,00 € al capital comprometido"
                 }
@@ -2770,133 +2770,143 @@
               "title": "Flujo de Inversión en una Oportunidad Empresarial (US03.1.2) › con 1.500,00 € de saldo invierte 1.000,00 € y comprueba la participación estimada, el detalle …"
             },
             {
-              "duration_seconds": 11.606,
+              "duration_seconds": 9.393,
               "file": "flows/funding-completion.flow.ts",
-              "status": "failed",
+              "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 3.028,
+                  "duration_seconds": 2.426,
                   "status": "passed",
                   "title": "1. Registrar dos inversores con 500,00 € y elegir una oportunidad a 500,00 € de su objetivo"
                 },
                 {
-                  "duration_seconds": 0.809,
+                  "duration_seconds": 0.54,
                   "status": "passed",
                   "title": "2. El primer inversor abre la oportunidad desde el catálogo: sigue en financiación"
                 },
                 {
-                  "duration_seconds": 0.559,
+                  "duration_seconds": 0.407,
                   "status": "passed",
                   "title": "US03.1.1 c9 · Con un pendiente inferior a la aportación mínima se permite aportar exactamente el resto"
                 },
                 {
-                  "duration_seconds": 1.156,
+                  "duration_seconds": 0.842,
                   "status": "passed",
                   "title": "3. El segundo inversor llega a la confirmación de la misma aportación"
                 },
                 {
-                  "duration_seconds": 0.167,
+                  "duration_seconds": 0.148,
                   "status": "passed",
                   "title": "US03.1.1 c6 · El primero aporta los 500,00 € que faltaban: «Financiación completada» y «Quiero invertir» desactivado"
                 },
                 {
-                  "duration_seconds": 0.468,
+                  "duration_seconds": 0.312,
                   "status": "passed",
                   "title": "US03.1.1 c7 · El segundo confirma después: «Esta oportunidad ya no admite esta aportación.» y su saldo no cambia"
                 },
                 {
-                  "duration_seconds": 1.496,
+                  "duration_seconds": 1.228,
                   "status": "passed",
                   "title": "US03.1.1 c6 · La oportunidad financiada sale del catálogo y su detalle sigue sin admitir inversiones"
                 },
                 {
-                  "duration_seconds": 1.795,
+                  "duration_seconds": 1.376,
                   "status": "passed",
                   "title": "US07.2 c5 · Confirmació explícita; cancel·lar no completa l'adquisició"
                 },
                 {
-                  "duration_seconds": 0.665,
-                  "status": "failed",
+                  "duration_seconds": 0.709,
+                  "status": "passed",
                   "title": "US07.2 c5–c6 · Compleció real, avís, sortida de la llista i recompte actualitzat"
+                },
+                {
+                  "duration_seconds": 0.221,
+                  "status": "passed",
+                  "title": "US07.2 c7 · La segona pestanya no completa ni descompta una altra vegada"
                 }
               ],
               "title": "Flujo de Cierre de Financiación (US03.1.1 y US03.1.2) › dos inversores compiten por los últimos 500,00 € de una oportunidad inmobiliaria: el primero completa…"
             },
             {
-              "duration_seconds": 8.578,
+              "duration_seconds": 7.066,
               "file": "flows/funding-completion.flow.ts",
-              "status": "failed",
+              "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 2.586,
+                  "duration_seconds": 1.784,
                   "status": "passed",
                   "title": "1. Registrar un inversor con 500,00 € y abrir una oportunidad empresarial a 500,00 € de su objetivo"
                 },
                 {
-                  "duration_seconds": 0.493,
+                  "duration_seconds": 0.455,
                   "status": "passed",
                   "title": "US03.1.2 c10 · Con un pendiente inferior a la aportación mínima se permite invertir exactamente el resto"
                 },
                 {
-                  "duration_seconds": 0.174,
+                  "duration_seconds": 0.152,
                   "status": "passed",
                   "title": "US03.1.2 c7 · Al invertir los 500,00 € que faltaban: «Financiación completada» y «Quiero invertir» desactivado"
                 },
                 {
-                  "duration_seconds": 1.423,
+                  "duration_seconds": 1.094,
                   "status": "passed",
                   "title": "US03.1.2 c7 · La oportunidad financiada sale del catálogo y su detalle sigue sin admitir inversiones"
                 },
                 {
-                  "duration_seconds": 1.724,
+                  "duration_seconds": 1.479,
                   "status": "passed",
                   "title": "US07.2 c5 · Confirmació explícita; cancel·lar no completa l'adquisició"
                 },
                 {
-                  "duration_seconds": 0.625,
-                  "status": "failed",
+                  "duration_seconds": 0.698,
+                  "status": "passed",
                   "title": "US07.2 c5–c6 · Compleció real, avís, sortida de la llista i recompte actualitzat"
+                },
+                {
+                  "duration_seconds": 0.253,
+                  "status": "passed",
+                  "title": "US07.2 c7 · La segona pestanya no completa ni descompta una altra vegada"
                 }
               ],
               "title": "Flujo de Cierre de Financiación (US03.1.1 y US03.1.2) › invierte los últimos 500,00 € de una oportunidad empresarial: «Financiación completada», sin botón de…"
             },
             {
-              "duration_seconds": 5.53,
+              "duration_seconds": 4.709,
               "file": "flows/commitment-retirement.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 1.62,
+                  "duration_seconds": 1.216,
                   "status": "passed",
                   "title": "1. Registrar un usuario con 3.000,00 €, iniciar sesión y comprometer 1.000,00 €, 500,00 € y 1.000,00 € por separado"
                 },
                 {
-                  "duration_seconds": 0.279,
+                  "duration_seconds": 0.215,
                   "status": "passed",
                   "title": "US03.2 c1 · Cada aportación retirable muestra «Retirar compromiso» junto a «Tu inversión» y conserva sus datos"
                 },
                 {
-                  "duration_seconds": 0.104,
+                  "duration_seconds": 0.089,
                   "status": "passed",
                   "title": "US03.2 c2 · «Retirar compromiso» abre el diálogo con la oportunidad, el importe, el aviso y los botones"
                 },
                 {
-                  "duration_seconds": 0.998,
+                  "duration_seconds": 0.799,
                   "status": "passed",
                   "title": "US03.2 c5 · «Cancelar» y cerrar el diálogo vuelven a la lista sin cambiar nada"
                 },
                 {
-                  "duration_seconds": 0.795,
+                  "duration_seconds": 0.811,
                   "status": "passed",
                   "title": "US03.2 c3 · Con 500,00 € disponibles, retirar la aportación de 1.000,00 € deja 1.500,00 € y baja el capital de la oportunidad"
                 },
                 {
-                  "duration_seconds": 0.761,
+                  "duration_seconds": 0.682,
                   "status": "passed",
                   "title": "US03.2 c4 · De las dos aportaciones a la misma oportunidad, retirar la de 500,00 € solo devuelve 500,00 € y la de 1.000,00 € sigue comprometida"
                 },
                 {
-                  "duration_seconds": 0.806,
+                  "duration_seconds": 0.777,
                   "status": "passed",
                   "title": "US03.2 c9 i c12 · Si el compromiso se retira mientras el diálogo está abierto, la confirmación avisa y el importe no vuelve dos veces"
                 }
@@ -2904,27 +2914,27 @@
               "title": "Flujo de Retirar un compromiso antes del cierre (US03.2) › con tres aportaciones retira dos, cancela una retirada y no puede retirar dos veces la misma"
             },
             {
-              "duration_seconds": 1.551,
+              "duration_seconds": 1.235,
               "file": "flows/commitment-retirement.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 1.3,
+                  "duration_seconds": 1.061,
                   "status": "passed",
                   "title": "1. Iniciar sesión con la inversora de solo lectura y abrir «Mis inversiones»"
                 },
                 {
-                  "duration_seconds": 0.062,
+                  "duration_seconds": 0.023,
                   "status": "passed",
                   "title": "US03.2 c6 · La aportación a una oportunidad con el plazo finalizado no muestra «Retirar compromiso»"
                 },
                 {
-                  "duration_seconds": 0.007,
+                  "duration_seconds": 0.006,
                   "status": "passed",
                   "title": "US03.2 c7 · La aportación a una oportunidad que alcanzó el objetivo no muestra el botón y la campaña sigue cerrada"
                 },
                 {
-                  "duration_seconds": 0.017,
+                  "duration_seconds": 0.013,
                   "status": "passed",
                   "title": "Las aportaciones en financiación de la misma cuenta sí muestran el botón"
                 }
@@ -2932,17 +2942,17 @@
               "title": "Flujo de Retirar un compromiso antes del cierre (US03.2) › las aportaciones con el plazo finalizado o la financiación completada no se pueden retirar"
             },
             {
-              "duration_seconds": 1.499,
+              "duration_seconds": 1.203,
               "file": "flows/commitment-retirement.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 1.249,
+                  "duration_seconds": 1.047,
                   "status": "passed",
                   "title": "1. Iniciar sesión con la entidad promotora de los flujos y abrir «Mis inversiones»"
                 },
                 {
-                  "duration_seconds": 0.064,
+                  "duration_seconds": 0.044,
                   "status": "passed",
                   "title": "US03.2 c8 · La aportación inicial a su oportunidad en financiación no muestra «Retirar compromiso»"
                 }
@@ -2950,12 +2960,12 @@
               "title": "Flujo de Retirar un compromiso antes del cierre (US03.2) › la aportación inicial de la entidad promotora no se puede retirar"
             },
             {
-              "duration_seconds": 0.843,
+              "duration_seconds": 0.649,
               "file": "flows/commitment-retirement.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.73,
+                  "duration_seconds": 0.562,
                   "status": "passed",
                   "title": "US03.2 c11 · Sin sesión, «Mis inversiones» lleva al inicio de sesión"
                 }
@@ -2963,72 +2973,72 @@
               "title": "Flujo de Retirar un compromiso antes del cierre (US03.2) › sin sesión, «Mis inversiones» lleva al inicio de sesión"
             },
             {
-              "duration_seconds": 9.254,
+              "duration_seconds": 7.919,
               "file": "flows/create-real-estate-opportunity.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 1.667,
+                  "duration_seconds": 1.33,
                   "status": "passed",
                   "title": "1. Registrar una entidad promotora con 8.000,00 € de saldo y entrar en «Mis oportunidades»"
                 },
                 {
-                  "duration_seconds": 0.545,
+                  "duration_seconds": 0.46,
                   "status": "passed",
                   "title": "US06.1.1 c1 · «Crear oportunidad» pregunta el tipo e «Inmobiliaria» abre «Nueva oportunidad inmobiliaria» con sus cuatro pasos"
                 },
                 {
-                  "duration_seconds": 1.431,
+                  "duration_seconds": 1.435,
                   "status": "passed",
                   "title": "US06.1.1 c8 · «Cancelar» y «Volver a mis oportunidades» piden confirmación; al descartar no se crea nada"
                 },
                 {
-                  "duration_seconds": 0.411,
+                  "duration_seconds": 0.304,
                   "status": "passed",
                   "title": "US06.1.1 c2 · «Información general» exige título, descripción, ubicación y al menos una imagen; la primera es la portada"
                 },
                 {
-                  "duration_seconds": 3.035,
+                  "duration_seconds": 2.646,
                   "status": "passed",
                   "title": "US06.1.1 c3 · «Inmueble» pide finalidad, uso, tipo y superficie, y muestra viviendas, fin de obras e inicio del alquiler solo cuando corresponden"
                 },
                 {
-                  "duration_seconds": 0.395,
+                  "duration_seconds": 0.269,
                   "status": "passed",
                   "title": "US06.1.1 c4 · «Financiación» exige un objetivo positivo, un mínimo que no lo supere y una fecha límite futura"
                 },
                 {
-                  "duration_seconds": 0.353,
+                  "duration_seconds": 0.342,
                   "status": "passed",
                   "title": "US06.1.1 c5 · Con 8.000,00 € una aportación inicial de 9.000,00 € avisa de saldo insuficiente; debe estar entre el mínimo y el objetivo"
                 },
                 {
-                  "duration_seconds": 0.458,
+                  "duration_seconds": 0.353,
                   "status": "passed",
                   "title": "US06.1.1 c6 · «Revisión» resume los datos con «Editar» y «Enviar a revisión» solo se activa con la declaración de veracidad"
                 },
                 {
-                  "duration_seconds": 0.127,
+                  "duration_seconds": 0.063,
                   "status": "passed",
                   "title": "US06.1.1 c6 · Tras enviar vuelve a «Mis oportunidades» con «Oportunidad enviada a revisión» y la oportunidad «Pendiente de revisión»"
                 },
                 {
-                  "duration_seconds": 0.011,
+                  "duration_seconds": 0.008,
                   "status": "passed",
                   "title": "US06.1.1 c7 · La aportación inicial queda reservada: la oportunidad muestra 5.000,00 € y 1 inversor"
                 },
                 {
-                  "duration_seconds": 0.343,
+                  "duration_seconds": 0.283,
                   "status": "passed",
                   "title": "US06.1.1 c6 · La oportunidad pendiente de revisión no aparece en el catálogo público"
                 },
                 {
-                  "duration_seconds": 0.161,
+                  "duration_seconds": 0.157,
                   "status": "passed",
                   "title": "US06.1.1 c7 · «Mi saldo» muestra 3.000,00 € disponibles y 5.000,00 € comprometidos"
                 },
                 {
-                  "duration_seconds": 0.147,
+                  "duration_seconds": 0.13,
                   "status": "passed",
                   "title": "US06.1.1 c7 · La aportación inicial aparece en «Mis inversiones» como pendiente de revisión"
                 }
@@ -3036,57 +3046,57 @@
               "title": "Flujo de Creación de una Oportunidad Inmobiliaria (US06.1.1) › una entidad promotora con 8.000,00 € crea una oportunidad inmobiliaria con 5.000,00 € de aport…"
             },
             {
-              "duration_seconds": 5.11,
+              "duration_seconds": 4.138,
               "file": "flows/create-business-opportunity.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 1.738,
+                  "duration_seconds": 1.295,
                   "status": "passed",
                   "title": "1. Registrar una entidad promotora con 8.000,00 € de saldo y entrar en «Mis oportunidades»"
                 },
                 {
-                  "duration_seconds": 0.55,
+                  "duration_seconds": 0.467,
                   "status": "passed",
                   "title": "US06.1.2 c1 · «Empresarial» abre «Nueva oportunidad empresarial» con los pasos «Información general», «Empresa», «Financiación» y «Revisión»"
                 },
                 {
-                  "duration_seconds": 0.254,
+                  "duration_seconds": 0.256,
                   "status": "passed",
                   "title": "US06.1.2 c2 · «Información general» es el mismo paso que en la oportunidad inmobiliaria"
                 },
                 {
-                  "duration_seconds": 1.23,
+                  "duration_seconds": 0.996,
                   "status": "passed",
                   "title": "US06.1.2 c3 · «Empresa» ofrece los sectores y las fases de la tarjeta y exige una valoración previa positiva"
                 },
                 {
-                  "duration_seconds": 0.08,
+                  "duration_seconds": 0.037,
                   "status": "passed",
                   "title": "US06.1.2 c5 · Con una valoración de 1.350.000 € y un objetivo de 150.000 €, la «Participación ofrecida» es del 10,0 % y se actualiza al cambiar el objetivo"
                 },
                 {
-                  "duration_seconds": 0.251,
+                  "duration_seconds": 0.201,
                   "status": "passed",
                   "title": "US06.1.2 c6 · La aportación inicial es opcional y se valida contra el saldo disponible"
                 },
                 {
-                  "duration_seconds": 0.225,
+                  "duration_seconds": 0.194,
                   "status": "passed",
                   "title": "US06.1.2 c7 · «Revisión» resume la empresa y la participación, y al enviar la oportunidad aparece como «Empresarial» y «Pendiente de revisión»"
                 },
                 {
-                  "duration_seconds": 0.189,
+                  "duration_seconds": 0.139,
                   "status": "passed",
                   "title": "US06.1.2 c8 · La aportación inicial queda reservada: 5.000,00 € y 1 inversor en la oportunidad, 3.000,00 € disponibles y 5.000,00 € comprometidos en «Mi saldo»"
                 },
                 {
-                  "duration_seconds": 0.145,
+                  "duration_seconds": 0.138,
                   "status": "passed",
                   "title": "US06.1.2 c8 · La aportación inicial aparece en «Mis inversiones» con su participación estimada"
                 },
                 {
-                  "duration_seconds": 0.187,
+                  "duration_seconds": 0.193,
                   "status": "passed",
                   "title": "US06.1.2 c7 · La oportunidad pendiente de revisión no aparece en el catálogo público"
                 }
@@ -3094,17 +3104,17 @@
               "title": "Flujo de Creación de una Oportunidad Empresarial (US06.1.2) › una entidad promotora crea una oportunidad empresarial, comprueba la participación ofrecida y r…"
             },
             {
-              "duration_seconds": 2.52,
+              "duration_seconds": 1.88,
               "file": "flows/my-opportunities.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.765,
+                  "duration_seconds": 0.587,
                   "status": "passed",
                   "title": "US05.2 c2 · Sin sesión, «Mis oportunidades» lleva al inicio de sesión"
                 },
                 {
-                  "duration_seconds": 1.129,
+                  "duration_seconds": 0.874,
                   "status": "passed",
                   "title": "US05.2 c1 · La entidad promotora tiene el enlace «Mis oportunidades» en «Mi espacio» y entra en la sección"
                 },
@@ -3119,17 +3129,17 @@
                   "title": "US05.2 c4 · La lista va de la más reciente a la más antigua y no incluye la oportunidad rechazada"
                 },
                 {
-                  "duration_seconds": 0.122,
+                  "duration_seconds": 0.098,
                   "status": "passed",
                   "title": "US05.2 c4 · Cada oportunidad muestra tipo, fecha de publicación, progreso, número de inversores y fecha límite"
                 },
                 {
-                  "duration_seconds": 0.018,
+                  "duration_seconds": 0.015,
                   "status": "passed",
                   "title": "US05.2 c5 · Las oportunidades financiadas, vencidas y cerradas siguen en la lista con su estado"
                 },
                 {
-                  "duration_seconds": 0.272,
+                  "duration_seconds": 0.144,
                   "status": "passed",
                   "title": "US05.2 c6 · El título abre el detalle de la oportunidad; la pendiente de revisión no tiene enlace"
                 }
@@ -3137,22 +3147,22 @@
               "title": "Flujo de Mis oportunidades (US05.2) › la entidad promotora consulta el resumen, el orden, los estados, los inversores y el detalle de su cartera"
             },
             {
-              "duration_seconds": 3.366,
+              "duration_seconds": 2.742,
               "file": "flows/my-opportunities.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 1.519,
+                  "duration_seconds": 1.207,
                   "status": "passed",
                   "title": "US05.2 c1 · Una cuenta sin entidad promotora no tiene el enlace «Mis oportunidades» en «Mi espacio»"
                 },
                 {
-                  "duration_seconds": 0.4,
+                  "duration_seconds": 0.275,
                   "status": "passed",
                   "title": "US05.2 c2 · Sin entidad promotora, la dirección muestra «Sección solo para entidades promotoras» y «Volver al inicio»"
                 },
                 {
-                  "duration_seconds": 1.299,
+                  "duration_seconds": 1.155,
                   "status": "passed",
                   "title": "US05.2 c7 · Una entidad promotora sin oportunidades ve «Aún no has publicado ninguna oportunidad»"
                 }
@@ -3160,32 +3170,32 @@
               "title": "Flujo de Mis oportunidades (US05.2) › una cuenta sin entidad promotora no accede a la sección y una entidad nueva la ve vacía"
             },
             {
-              "duration_seconds": 4.819,
+              "duration_seconds": 4.262,
               "file": "flows/cancel-opportunity.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.201,
+                  "duration_seconds": 0.203,
                   "status": "passed",
                   "title": "US06.2 c1–c2 · L'oportunitat pendent amb l'aportació inicial pròpia ofereix «Editar» i «Cancelar oportunidad»"
                 },
                 {
-                  "duration_seconds": 0.097,
+                  "duration_seconds": 0.073,
                   "status": "passed",
                   "title": "US06.2 c7 · El diàleg mostra el títol, el nom, la pregunta i «Volver» / «Confirmar cancelación»"
                 },
                 {
-                  "duration_seconds": 1.053,
+                  "duration_seconds": 0.889,
                   "status": "passed",
                   "title": "US06.2 c8 · «Volver» i Escape tornen a la llista sense canviar l'oportunitat ni el saldo"
                 },
                 {
-                  "duration_seconds": 0.955,
+                  "duration_seconds": 0.932,
                   "status": "passed",
                   "title": "US06.2 c9 · En confirmar, es cancel·la, s'avisa i els 5.000,00 € tornen al saldo disponible"
                 },
                 {
-                  "duration_seconds": 0.864,
+                  "duration_seconds": 0.835,
                   "status": "passed",
                   "title": "US06.2 c10 · Sense imports compromesos, la cancel·la sense canviar el saldo"
                 }
@@ -3193,17 +3203,17 @@
               "title": "US06.2 · Cancelar oportunidad › l'entitat cancel·la oportunitats pròpies i els seus imports tornen al saldo disponible"
             },
             {
-              "duration_seconds": 4.422,
+              "duration_seconds": 3.588,
               "file": "flows/cancel-opportunity.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 2.0,
+                  "duration_seconds": 1.548,
                   "status": "passed",
                   "title": "US06.2 c11 · Una altra entitat no la veu ni la pot cancel·lar"
                 },
                 {
-                  "duration_seconds": 0.75,
+                  "duration_seconds": 0.717,
                   "status": "passed",
                   "title": "US06.2 c12 · Si deixa de ser gestionable amb el diàleg obert, no es completa ni es torna a abonar"
                 }
@@ -3211,57 +3221,57 @@
               "title": "US06.2 · Cancelar oportunidad › no es pot cancel·lar una oportunitat d'una altra entitat ni una que ja no és gestionable"
             },
             {
-              "duration_seconds": 2.595,
+              "duration_seconds": 2.011,
               "file": "flows/my-investments.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.706,
+                  "duration_seconds": 0.572,
                   "status": "passed",
                   "title": "US05.1 c9 · Sin sesión, «Mis inversiones» lleva al inicio de sesión"
                 },
                 {
-                  "duration_seconds": 0.938,
+                  "duration_seconds": 0.749,
                   "status": "passed",
                   "title": "US04.1 · «Mi saldo» muestra 1.234,56 € disponibles y 1.950,00 € comprometidos"
                 },
                 {
-                  "duration_seconds": 0.091,
+                  "duration_seconds": 0.068,
                   "status": "passed",
                   "title": "US05.1 c1 · «Ver mis inversiones» en «Mi saldo» abre «Mis inversiones»"
                 },
                 {
-                  "duration_seconds": 0.05,
+                  "duration_seconds": 0.032,
                   "status": "passed",
-                  "title": "US05.1 c2 · El resumen muestra «Total comprometido», «Inversiones» y «En financiación», y el total coincide con el saldo comprometido"
-                },
-                {
-                  "duration_seconds": 0.006,
-                  "status": "passed",
-                  "title": "US05.1 c3 · La lista va de la más reciente a la más antigua y repite la oportunidad con dos inversiones"
-                },
-                {
-                  "duration_seconds": 0.089,
-                  "status": "passed",
-                  "title": "US05.1 c3 · Cada inversión muestra tipo, fecha, importe, estado y progreso de la oportunidad"
+                  "title": "US05.1 c2 actualitzat per US08.3 · Capital invertido, Total recibido y Compromisos reservados sin mezclar reservas con inversiones completadas"
                 },
                 {
                   "duration_seconds": 0.007,
                   "status": "passed",
-                  "title": "US05.1 c4 · «Participación estimada» (0,033 %) solo aparece en la inversión empresarial"
+                  "title": "US05.1 c3 · La lista va de la más reciente a la más antigua y repite la oportunidad con dos inversiones"
+                },
+                {
+                  "duration_seconds": 0.061,
+                  "status": "passed",
+                  "title": "US05.1 c3 · Cada inversión muestra tipo, fecha, importe, estado y progreso de la oportunidad"
                 },
                 {
                   "duration_seconds": 0.005,
                   "status": "passed",
+                  "title": "US05.1 c4 · «Participación estimada» (0,033 %) solo aparece en la inversión empresarial"
+                },
+                {
+                  "duration_seconds": 0.004,
+                  "status": "passed",
                   "title": "US05.1 c5 · El estado es el actual de cada oportunidad: «Financiación completada» y «Plazo finalizado»"
                 },
                 {
-                  "duration_seconds": 0.347,
+                  "duration_seconds": 0.17,
                   "status": "passed",
                   "title": "US05.1 c7 · El título abre el detalle también de una oportunidad que ya no está en el catálogo"
                 },
                 {
-                  "duration_seconds": 0.201,
+                  "duration_seconds": 0.132,
                   "status": "passed",
                   "title": "US05.1 c1 · «Mis inversiones» en «Mi espacio» vuelve a la lista"
                 }
@@ -3269,17 +3279,17 @@
               "title": "Flujo de Mis inversiones (US05.1) › una inversora consulta desde «Mi saldo» el resumen, la lista, los estados y el detalle de sus inversiones"
             },
             {
-              "duration_seconds": 2.231,
+              "duration_seconds": 2.139,
               "file": "flows/my-investments.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 1.509,
+                  "duration_seconds": 1.428,
                   "status": "passed",
                   "title": "1. Registrar un usuario sin inversiones e iniciar sesión"
                 },
                 {
-                  "duration_seconds": 0.455,
+                  "duration_seconds": 0.456,
                   "status": "passed",
                   "title": "US05.1 c8 · Sin inversiones se muestra «Aún no has realizado ninguna inversión» y «Explorar oportunidades» lleva al catálogo"
                 }
@@ -3287,70 +3297,70 @@
               "title": "Flujo de Mis inversiones (US05.1) › una cuenta nueva ve «Aún no has realizado ninguna inversión» y puede explorar las oportunidades"
             },
             {
-              "duration_seconds": 1.525,
+              "duration_seconds": 1.227,
               "file": "flows/my-investments.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 1.264,
+                  "duration_seconds": 1.02,
                   "status": "passed",
                   "title": "1. Iniciar sesión como la entidad promotora y abrir «Mis inversiones»"
                 },
                 {
-                  "duration_seconds": 0.105,
+                  "duration_seconds": 0.088,
                   "status": "passed",
-                  "title": "US05.1 c6 · La inversión en la oportunidad propia muestra «Pendiente de revisión», sin enlace, y cuenta en el total pero no en «En financiación»"
+                  "title": "US05.1 c6 · La aportación propia pendiente de revisión cuenta solo como compromiso reservado, sin enlace"
                 }
               ],
               "title": "Flujo de Mis inversiones (US05.1) › la aportación inicial a una oportunidad propia pendiente de revisión cuenta en el total, sin enlace al detalle"
             },
             {
-              "duration_seconds": 12.573,
+              "duration_seconds": 10.049,
               "file": "flows/publish-announcement.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.736,
+                  "duration_seconds": 0.538,
                   "status": "passed",
                   "title": "US06.3 c8 · Sin sesión, «Mis oportunidades» lleva al inicio de sesión y no ofrece publicar"
                 },
                 {
-                  "duration_seconds": 1.155,
+                  "duration_seconds": 0.876,
                   "status": "passed",
                   "title": "US06.3 c1 · «Publicar novedad» solo aparece en las oportunidades que admiten novedades"
                 },
                 {
-                  "duration_seconds": 5.854,
+                  "duration_seconds": 4.665,
                   "status": "passed",
                   "title": "US06.3 c2 · El formulario muestra la oportunidad, «Título», «Mensaje», «Cancelar» y «Publicar novedad»"
                 },
                 {
-                  "duration_seconds": 0.508,
+                  "duration_seconds": 0.433,
                   "status": "passed",
                   "title": "US06.3 c6 · Sin título ni mensaje, o solo con espacios, no se publica"
                 },
                 {
-                  "duration_seconds": 0.331,
+                  "duration_seconds": 0.289,
                   "status": "passed",
                   "title": "US06.3 c7 · «Cancelar» vuelve a «Mis oportunidades» sin publicar"
                 },
                 {
-                  "duration_seconds": 0.525,
+                  "duration_seconds": 0.428,
                   "status": "passed",
                   "title": "US06.3 c3 · Al publicar, vuelve a «Mis oportunidades» con «Novedad publicada correctamente.»"
                 },
                 {
-                  "duration_seconds": 0.652,
+                  "duration_seconds": 0.445,
                   "status": "passed",
                   "title": "US06.3 c10 · Publicar no cambia la oportunidad"
                 },
                 {
-                  "duration_seconds": 2.101,
+                  "duration_seconds": 1.763,
                   "status": "passed",
                   "title": "US06.3 c3–c5 · Recepció única, lectura persistent i privacitat"
                 },
                 {
-                  "duration_seconds": 0.458,
+                  "duration_seconds": 0.434,
                   "status": "passed",
                   "title": "US06.3 c8 · Si la sesión se pierde con el formulario abierto, publicar lleva al inicio de sesión"
                 }
@@ -3358,77 +3368,82 @@
               "title": "Flujo de Publicar novedad (US06.3) › la entidad promotora publica una novedad y solo sus inversores la reciben una vez"
             },
             {
-              "duration_seconds": 10.829,
+              "duration_seconds": 9.538,
               "file": "flows/distribute-funds.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.276,
+                  "duration_seconds": 0.189,
                   "status": "passed",
                   "title": "US08.1 c1 · «Repartir fondos» solo aparece en la oportunidad propia con la adquisición completada"
                 },
                 {
-                  "duration_seconds": 0.006,
+                  "duration_seconds": 0.004,
                   "status": "passed",
                   "title": "US08.2 c3 · Antes de repartir, la completada aún no tiene repartos y la pendiente de adquisición no muestra ninguno"
                 },
                 {
-                  "duration_seconds": 0.645,
+                  "duration_seconds": 0.609,
                   "status": "passed",
                   "title": "US08.1 c2 · El formulario muestra la oportunidad, el importe, el saldo y los inversores; se vuelve sin repartir"
                 },
                 {
-                  "duration_seconds": 0.717,
+                  "duration_seconds": 0.586,
                   "status": "passed",
                   "title": "US08.1 c3 · Un importe vacío, de 0 o con tres decimales, o superior al saldo, muestra su error en el campo"
                 },
                 {
-                  "duration_seconds": 0.093,
+                  "duration_seconds": 0.069,
                   "status": "passed",
                   "title": "US08.1 c4 · Con el teclado: el resumen muestra oportunidad, importe e inversores, y «Volver» conserva el importe"
                 },
                 {
-                  "duration_seconds": 1.463,
+                  "duration_seconds": 1.407,
                   "status": "passed",
                   "title": "US08.1 c5 · Se pierde la respuesta: el reintento con la misma clave muestra el reparto y el saldo baja una sola vez"
                 },
                 {
-                  "duration_seconds": 0.589,
+                  "duration_seconds": 0.44,
                   "status": "passed",
                   "title": "US08.2 c4 · El reparto nuevo aparece en el historial y en el total sin recargar, una sola vez"
                 },
                 {
-                  "duration_seconds": 0.509,
+                  "duration_seconds": 0.453,
                   "status": "passed",
                   "title": "US08.1 c5 · El saldo de la entidad baja una sola vez"
                 },
                 {
-                  "duration_seconds": 2.099,
+                  "duration_seconds": 1.705,
                   "status": "passed",
                   "title": "US08.1 c8 · El saldo deja de ser suficiente antes de confirmar: no se reparte y el campo lo indica"
                 },
                 {
-                  "duration_seconds": 0.299,
+                  "duration_seconds": 0.228,
                   "status": "passed",
                   "title": "US08.1 c7 · No se puede repartir en una oportunidad propia sin la adquisición completada ni en la de otra entidad"
                 },
                 {
-                  "duration_seconds": 0.422,
+                  "duration_seconds": 0.341,
                   "status": "passed",
                   "title": "US08.1 c6 · La inversora recibe un aviso con la oportunidad y su parte, y lo abre"
                 },
                 {
-                  "duration_seconds": 0.571,
+                  "duration_seconds": 0.476,
+                  "status": "passed",
+                  "title": "US08.3 CA1–CA3 · El reparto nuevo aparece una sola vez en la inversión y el total recibido, separado de las reservas"
+                },
+                {
+                  "duration_seconds": 0.432,
                   "status": "passed",
                   "title": "US08.1 c5 · La inversora tiene su parte en el saldo disponible y la puede retirar"
                 },
                 {
-                  "duration_seconds": 0.431,
+                  "duration_seconds": 0.321,
                   "status": "passed",
                   "title": "US08.1 c7 · Una cuenta sin entidad promotora no puede repartir"
                 },
                 {
-                  "duration_seconds": 0.201,
+                  "duration_seconds": 0.167,
                   "status": "passed",
                   "title": "US08.1 c6 · La entidad que reparte no recibe ningún aviso"
                 }
@@ -3436,37 +3451,37 @@
               "title": "Flujo de Repartir fondos (US08.1) › la entidad promotora reparte 333,33 € entre sus dos inversores: cada uno recibe su parte una sola vez y solo la inversora…"
             },
             {
-              "duration_seconds": 2.719,
+              "duration_seconds": 2.193,
               "file": "flows/distribution-history.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.225,
+                  "duration_seconds": 0.089,
                   "status": "passed",
                   "title": "US08.2 c1 · Total repartido en la oportunidad"
                 },
                 {
-                  "duration_seconds": 0.013,
+                  "duration_seconds": 0.016,
                   "status": "passed",
                   "title": "US08.2 c2 · Cada reparto con su fecha e importe, del más reciente al más antiguo"
                 },
                 {
-                  "duration_seconds": 0.005,
+                  "duration_seconds": 0.006,
                   "status": "passed",
                   "title": "US08.2 c3 · Con la adquisición completada y sin repartos, lo indica"
                 },
                 {
-                  "duration_seconds": 0.014,
+                  "duration_seconds": 0.011,
                   "status": "passed",
                   "title": "US08.2 c5 · Ni la pantalla ni la consulta incluyen la identidad o el importe de ningún inversor"
                 },
                 {
-                  "duration_seconds": 0.017,
+                  "duration_seconds": 0.01,
                   "status": "passed",
                   "title": "US08.2 c5 · Otra entidad promotora no puede consultar esos repartos"
                 },
                 {
-                  "duration_seconds": 0.308,
+                  "duration_seconds": 0.185,
                   "status": "passed",
                   "title": "US08.2 c3 · Sin la adquisición completada, no hay información de repartos"
                 }
@@ -3474,22 +3489,60 @@
               "title": "Flujo de Historial de repartos (US08.2) › la entidad promotora consulta cuánto ha repartido en cada oportunidad y cuándo, sin datos de los inversores"
             },
             {
-              "duration_seconds": 2.862,
+              "duration_seconds": 3.25,
+              "file": "flows/received-distributions.flow.ts",
+              "status": "passed",
+              "steps": [
+                {
+                  "duration_seconds": 0.087,
+                  "status": "passed",
+                  "title": "US08.3 CA7 · Dos aportaciones forman una sola tarjeta; ambos tipos muestran su capital invertido"
+                },
+                {
+                  "duration_seconds": 0.015,
+                  "status": "passed",
+                  "title": "US08.3 CA1 · Solo los importes recibidos, con fecha y hora y del más reciente al más antiguo"
+                },
+                {
+                  "duration_seconds": 0.004,
+                  "status": "passed",
+                  "title": "US08.3 CA2 · El resumen suma todas las inversiones y los repartos, sin reservas"
+                },
+                {
+                  "duration_seconds": 0.12,
+                  "status": "passed",
+                  "title": "US08.3 CA3–CA4 · Inversión sin repartos, aviso de rentabilidad y acceso al saldo"
+                },
+                {
+                  "duration_seconds": 0.865,
+                  "status": "passed",
+                  "title": "US08.3 CA1 · El promotor como inversor ve su parte, no el importe total repartido ni la parte ajena"
+                },
+                {
+                  "duration_seconds": 0.987,
+                  "status": "passed",
+                  "title": "US08.3 CA3 · Otra cuenta conserva sus reservas y no ve estas inversiones ni sus repartos"
+                }
+              ],
+              "title": "Flujo de Importes recibidos (US08.3) › la inversora consulta aportaciones agrupadas y sus repartos, y cada cuenta ve solo su parte @smoke"
+            },
+            {
+              "duration_seconds": 2.276,
               "file": "flows/pending-acquisitions.flow.ts",
               "status": "passed",
               "steps": [
                 {
-                  "duration_seconds": 0.079,
+                  "duration_seconds": 0.06,
                   "status": "passed",
                   "title": "US07.2 tasca #127 CA1 · Títol, subtítol, tipus i imports de la llista"
                 },
                 {
-                  "duration_seconds": 0.867,
+                  "duration_seconds": 0.809,
                   "status": "passed",
                   "title": "US07.2 tasca #127 CA2 · Detall existent només de consulta, desplaçament i creu"
                 },
                 {
-                  "duration_seconds": 0.094,
+                  "duration_seconds": 0.065,
                   "status": "passed",
                   "title": "US07.2 tasca #127 CA5 · Tornada al panell"
                 }
@@ -3497,7 +3550,7 @@
               "title": "US07.2 · Adquisiciones pendientes › la moderadora consulta les adquisicions i el detall superposat només de lectura"
             },
             {
-              "duration_seconds": 2.176,
+              "duration_seconds": 1.813,
               "file": "flows/pending-acquisitions.flow.ts",
               "status": "passed",
               "steps": [],
@@ -3505,18 +3558,18 @@
             }
           ],
           "coverage": null,
-          "duration_seconds": 272.599,
-          "outcome": "failure",
+          "duration_seconds": 181.047,
+          "outcome": "success",
           "paired_ref": "dev",
           "report_url": "https://f4-e2e-backend-pr-187.surge.sh",
           "tests": {
             "errors": null,
-            "failed": 2,
+            "failed": 0,
             "flaky": 0,
-            "passed": 44,
+            "passed": 47,
             "skipped": 0,
             "todo": null,
-            "total": 46
+            "total": 47
           }
         }
       },
@@ -22634,5 +22687,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-14T09:04:47Z"
+  "updated_at": "2026-12-14T09:10:21Z"
 }
