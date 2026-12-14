@@ -29,7 +29,7 @@
       "head_ref": "bug/178-scroll-persistent",
       "number": 179,
       "title": " Bug: El detall d'una oportunitat s'obre desplaçat cap avall si el catàleg estava desplaçat",
-      "updated_at": "2026-12-14T11:38:08Z",
+      "updated_at": "2026-12-14T11:44:44Z",
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/179"
     },
     {
@@ -43,5 +43,5 @@
       "url": "https://github.com/UB-ES-F4-2026/frontend/pull/180"
     }
   ],
-  "updated_at": "2026-12-14T11:40:43Z"
+  "updated_at": "2026-12-14T11:45:19Z"
 }
