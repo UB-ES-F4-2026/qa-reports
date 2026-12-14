@@ -1,16 +1,5 @@
 {
-  "backend": [
-    {
-      "author": "AlexCervantesCabos",
-      "base_ref": "dev",
-      "draft": false,
-      "head_ref": "QA/ci-security-checks",
-      "number": 193,
-      "title": "QA: afegeix controls de seguretat a la CI",
-      "updated_at": "2026-12-14T21:49:17Z",
-      "url": "https://github.com/UB-ES-F4-2026/backend/pull/193"
-    }
-  ],
+  "backend": [],
   "frontend": [],
-  "updated_at": "2026-12-14T21:50:27Z"
+  "updated_at": "2026-12-14T21:54:04Z"
 }
