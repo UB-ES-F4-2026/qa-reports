@@ -4,6 +4,7 @@
 Llegeix de l'API REST de GitHub els artefactes "test-metrics-*" que pugen les
 execucions de CI (ci.yml) i de E2E (e2e-playwright.yml) del backend i del
 frontend, els valida i els fusiona a data/<component>.json. També desa les PR obertes a data/prs.json.
+Recull també els jobs de seguretat i els informes de dependències de la mateixa CI.
 
 Només utilitza la llibreria estàndard de Python 3. Necessita GH_TOKEN a l'entorn.
 """
@@ -19,6 +20,8 @@ import urllib.request
 import zipfile
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+from security_report import dependency_report, security_checks
 
 ORG = "UB-ES-F4-2026"
 COMPONENTS = ("backend", "frontend")
@@ -306,9 +309,8 @@ def validate_metrics(doc, component, suite, run_id):
     return result, pr
 
 
-def read_metrics_from_zip(data, suite):
-    """Llegeix només el membre metrics-<suite>.json; ignora qualsevol ruta."""
-    wanted = f"metrics-{suite}.json"
+def read_json_from_zip(data, wanted):
+    """Llegeix només el membre indicat, sense extreure fitxers ni acceptar rutes."""
     with zipfile.ZipFile(io.BytesIO(data)) as zf:
         for info in zf.infolist():
             if info.is_dir() or info.filename != wanted:
@@ -321,6 +323,10 @@ def read_metrics_from_zip(data, suite):
                 raise ValueError("JSON massa gran")
             return parse_json(raw)
     raise ValueError(f"no hi ha {wanted} al zip")
+
+
+def read_metrics_from_zip(data, suite):
+    return read_json_from_zip(data, f"metrics-{suite}.json")
 
 
 # --------------------------------------------------------------------------
@@ -398,8 +404,63 @@ def list_candidate_runs(repo, workflow_file, known, checked, token):
     return candidates[:RUNS_TO_EXAMINE]
 
 
+def collect_security(repo, component, run, artifacts, token):
+    """Combina els jobs de l'intent actual amb l'informe de dependències."""
+    run_id = str(run["id"])
+    attempt = run.get("run_attempt", 1)
+    jobs = []
+    try:
+        for page in range(1, MAX_PAGES + 1):
+            response = api_json(f"/repos/{repo}/actions/runs/{run_id}/attempts/{attempt}/jobs"
+                                f"?per_page=100&page={page}", token)
+            batch = response.get("jobs", [])
+            jobs.extend(batch)
+            if len(batch) < 100:
+                break
+        checks = security_checks(jobs, component, repo, run_id)
+        if not checks:
+            return None
+        report = None
+        candidates = sorted((art for art in artifacts
+                             if art.get("name") == f"{component}-dependency-audit" and not art.get("expired")),
+                            key=lambda art: (art.get("created_at", ""), art["id"]), reverse=True)
+        dependency_job = next((job for job in jobs if job.get("name") == f"{component.capitalize()} dependency security audit"), None)
+        for artifact in candidates:
+            # Un reintent no pot reutilitzar l'informe d'un intent anterior.
+            if not dependency_job or not dependency_job.get("started_at") or not dependency_job.get("completed_at"):
+                continue
+            if not dependency_job["started_at"] <= artifact.get("created_at", "") <= dependency_job["completed_at"]:
+                continue
+            try:
+                raw = download_zip(f"/repos/{repo}/actions/artifacts/{int(artifact['id'])}/zip", token)
+                report = dependency_report(read_json_from_zip(raw, "dependency-audit.json"), component)
+                break
+            except urllib.error.HTTPError as err:
+                if err.code not in (404, 410):
+                    raise
+                warn(f"{repo} #{run_id}: artefacte de dependències caducat o eliminat")
+            except (ValueError, KeyError, zipfile.BadZipFile):
+                warn(f"{repo} #{run_id}: informe de dependències no vàlid")
+        if "dependencies" in checks:
+            checks["dependencies"]["report"] = report
+            if report and (report["finding_count"] or not report["complete"]) and checks["dependencies"]["outcome"] == "success":
+                checks["dependencies"]["outcome"] = "unknown"
+        return {"schema": 1, "checks": checks}
+    except urllib.error.HTTPError as err:
+        if err.code >= 500 or err.code == 408:
+            raise TransientError(f"seguretat: HTTP {err.code}") from err
+        if err.code in (401, 403):
+            raise
+        if err.code in (404, 410):
+            warn(f"{repo} #{run_id}: dades de seguretat no disponibles (HTTP {err.code})")
+            return None
+        raise
+    except (urllib.error.URLError, OSError) as err:
+        raise TransientError("seguretat: error temporal de xarxa") from err
+
+
 def collect_run(repo, component, workflow, run, token):
-    """Retorna l'entrada de run, o None si no té mètriques vàlides."""
+    """Retorna l'entrada de run, o None si no té proves ni controls de seguretat."""
     run_id = str(run["id"])
     arts = api_json(f"/repos/{repo}/actions/runs/{run_id}/artifacts?per_page=100", token)
     suites = {}
@@ -433,7 +494,8 @@ def collect_run(repo, component, workflow, run, token):
         suites[suite] = normalized
         if pr is not None:
             artifact_prs.add(pr)
-    if not suites:
+    security = collect_security(repo, component, run, arts.get("artifacts", []), token) if workflow == "ci" else None
+    if not suites and not security:
         return None
     # La PR ve de l'API de GitHub; la de l'artefacte només serveix si l'API no en dona
     # (les execucions de forks ja s'han descartat, així que l'artefacte és de confiança).
@@ -441,7 +503,7 @@ def collect_run(repo, component, workflow, run, token):
     pr_number = api_prs[0] if api_prs else (min(artifact_prs) if artifact_prs else None)
     if api_prs and artifact_prs and artifact_prs != {api_prs[0]}:
         warn(f"{repo} #{run_id}: la PR de l'artefacte {sorted(artifact_prs)} no coincideix amb la de l'API ({api_prs[0]})")
-    return {
+    result = {
         "id": run_id,
         "attempt": run.get("run_attempt", 1),
         "url": run.get("html_url"),
@@ -454,6 +516,11 @@ def collect_run(repo, component, workflow, run, token):
         "workflow": workflow,
         "suites": suites,
     }
+    if security:
+        result["security"] = security
+    if workflow == "ci":
+        result["security_collected"] = 1
+    return result
 
 
 def _branch(run):
@@ -503,7 +570,12 @@ def process_component(component, token):
             r = dict(r)
             r["workflow"] = r.get("workflow") if r.get("workflow") in WORKFLOWS else "ci"
             runs_by_id[r["id"]] = r
-    known = {rid: r.get("attempt", 1) for rid, r in runs_by_id.items()}
+    # Actualitza gradualment execucions ja desades abans d'afegir seguretat.
+    # Vint per recollida limita el consum de l'API i evita repetir-les indefinidament.
+    refresh = {r["id"] for r in list(runs_by_id.values())
+               if r["workflow"] == "ci" and r.get("security_collected") != 1}
+    refresh = set(sorted(refresh, key=int, reverse=True)[:20])
+    known = {rid: r.get("attempt", 1) for rid, r in runs_by_id.items() if rid not in refresh}
     rate_limited = False
     transient = 0
     try:
@@ -536,6 +608,11 @@ def process_component(component, token):
                     continue
                 if entry is not None:
                     runs_by_id[entry["id"]] = entry
+                    continue
+                if str(run["id"]) in refresh:
+                    # Els artefactes antics poden haver caducat: conserva les proves
+                    # ja publicades, però no hi inventa cap resultat de seguretat.
+                    runs_by_id[str(run["id"])]["security_collected"] = 1
                     continue
                 created = run.get("created_at")
                 try:

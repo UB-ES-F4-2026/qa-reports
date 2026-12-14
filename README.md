@@ -19,6 +19,47 @@ El recol·lector valida l'ampliació E2E de manera estricta: `tests.flaky` ha de
 
 El recol·lector ignora les execucions de forks (executen codi aliè), rebutja valors no finits o fora de rang (NaN, comptadors negatius, cobertura per sobre del 100 %) i reintenta a la recollida següent les execucions amb errors temporals de xarxa. Un 403 només es tracta com a límit de taxa si l'API ho indica; qualsevol altre 403 (permisos del token) fa fallar el workflow.
 
+## Informe de seguretat
+
+La secció **Seguretat** mostra la mateixa execució de CI, branca i commit
+seleccionats a les columnes de proves. Inclou dependències (`pip-audit` o
+`npm audit`), detecció de secrets (Gitleaks) i anàlisi estàtica de seguretat
+(regles `S` de Ruff o Semgrep). També es mostren aquests estats a les PR.
+Els escàners només s'executen a les CI originals: aquest repositori recull
+resultats, no repeteix les comprovacions.
+
+El recol·lector consulta els jobs de l'intent concret de CI i els artefactes
+`backend-dependency-audit` o `frontend-dependency-audit`, que contenen
+`dependency-audit.json`. No cal afegir un nou token o un altre artefacte als
+repositoris d'origen. S'aprofiten els avisos existents amb `QA_REPORTS_TOKEN`;
+si falta, la recollida manual continua funcionant.
+
+Cada execució pot incorporar `security: {schema: 1, checks: {...}}`, amb les
+claus `dependencies`, `secrets` i `sast`. Cada control desa `outcome` i un
+enllaç al job de GitHub. El de dependències pot incloure `report`, amb
+`finding_count`, `findings`, `complete` i `truncated`. Només es publiquen el
+paquet, la versió o rang afectat, l'identificador i la severitat si l'eina
+la informa. No es desen logs, fragments de codi, valors de secrets ni
+descripcions arbitràries dels artefactes. Els avisos es dedupliquen i se'n
+conserven com a màxim 100 per execució, mantenint el recompte complet.
+
+Una fallada del job pot ser una troballa o un error de l'eina: el panell
+enllaça Actions per distingir-ho. Un informe absent, caducat, invàlid o
+d'un intent anterior no es mostra com a zero avisos. Els controls omesos o
+cancel·lats mantenen aquest estat. Les execucions antigues sense aquests
+controls continuen mostrant les proves, amb seguretat sense dades; es
+revisen gradualment, fins a vint execucions antigues per component i recollida.
+Els resultats de seguretat no se sumen als recomptes ni a la cobertura de proves.
+
+Per verificar els canvis sense xarxa ni credencials:
+
+```sh
+python3 -m unittest discover -s tests -v
+node --check assets/app.js
+```
+
+El workflow `Comprovacions del panell` executa aquestes comprovacions a les PR.
+
 ## Forçar una actualització
 
 A GitHub: pestanya Actions, workflow `Recollida de mètriques`, `Run workflow`. O des del terminal:

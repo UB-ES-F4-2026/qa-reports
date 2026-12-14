@@ -419,6 +419,13 @@ td.num { text-align: right; }
 .runlink { font-size: 0.82rem; font-weight: 550; }
 .nodata { color: var(--ink-2); font-size: 0.85rem; }
 
+/* ---------- Seguretat ---------- */
+.security-check .suite-top { flex-wrap: wrap; }
+.security-findings { margin: 10px 0; font-size: 0.85rem; }
+.security-findings summary { cursor: pointer; font-weight: 600; }
+.security-findings ul { margin: 10px 0; padding-left: 20px; }
+.security-findings li { margin: 7px 0; overflow-wrap: anywhere; }
+
 /* ---------- Peu ---------- */
 .foot { margin-top: 56px; border-top: 1px solid var(--line); background: var(--surface); padding: 32px 0 40px; }
 .foot-title { margin: 0 0 16px; font-size: 1rem; font-weight: 650; }
