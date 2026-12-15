@@ -41187,6 +41187,7 @@
       "id": "48817689844",
       "pr": null,
       "ref": "task/126-crear-panell-moderacio",
+      "security_collected": 1,
       "sha": "4ba859e274e6c98be277df1581e79568eb86a9d5",
       "suites": {
         "integration": {
@@ -41244,6 +41245,7 @@
       "id": "48817549999",
       "pr": null,
       "ref": "feat/US07",
+      "security_collected": 1,
       "sha": "4ba859e274e6c98be277df1581e79568eb86a9d5",
       "suites": {
         "integration": {
@@ -41301,6 +41303,7 @@
       "id": "48789639402",
       "pr": 148,
       "ref": "bug/130-participacion-estimada",
+      "security_collected": 1,
       "sha": "f98336e5030a7d4f3d56d3e546a11f4e63f00b57",
       "suites": {
         "integration": {
@@ -42519,8 +42522,9 @@
       "created_at": "2026-12-11T13:10:33Z",
       "event": "push",
       "id": "48789411262",
-      "pr": 148,
+      "pr": null,
       "ref": "bug/130-participacion-estimada",
+      "security_collected": 1,
       "sha": "f98336e5030a7d4f3d56d3e546a11f4e63f00b57",
       "suites": {
         "integration": {
@@ -42606,8 +42610,9 @@
       "created_at": "2026-12-11T09:26:57Z",
       "event": "push",
       "id": "48754170731",
-      "pr": null,
+      "pr": 187,
       "ref": "dev",
+      "security_collected": 1,
       "sha": "4ba859e274e6c98be277df1581e79568eb86a9d5",
       "suites": {
         "integration": {
@@ -43828,6 +43833,7 @@
       "id": "48749534660",
       "pr": 147,
       "ref": "feat/US02-4",
+      "security_collected": 1,
       "sha": "b71dd9774d72ffc8eaa4995a57222991349ead10",
       "suites": {
         "integration": {
@@ -43883,8 +43889,9 @@
       "created_at": "2026-12-11T08:57:24Z",
       "event": "push",
       "id": "48749525879",
-      "pr": 147,
+      "pr": null,
       "ref": "feat/US02-4",
+      "security_collected": 1,
       "sha": "b71dd9774d72ffc8eaa4995a57222991349ead10",
       "suites": {
         "integration": {
@@ -43942,6 +43949,7 @@
       "id": "48671761287",
       "pr": 147,
       "ref": "feat/US02-4",
+      "security_collected": 1,
       "sha": "eb85be65746b6a3712b574461d793d55b7180069",
       "suites": {
         "integration": {
@@ -44029,6 +44037,7 @@
       "id": "48669378892",
       "pr": null,
       "ref": "feat/US02-4",
+      "security_collected": 1,
       "sha": "eb85be65746b6a3712b574461d793d55b7180069",
       "suites": {
         "integration": {
@@ -44086,6 +44095,7 @@
       "id": "48667508789",
       "pr": null,
       "ref": "feat/US05-3",
+      "security_collected": 1,
       "sha": "fc82e3c0996663968e69091d339d123b531124f3",
       "suites": {
         "integration": {
@@ -44141,8 +44151,9 @@
       "created_at": "2026-12-10T22:50:35Z",
       "event": "push",
       "id": "48666475827",
-      "pr": 146,
+      "pr": null,
       "ref": "task/122-pagina-notificaciones",
+      "security_collected": 1,
       "sha": "07f2b9cf0c6d43081fd61e7e7e38460a754f42cd",
       "suites": {
         "integration": {
@@ -44200,6 +44211,7 @@
       "id": "48663892617",
       "pr": null,
       "ref": "feat/US02-4",
+      "security_collected": 1,
       "sha": "adba0e1337b586241783be2d818d8971e7e32147",
       "suites": {
         "integration": {
@@ -44255,8 +44267,9 @@
       "created_at": "2026-12-10T22:27:13Z",
       "event": "push",
       "id": "48662499881",
-      "pr": 145,
+      "pr": null,
       "ref": "bug/119-sincronitzacio-marcador",
+      "security_collected": 1,
       "sha": "a3b9e438f2440bdf7a896a427bc257d25790680f",
       "suites": {
         "integration": {
@@ -44312,8 +44325,9 @@
       "created_at": "2026-12-10T22:26:52Z",
       "event": "push",
       "id": "48662438823",
-      "pr": 145,
+      "pr": null,
       "ref": "bug/119-sincronitzacio-marcador",
+      "security_collected": 1,
       "sha": "714d30924478548ed5d426271b24ec43ce240dc6",
       "suites": {
         "integration": {
@@ -44354,6 +44368,7 @@
       "id": "48662076128",
       "pr": null,
       "ref": "task/119-marcador-guardar",
+      "security_collected": 1,
       "sha": "5201a6ce40eda73757ff334fb65c41031f53e05e",
       "suites": {
         "integration": {
@@ -44411,6 +44426,7 @@
       "id": "48661345704",
       "pr": null,
       "ref": "feat/US02-4",
+      "security_collected": 1,
       "sha": "650fd9b9f5e5b7295c21ea07f4d42ebbb3b78ef2",
       "suites": {
         "integration": {
@@ -44466,8 +44482,9 @@
       "created_at": "2026-12-10T22:11:22Z",
       "event": "push",
       "id": "48659663906",
-      "pr": 144,
+      "pr": null,
       "ref": "task/120-pagina-oportunitats-guardades",
+      "security_collected": 1,
       "sha": "b100a574a897f77e264872342cc1ff843603bdd8",
       "suites": {
         "integration": {
@@ -44525,6 +44542,7 @@
       "id": "48656294875",
       "pr": null,
       "ref": "feat/US02-4",
+      "security_collected": 1,
       "sha": "fb2695cb414e2df55fb5500a3035254e8f3cc60c",
       "suites": {
         "integration": {
@@ -44582,6 +44600,7 @@
       "id": "48652329655",
       "pr": null,
       "ref": "feat/US02-4",
+      "security_collected": 1,
       "sha": "497ce43656443dcfe88da9ae265f40a82fc4af28",
       "suites": {
         "integration": {
@@ -44639,6 +44658,7 @@
       "id": "48650818467",
       "pr": null,
       "ref": "task/122-pagina-notificaciones",
+      "security_collected": 1,
       "sha": "1345054b5671562c3f9c52640514599e772f0521",
       "suites": {
         "integration": {
@@ -48683,5 +48703,5 @@
     }
   ],
   "schema": 1,
-  "updated_at": "2026-12-15T08:29:03Z"
+  "updated_at": "2026-12-15T08:30:23Z"
 }
