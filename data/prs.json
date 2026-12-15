@@ -1,27 +1,5 @@
 {
-  "backend": [
-    {
-      "author": "Lordeblader",
-      "base_ref": "main",
-      "draft": false,
-      "head_ref": "release/1.3",
-      "number": 195,
-      "title": "Release 1.3",
-      "updated_at": "2026-12-15T10:48:09Z",
-      "url": "https://github.com/UB-ES-F4-2026/backend/pull/195"
-    }
-  ],
-  "frontend": [
-    {
-      "author": "Lordeblader",
-      "base_ref": "main",
-      "draft": false,
-      "head_ref": "release/1.3",
-      "number": 188,
-      "title": "Release 1.3",
-      "updated_at": "2026-12-15T10:46:55Z",
-      "url": "https://github.com/UB-ES-F4-2026/frontend/pull/188"
-    }
-  ],
-  "updated_at": "2026-12-15T10:49:00Z"
+  "backend": [],
+  "frontend": [],
+  "updated_at": "2026-12-15T10:54:53Z"
 }
